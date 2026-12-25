@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-12-26",
+  "scheme_printed_total_crore": "1798.20",
+  "ncrb_printed": {
+    "states": 5755,
+    "uts": 133,
+    "india": 5888,
+    "cases": 5971
+  },
+  "service_states": {
+    "Andhra Pradesh and Telangana": [
+      "Andhra Pradesh",
+      "Telangana"
+    ]
+  },
+  "primary_finding": {
+    "Bihar": "BR03-ST",
+    "Haryana": "HR03-FT"
+  },
+  "clip": [
+    "Hyderabad Central",
+    "Punjagutta in Hyderaba",
+    "Mantralaya, Mumbai",
+    "Lotus Neelkamal",
+    "Monte Blanc",
+    "Garib Nagar",
+    "Gokul Niwas",
+    "Tarangana Complex",
+    "WEBFIL"
+  ]
+}

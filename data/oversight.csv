@@ -1,0 +1,9 @@
+oversight_id,source_id,para_no,printed_page,pdf_page,quote,audit_period_end,status_as_of,status
+O-AS,AS-2018,3.2.8.3,169,31,PAC is yet to discuss the Report (November 2017),2007-03,2017-11,NOT_DISCUSSED
+O-DL,DL-2016,2.2.1.4,27,47,which has not been discussed by the Public Accounts Committee of the Delhi Legislative Assembly as of March 2016,2009-03,2016-03,NOT_DISCUSSED
+O-HP,HP-2022,4.7,46,14,"There has not been any significant improvement in preparedness of the fire department in mitigating disasters, even after lapse of six years",2016-03,2021-03,DISCUSSED_NOT_FIXED
+O-KL,KL-2017,5.1.2,73,1,recommendations were made (March 2008) to Government of Kerala (GOK). PAC discussed (December 2011) the Action Taken Report,2003-03,2011-12,DISCUSSED_LATE
+O-TS,TS-2018,3.3.1,99,115,"Out of the five recommendations accepted by the Government, only one recommendation was partially implemented",2012-03,2017-10,ACCEPTED_NOT_FIXED
+O-AS-ATN,AS-2026,4.1,115,137,"only seven suo-moto replies/explanatory notes were received against 1,870 paragraphs and reviews",2025-03,2025-03,NOTES_NOT_SUBMITTED
+O-HP-PAC,HP-2022,4.3.2,38,6,no database of high rise buildings in the State though the PAC had recommended to identify the buildings which are vulnerable to fire,2016-03,2021-03,DISCUSSED_NOT_FIXED
+O-KL-PAC,KL-2017,5.1.3.2,75,3,PAC while discussing the Report recommended (March 2008) that Rules under the Act should be framed without further delay,2003-03,2017-01,DISCUSSED_NOT_FIXED

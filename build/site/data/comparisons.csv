@@ -1,0 +1,70 @@
+comparison_id,from_finding,to_finding,comparability_verdict,same_universe_verified,same_definition_verified,comparability_basis,decline_code
+C-AP03-ST-AP13-ST,AP03-ST,AP13-ST,COMPARABLE,1,1,Both audits count stations in undivided Andhra Pradesh. Only the counts are compared.,
+C-AP13-ST-TS18-ST,AP13-ST,TS18-ST,DECLINED_INCOMPARABLE,0,1,Telangana became a separate State in June 2014. The 2013 count covers undivided Andhra Pradesh.,JURISDICTION
+C-AP03-FT-AP13-FT,AP03-FT,AP13-FT,DECLINED_INCOMPARABLE,0,1,"Different samples: 13 cities and towns in 2003, four cities in 2013.",SAMPLE_OR_AREA
+C-AP13-FT-TS18-FT,AP13-FT,TS18-FT,DECLINED_INCOMPARABLE,0,1,"Telangana became a separate State in June 2014, and the samples differ.",JURISDICTION
+C-AP13-FM-TS18-FM,AP13-FM,TS18-FM,DECLINED_INCOMPARABLE,0,0,"Different States after June 2014, and one figure uses required posts while the other uses sanctioned posts.",JURISDICTION
+C-AP13-RT-TS18-RT,AP13-RT,TS18-RT,DECLINED_INCOMPARABLE,0,1,"Telangana became a separate State in June 2014, and the samples differ.",JURISDICTION
+C-AP03-RR-AP13-RR,AP03-RR,AP13-RR,AMBIGUOUS,0,1,"The same practice was found twice, but in different samples of districts.",SAMPLE_OR_AREA
+C-AP13-WA-TS18-WA,AP13-WA,TS18-WA,DECLINED_INCOMPARABLE,0,1,"Telangana became a separate State in June 2014, and the samples differ.",JURISDICTION
+C-AP03-RU-AP13-RU,AP03-RU,AP13-RU,COMPARABLE,1,1,The 2003 audit found the draft rules unapproved. The 2013 audit applies the rules of 2006. Both cover undivided Andhra Pradesh.,
+C-AS18-ST-AS26-ST,AS18-ST,AS26-ST,COMPARABLE,1,1,"Both counts are regular stations and leave out ad hoc stations. Only the counts are compared, because the 2026 audit measures them against a different requirement.",
+C-AS07-ST-U-AS18-ST-U,AS07-ST-U,AS18-ST-U,DECLINED_INCOMPARABLE,1,0,The 2007 count includes ad hoc stations and the 2018 count leaves them out.,DEFINITION
+C-AS07-ST-R-AS18-ST-R,AS07-ST-R,AS18-ST-R,DECLINED_INCOMPARABLE,1,0,The 2007 count includes ad hoc stations and the 2018 count leaves them out.,DEFINITION
+C-AS07-FT-AS18-FT,AS07-FT,AS18-FT,DECLINED_INCOMPARABLE,1,0,The 2007 count is working water tenders. The 2018 count covers three types of pumping unit.,DEFINITION
+C-AS18-FT-AS26-FT,AS18-FT,AS26-FT,DECLINED_INCOMPARABLE,1,0,The 2018 count covers three types of pumping unit. The 2026 count covers seven types of vehicle.,DEFINITION
+C-AS07-AER-AS18-AER,AS07-AER,AS18-AER,DECLINED_INCOMPARABLE,0,1,"The 2007 reading covers seven sampled districts, the 2018 reading the whole State.",SAMPLE_OR_AREA
+C-AS18-AER-AS26-AER,AS18-AER,AS26-AER,COMPARABLE,1,1,"Both audits set the State stock of hydraulic platforms against one per district, and both find two.",
+C-AS18-PX-AS26-PX,AS18-PX,AS26-PX,COMPARABLE,1,1,Both audits print the State stock of proximity suits. Only the counts are compared.,
+C-AS18-BA-AS26-BA,AS18-BA,AS26-BA,COMPARABLE,1,1,Both audits print the State stock of breathing apparatus sets. Only the counts are compared.,
+C-AS18-EN-AS26-EN,AS18-EN,AS26-EN,COMPARABLE,1,1,Both audits print the State stock of fire entry suits. Only the counts are compared.,
+C-AS07-MP-AS18-MP,AS07-MP,AS18-MP,DECLINED_INCOMPARABLE,0,0,The 2007 figure is measured against SFAC crew norms in sampled stations. The 2018 figure is measured against sanctioned posts across the State.,NORM_CHANGED
+C-AS18-MP-AS26-MP,AS18-MP,AS26-MP,COMPARABLE,1,1,"Both audits compare operational posts filled with operational posts sanctioned, for the whole State.",
+C-AS18-RT-AS26-RT,AS18-RT,AS26-RT,DECLINED_INCOMPARABLE,0,0,The time limit rose from five to seven minutes and the sampled stations changed.,NORM_CHANGED
+C-AS07-HR-AS18-HR,AS07-HR,AS18-HR,COMPARABLE,1,1,Both audits looked for a statewide record of high-rise buildings at the Assam directorate and found none.,
+C-AS18-HR-AS26-HR,AS18-HR,AS26-HR,AMBIGUOUS,1,0,"In 2026 CAG tested how NOC data is stored and searched, not whether a list of high-rise buildings exists.",DEFINITION
+C-AS18-HY-AS26-HY,AS18-HY,AS26-HY,COMPARABLE,1,1,Same city and same requirement: hydrants at strategic places in Guwahati. The 2026 audit cites the recommendation of May 2012 and finds it still not carried out.,
+C-AS18-GPS-AS26-GPS,AS18-GPS,AS26-GPS,AMBIGUOUS,0,0,The 2018 audit tested 25 devices installed in vehicles at five fire stations. The 2026 audit looked at tracking across the whole fleet.,DEFINITION
+C-AS07-TAX-AS18-TAX,AS07-TAX,AS18-TAX,COMPARABLE,1,1,Both audits looked for the same notification under the same State Act.,
+C-AS07-CU-AS18-CU,AS07-CU,AS18-CU,DECLINED_INCOMPARABLE,0,1,"Different samples: districts in 2007, 26 stations in 2018.",SAMPLE_OR_AREA
+C-AS18-CU-AS26-CU,AS18-CU,AS26-CU,DECLINED_INCOMPARABLE,0,1,"The 2018 figure covers 26 sampled stations, the 2026 figure the whole State.",SAMPLE_OR_AREA
+C-DL09-ST-DL16-ST,DL09-ST,DL16-ST,AMBIGUOUS,1,0,The 2016 count includes five fire posts. The report does not say whether the 2009 count does.,REPORT_UNCLEAR
+C-DL16-ST-DL26-ST,DL16-ST,DL26-ST,AMBIGUOUS,1,0,The 2016 count includes five fire posts. The 2026 report does not say whether its count does.,REPORT_UNCLEAR
+C-DL09-TS-DL24-TS,DL09-TS,DL24-TS,DECLINED_INCOMPARABLE,1,0,"The 2026 report sets the two years side by side, but the norm behind them changed. The 2009 report used a requirement assessed by the fire department. The 2026 report uses the SFAC population norm.",NORM_CHANGED
+C-DL09-RS-DL24-RS,DL09-RS,DL24-RS,DECLINED_INCOMPARABLE,1,0,"The 2026 report sets the two years side by side, but the norm behind them changed. The 2009 report used a requirement assessed by the fire department. The 2026 report uses the SFAC population norm.",NORM_CHANGED
+C-DL15-OP-DL24-OP,DL15-OP,DL24-OP,COMPARABLE,1,1,"CAG compares the two years itself, on operational staff against sanctioned strength.",
+C-DL09-RT-DL14-RT,DL09-RT,DL14-RT,DECLINED_INCOMPARABLE,0,1,Different samples of calls and stations.,SAMPLE_OR_AREA
+C-DL14-RT-DL24-RT,DL14-RT,DL24-RT,DECLINED_INCOMPARABLE,0,0,"The time limit rose from five to seven minutes, and the later figure covers all incidents instead of six stations.",NORM_CHANGED
+C-DL16-GPS-DL26-GPS,DL16-GPS,DL26-GPS,AMBIGUOUS,1,0,"The 2016 audit found GPS not installed. The 2026 audit found an installed system not in use, which is a different gap.",DEFINITION
+C-HP17-ST-HP22-ST,HP17-ST,HP22-ST,DECLINED_INCOMPARABLE,1,0,"The norm behind the requirement changed between the audits, from one station per two lakh people to one per district. The count was 22 both times.",NORM_CHANGED
+C-HP17-FL-HP22-FL,HP17-FL,HP22-FL,DECLINED_INCOMPARABLE,1,0,The 2017 count covers all approved vehicles. The 2022 count covers firefighting categories only.,DEFINITION
+C-HP17-RR-HP22-RT,HP17-RR,HP22-RT,DECLINED_INCOMPARABLE,0,0,One audit asked whether arrival time was recorded. The other measured how many calls were reached in time.,DEFINITION
+C-HP17-HR-HP22-HR,HP17-HR,HP22-HR,COMPARABLE,1,1,Both audits looked for a State survey of fire-vulnerable buildings and found none had been done.,
+C-HP17-CO-HP22-CO,HP17-CO,HP22-CO,AMBIGUOUS,0,1,"The 2017 audit tested communication sets in sampled units, the 2022 audit in fire posts.",SAMPLE_OR_AREA
+C-KA03-NOC-KA24-NOC,KA03-NOC,KA24-NOC,DECLINED_INCOMPARABLE,0,0,The 2003 figure counts applications of every kind in Bangalore. The 2024 figure counts high-rise buildings in seven cities.,SAMPLE_OR_AREA
+C-KL03-AER-KL17-AER,KL03-AER,KL17-AER,AMBIGUOUS,1,0,The 2003 audit counted one snorkel. The 2017 audit looked for a sky lift or turntable ladder and does not mention the snorkel.,REPORT_UNCLEAR
+C-KL03-HR-KL17-HR,KL03-HR,KL17-HR,DECLINED_INCOMPARABLE,0,0,The 2003 audit looked for a statewide database of high-rise buildings. The 2017 audit checked NOC registers at sampled stations.,SAMPLE_OR_AREA
+C-KL03-RU-KL17-RU,KL03-RU,KL17-RU,COMPARABLE,1,1,CAG links the two itself: the 2017 report says the 2003 report had already pointed out that no rules were framed under the Kerala Fire Force Act.,
+C-MP03-ST-MP17-ST-B,MP03-ST,MP17-ST-B,DECLINED_INCOMPARABLE,0,0,The 2003 figure covers 26 urban bodies and police-run stations together. The 2017 figure is for Bhopal alone.,SAMPLE_OR_AREA
+C-MP03-ST-MP17-ST-J,MP03-ST,MP17-ST-J,DECLINED_INCOMPARABLE,0,0,The 2003 figure covers 26 urban bodies and police-run stations together. The 2017 figure is for Jabalpur alone.,SAMPLE_OR_AREA
+C-MP03-ACT-MP17-ACT,MP03-ACT,MP17-ACT,COMPARABLE,1,1,Both audits looked for a State fire Act and found that none had been enacted.,
+C-MH03-ST-MH16-ST,MH03-ST,MH16-ST,DECLINED_INCOMPARABLE,0,1,The 2003 figure covers eight corporations. The 2016 audit quotes a 2011 estimate for all urban areas.,SAMPLE_OR_AREA
+C-MH16-ST-MH22-ST,MH16-ST,MH22-ST,DECLINED_INCOMPARABLE,0,0,The 2016 audit quotes a statewide estimate. The 2022 figure is the shortfall in 17 of 34 sampled urban bodies.,SAMPLE_OR_AREA
+C-MH03-FT-MH16-TS,MH03-FT,MH16-TS,DECLINED_INCOMPARABLE,0,0,The 2003 count covers urban bodies against the SFAC norm. The later figure is a 2011 estimate for the whole State.,SAMPLE_OR_AREA
+C-MH03-MP-MH22-MP,MH03-MP,MH22-MP,DECLINED_INCOMPARABLE,0,0,"The 2003 figure is measured against the SFAC norm in nine corporations, the 2022 figure against sanctioned posts in 43 bodies.",NORM_CHANGED
+C-MH03-ACT-MH16-ACT,MH03-ACT,MH16-ACT,COMPARABLE,1,1,The 2003 audit found no fire Act. The 2016 audit applies the Act of 2006.,
+C-MH16-FD-MH22-FD,MH16-FD,MH22-FD,DECLINED_INCOMPARABLE,0,1,"Different samples: eight corporations in 2016, 44 urban bodies in 2022.",SAMPLE_OR_AREA
+C-OD03-ST-OD17-ST,OD03-ST,OD17-ST,COMPARABLE,1,1,"Both audits print the number of fire stations in the State. No common requirement, so only the counts are compared.",
+C-OD03-AER-OD17-AER,OD03-AER,OD17-AER,AMBIGUOUS,1,0,The 2003 audit recorded one hydraulic platform with ladder. The 2017 audit says turntable ladders were not available and does not mention the platform.,REPORT_UNCLEAR
+C-OD03-RU-OD17-RU,OD03-RU,OD17-RU,COMPARABLE,1,1,Both audits looked for rules under the same Orissa Fire Services Act of 1993.,
+C-PY03-ST-PY18-ST,PY03-ST,PY18-ST,COMPARABLE,1,1,"Both audits print the number of fire stations in the Union Territory. Both use the SFAC area norm, but the requirement is 19 in one and 22 in the other, so only the counts are compared. The shortfall is nine in both.",
+C-PY03-RT-PY18-RR,PY03-RT,PY18-RR,DECLINED_INCOMPARABLE,0,0,The 2003 audit measured late calls. The 2018 audit found the recorded times could not be relied on.,DEFINITION
+C-PY03-ACT-PY18-ACT,PY03-ACT,PY18-ACT,COMPARABLE,1,1,"Both audits looked for a fire Act for the Union Territory. The 2003 audit mentions a draft pending since 1993, the 2018 audit a draft Bill of 2014.",
+C-WB01-ST-WB10-ST,WB01-ST,WB10-ST,COMPARABLE,1,1,"Both audits print the number of fire stations in the State. No common requirement, so only the counts are compared.",
+C-WB10-ST-WB21-ST,WB10-ST,WB21-ST,COMPARABLE,1,1,"Both audits print the number of fire stations in the State. No common requirement, so only the counts are compared.",
+C-WB10-DL-WB21-DL,WB10-DL,WB21-DL,COMPARABLE,1,1,CAG links the two itself: the 2021 report cites the earlier finding and says there was little or no improvement after 10 years.,
+C-WB01-OP-WB10-FO,WB01-OP,WB10-FO,DECLINED_INCOMPARABLE,1,0,The 2001 figure covers all operational staff. The 2010 figure covers fire operators only.,DEFINITION
+C-WB10-FO-WB21-FO,WB10-FO,WB21-FO,COMPARABLE,1,1,Both audits print sanctioned and filled fire operator posts for the whole State.,
+C-WB10-RR-WB21-RR,WB10-RR,WB21-RR,AMBIGUOUS,0,1,The 2021 audit notes that reports of commercial fires did record response time. The 2010 audit makes no such exception.,REPORT_UNCLEAR
+C-WB10-LA-WB21-LA,WB10-LA,WB21-LA,COMPARABLE,1,1,Both audits looked for licensed agencies under the same West Bengal Act of 1950.,
+C-WB10-CO-WB21-CO,WB10-CO,WB21-CO,DECLINED_INCOMPARABLE,0,0,The 2010 finding is about the statewide network. The 2021 finding is about walkie-talkie sets in 10 divisions.,SAMPLE_OR_AREA

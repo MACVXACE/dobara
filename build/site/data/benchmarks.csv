@@ -1,0 +1,32 @@
+benchmark_id,label
+SFAC_AREA,"One fire station per 10 sq km (urban) and per 50 sq km (rural), Standing Fire Advisory Council"
+RMSI_2012,Requirement assessed by RMSI for the Ministry of Home Affairs (2011-2012)
+DFS_PLAN_70,Delhi Fire Service plan target of 70 stations
+GOI_POP_2LAKH,"One fire station per two lakh population (Government of India norm, September 2014)"
+HP_NORM_2019,"Himachal Pradesh norm of 2019: a station at each district headquarters, a sub-station or post in each tehsil"
+SFAC_POP_2017,SFAC population norm as computed by CAG for March 2017
+SFAC_POP_2012,SFAC population norm as computed by CAG for 2012
+SFAC_POP_2025,"SFAC norm read with RMSI, as computed for March 2025"
+DEPT_OWN_2007,Requirement fixed by the Assam State Fire Service Organisation itself
+APPROVED_FLEET_2014,"Fleet approved by the State Government, April 2014"
+APPROVED_FLEET_2021,Approved fleet strength reported in the 2021 audit
+ONE_PER_DISTRICT,"One hydraulic platform per district, SFAC"
+SANCTIONED,Sanctioned strength
+AP_MANUAL,Manpower required under the Andhra Pradesh provisions cited by CAG
+SFAC_CREW,SFAC crew norm per station or tender
+SFAC_SHORTFALL,SFAC population norm
+MIN_5,"Five minutes, urban"
+MIN_7,"Seven minutes, urban"
+CITY_ASSESSED,Requirement assessed for the city
+KA_2011_NOTIFICATION,Karnataka notification of July 2011: NOC for every high-rise of 15 metres and above
+NONE,No numeric benchmark printed
+DEPT_OWN_DL_2009,"Assessed by the Delhi fire department, 2009: per station or division, plus a 20 per cent reserve"
+SFAC_POP_2003,SFAC population norm as computed by CAG for March 2003
+SFAC_POP_2004,"One fire tender per 50,000 people, SFAC 2004"
+KA_STATE_NORM,"Norm fixed by the Karnataka government, below the SFAC norm"
+NDMA_2012,"National Disaster Management Authority guidelines of 2012, as computed by CAG"
+SFAC_2016,SFAC equipment norm for the stations already working
+MIN_5_20,Prescribed time under the SFAC norm
+SFAC_4SQMI,"One fire station for every four square miles, SFAC as applied by CAG in 2003"
+HR_HYDRANTS,Requirement stated by CAG for the 14 sampled stations
+ONE_PER_STAFF,"One set for each member of the operational staff, as applied by CAG"
