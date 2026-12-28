@@ -1,6 +1,6 @@
 # Second-reader packet
 
-One person chose and classed everything below. A second person should check it before the site is published. There are 25 pairs of readings, 82 replies and 109 other gaps.
+One person chose and classed everything below. It has had a structured second pass by the project, listed in `CHANGELOG.md`, but no independent outside reader has signed off. There are 25 pairs of readings, 82 replies and 109 other gaps.
 
 The quote is in bold, inside the text around it. For each item, ask one thing and tick one box.
 

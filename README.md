@@ -1,10 +1,24 @@
 # Dobara
 
-*Dobara* is Hindi for "again".
+Dobara (Hindi for "again") is a reproducible, longitudinal ledger of what the Comptroller and Auditor General of India (CAG) found in its audits of 13 State and Union Territory fire services, 11 of them audited more than once, and of what governments replied. Two readings are compared only when they cover the same area and use the same definition, and every figure carries the exact words of the report, a picture of the passage, the paragraph and page, and the SHA-256 of the file.
 
-The Comptroller and Auditor General of India (CAG) has audited several State fire services more than once. Each report is a separate PDF. Dobara lines them up, so you can see which gaps were reported again, which closed, and what the government told the auditor in between.
+**[Live site](https://macvxace.github.io/dobara/)** · [Methodology whitepaper (PDF)](paper/dobara_whitepaper.pdf) · [Speech-act precedence rule](docs/SPEECH_ACT_RULE.md) · [Red-team audit](docs/RED_TEAM_AUDIT.md) · [Change log](CHANGELOG.md) · [Report an error](https://github.com/MACVXACE/dobara/issues)
 
-Every figure carries the exact words of the report, a picture of the passage, the paragraph and page, and the SHA-256 of the file.
+| Scorecard | |
+|---|---|
+| Coverage | 28 CAG audits of 13 fire services, 164 findings |
+| Comparisons declined | **44 of 69**, each with a written reason |
+| Gaps found in two separate audits | 13 |
+| Government replies | 82 reply entries, of which 25 are promises |
+| Quotes found on their cited PDF page | **260 of 260** |
+| Sources with a recorded SHA-256 | 30 of 30 |
+| Automated tests | 88 |
+
+**What has been checked.** A script finds all 260 quotes on their cited pages in the 30 hashed official sources, and 88 automated tests guard the data and the site. A structured second pass by the project covered all 214 entries then in the [reading packet](docs/SECOND_READER_PACKET.md) and corrected 52 of them, as listed in the [change log](CHANGELOG.md). One scanned table (Delhi 2009, Table 2.3) and one chart (Assam 2026, Chart 3.2.6) were read by eye.
+
+**What has not.** No independent outside reader has signed off. That review is still open, and corrections are tracked in public on [GitHub Issues](https://github.com/MACVXACE/dobara/issues).
+
+**Licence.** Code is MIT ([LICENSE-CODE](LICENSE-CODE)). Structured tables and prose are CC BY 4.0 ([LICENSE-DATA](LICENSE-DATA)). The underlying audit reports are the work of the CAG of India and are not relicensed here ([NOTICE.md](NOTICE.md)).
 
 ## What is in it
 
@@ -78,6 +92,7 @@ This matters. Assam's fire station requirement was 1,670 in one audit and 202 in
 | `build/site/` | The site, question packs, RTI drafts and open data (generated) |
 | `paper/` | The whitepaper. Figures come from the CSV files (generated from `template.md`) |
 | `CHANGELOG.md` | What changed in each release and correction |
+| `CITATION.cff` | How to cite Dobara |
 | `docs/SECOND_READER_PACKET.md` | Every accepted pair, reply and other gap, to check by hand |
 | `docs/MISSING_AUDITS.md` | What we searched for and did not find |
 | `docs/RED_TEAM_AUDIT.md` | Flaws found in this project, and the test for each |
@@ -86,8 +101,6 @@ This matters. Assam's fire station requirement was 1,670 in one audit and 202 in
 ## Limits
 
 - The set of audits is what we found by searching. It is not a complete register.
-- One reader chose the findings, comparisons and replies. A second person should check them before anyone relies on them in public.
+- One reader chose and classed the findings, comparisons and replies. No independent outside reader has signed off yet, so check the linked page before relying on a row.
 - An audit describes its own period. Things may have changed since.
 - This is not legal advice, and it is not a government website.
-
-Code is under the MIT licence, data and text under CC BY 4.0. See `NOTICE.md`.

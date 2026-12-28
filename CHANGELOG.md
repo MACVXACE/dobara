@@ -2,6 +2,12 @@
 
 Corrections to published figures, quotes, dates and classes are listed here, newest first. Row IDs match the last part of the link to each reading.
 
+## 28 December 2026: release 2.0.0
+
+- No figure, quote, date or class changed.
+- The verification note in the README, on the methodology page, in the packet and in the paper now says exactly what has been checked and what has not.
+- Added a citation file in CFF format.
+
 ## 26 December 2026: final pass, data frozen
 
 - Added `TS18-MSB`: Telangana had not inspected the construction of 2,034 high-rise buildings that held provisional NOCs (2018 report, PDF page 127).

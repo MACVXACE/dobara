@@ -67,6 +67,17 @@
   urlcolor={Blue},
   pdfcreator={LaTeX via pandoc}}
 
+\ifXeTeX
+\special{pdf:trailerid [ <50c29861ee7295db29ca01cda95e6d54> <50c29861ee7295db29ca01cda95e6d54> ]}
+\fi
+\ifPDFTeX
+\pdftrailerid{}
+\pdftrailer{/ID [ <50c29861ee7295db29ca01cda95e6d54> <50c29861ee7295db29ca01cda95e6d54> ]}
+\fi
+\ifLuaTeX
+\pdfvariable trailerid {[ <50c29861ee7295db29ca01cda95e6d54> <50c29861ee7295db29ca01cda95e6d54> ]}
+\fi
+
 \title{Found again: what repeat CAG audits show about Indian fire
 services}
 \author{Dobara project}
@@ -470,9 +481,12 @@ report records no reply. None of these is counted as a promise.
 \tightlist
 \item
   One reader chose and classed the findings, comparisons and replies. A
-  second reader has not yet checked them.
-  \texttt{docs/SECOND\_READER\_PACKET.md} lists every accepted pair and
-  reply for that check.
+  script finds all 260 quotes on their cited pages in the 30 hashed
+  sources, and a structured second pass by the project led to the
+  corrections in \texttt{CHANGELOG.md}. No independent outside reader
+  has signed off. That review is still open:
+  \texttt{docs/SECOND\_READER\_PACKET.md} lists every entry, and
+  corrections are tracked in public on GitHub Issues.
 \item
   States are audited at different times and in different depth. The
   counts should not be turned into rates or rankings.

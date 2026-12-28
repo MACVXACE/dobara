@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use Dobara, please cite it as below. For a single figure, cite the CAG report and paragraph as well."
+type: dataset
+title: "Dobara: repeat findings in CAG audits of Indian fire services"
+abstract: >-
+  A reproducible, longitudinal ledger of findings from 28 audits by the Comptroller and Auditor
+  General of India (CAG) covering 13 State and Union Territory fire services, and of the
+  government replies those audits record. It holds 164 findings, 82 reply entries and 260 verbatim
+  quotes, each tied to a page of a SHA-256-hashed official source. Of 69 pairs of readings on
+  the same subject, 44 were declined because the audits did not measure the same thing or the
+  reports leave it unclear. The dataset describes what CAG reported. It does not show why a gap
+  stayed open, who is responsible, or what the position is today.
+authors:
+  - family-names: Bajpai
+    given-names: Varun
+    orcid: "https://orcid.org/0009-0008-3604-7579"
+version: 2.0.0
+repository-code: "https://github.com/MACVXACE/dobara"
+url: "https://macvxace.github.io/dobara/"
+keywords:
+  - fire services
+  - public audit
+  - Comptroller and Auditor General of India
+  - government accountability
+  - longitudinal data
+  - open data
+  - India

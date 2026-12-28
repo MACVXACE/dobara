@@ -35,7 +35,7 @@ def main():
     others = [(p, m) for p, m in found.values() if p["gap"] and p["finding_id"] not in paired]
     replies = [(name, r) for name, v in result["services"].items() for r in v["replies"]]
     out = ["# Second-reader packet", "",
-           f"One person chose and classed everything below. A second person should check it before the site is published. There are {len(pairs)} pairs of readings, {len(replies)} replies and {len(others)} other gaps.", "",
+           f"One person chose and classed everything below. It has had a structured second pass by the project, listed in `CHANGELOG.md`, but no independent outside reader has signed off. There are {len(pairs)} pairs of readings, {len(replies)} replies and {len(others)} other gaps.", "",
            "The quote is in bold, inside the text around it. For each item, ask one thing and tick one box.", "",
            "- **Pairs:** do both readings cover the same area and measure the same thing? If you hesitate, flag it.",
            "- **Replies:** does the type of reply match the words? A promise must say that something will be done. The full rule is in `docs/SPEECH_ACT_RULE.md`.", "",

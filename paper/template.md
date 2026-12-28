@@ -71,7 +71,7 @@ Of the {{promises}} promises, {{PROMISE_TIMELINED}} gave a date. {{DISAGREEMENT_
 
 # Limits
 
-- One reader chose and classed the findings, comparisons and replies. A second reader has not yet checked them. `docs/SECOND_READER_PACKET.md` lists every accepted pair and reply for that check.
+- One reader chose and classed the findings, comparisons and replies. A script finds all {{quotes}} quotes on their cited pages in the {{source_files}} hashed sources, and a structured second pass by the project led to the corrections in `CHANGELOG.md`. No independent outside reader has signed off. That review is still open: `docs/SECOND_READER_PACKET.md` lists every entry, and corrections are tracked in public on GitHub Issues.
 - States are audited at different times and in different depth. The counts should not be turned into rates or rankings.
 - CAG chooses what to look at. A subject that a later audit does not mention may have been fixed, or may not have been looked at.
 - An audit describes its own period. Things may have changed since.

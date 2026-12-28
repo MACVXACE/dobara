@@ -19,7 +19,7 @@ That a second audit will come. CAG chooses its own topics, and a State may wait 
 **4. Any unverified claim, stale figure or arithmetic mismatch?**
 Yes. The tables below list what we found and fixed. CAG's own reports have some too. The Himachal chapter prints 257 vacancies in its summary and 259 in its table. We use the table and say so.
 
-**5. Would two busy students maintain this?**
+**5. Would two busy volunteers maintain this?**
 Yes, if they treat it as event-driven. Nothing expires between audits. The part that cannot be automated is reading each quote in context.
 
 ## Flaws found in version 1, fixed in version 2
