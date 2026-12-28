@@ -1,0 +1,47 @@
+metric_id,theme,label,kind,better
+stations_total,stations,Fire stations,COUNT,up
+stations_urban,stations,Urban fire stations,COUNT,up
+stations_rural,stations,Rural fire stations,COUNT,up
+control_centres,stations,"Fire control centres (stations, sub-stations, posts)",COUNT,up
+station_shortfall_pct,stations,Fire station shortfall,RATE,down
+station_delay,stations,Completion of new fire stations,STATUS,up
+fire_tenders,vehicles,Fire tenders and pumping units,COUNT,up
+fleet,vehicles,Firefighting vehicle fleet,COUNT,up
+tender_shortfall_pct,vehicles,Fire tender shortfall,RATE,down
+rescue_shortfall_pct,vehicles,Rescue tender shortfall,RATE,down
+aerial,vehicles,High-rise rescue vehicles held,COUNT,up
+aerial_status,vehicles,High-rise rescue vehicles,STATUS,up
+ppe_proximity,vehicles,Proximity suits,COUNT,up
+ppe_breathing,vehicles,Breathing apparatus sets,COUNT,up
+ppe_entry,vehicles,Fire entry suits,COUNT,up
+vacancy_pct,manpower,Vacancy against sanctioned strength,RATE,down
+vacancy_range,manpower,Highest vacancy in any cadre,RATE,down
+fireman_vacancy_pct,manpower,Fireman and fire operator vacancy,RATE,down
+op_vacancy_pct,manpower,Operational staff shortfall,RATE,down
+staff_shortfall_pct,manpower,Staff shortfall against the norm,RATE,down
+op_staff_short,manpower,Staff in position,COUNT,up
+drivers,manpower,Drivers in position,COUNT,up
+urban_on_time_pct,response,Calls reached within the norm,RATE,up
+late_calls_pct,response,Calls reached late,RATE,down
+furthest_point_late_pct,response,Fire stations over the time limit to their furthest point,RATE,down
+response_record,response,Response time recorded,STATUS,up
+highrise_data,highrise,Record of high-rise buildings,STATUS,up
+vulnerable_survey,highrise,Survey of fire-vulnerable buildings,STATUS,up
+highrise_noc,highrise,High-rise buildings with a fire certificate,COUNT,up
+provisional_noc_inspection,highrise,Inspection of high-rise buildings with provisional fire NOCs,STATUS,up
+noc_records,highrise,Fire NOC registers,STATUS,up
+noc_applications,highrise,NOC applications not granted,RATE,down
+hazard_data,highrise,Database of hazardous industries,STATUS,up
+licensed_agency,highrise,Licensed agencies for fire safety checks,STATUS,up
+hydrants,water,Fire hydrants at strategic places,STATUS,up
+hydrants_working,water,Fire hydrants,COUNT,up
+station_water_pct,water,Fire stations with their own water source,RATE,up
+station_water,water,Hydrant and water tank at fire stations,STATUS,up
+gps,systems,GPS in fire vehicles,STATUS,up
+comms,systems,Radio communication,STATUS,up
+fire_act,law,Fire services Act,STATUS,up
+fire_rules,law,Rules under the fire Act,STATUS,up
+sfac_rules,law,Rules on the SFAC norms,STATUS,up
+fire_tax,law,Fire tax notification,STATUS,up
+fire_fund,law,Fire protection fund,STATUS,up
+cause_unknown_pct,law,Fires with cause recorded as unknown,RATE,down

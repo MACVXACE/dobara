@@ -1,0 +1,363 @@
+{
+ "schema": "dobara-summary/1",
+ "as_of": "2026-12-26",
+ "totals": {
+  "audits": 28,
+  "services": 13,
+  "multi_audit_services": 11,
+  "single_audit_services": 2,
+  "source_files": 30,
+  "quotes": 260,
+  "findings": 164,
+  "comparisons": 69,
+  "persistent_gaps": 13,
+  "same_report_gaps": 0,
+  "worsened": 2,
+  "improved": 3,
+  "count_rose": 9,
+  "documented_improvements": 12,
+  "declined": 44,
+  "not_reaudited_findings": 81,
+  "replies": 82,
+  "promises": 25,
+  "promises_open": 15,
+  "promises_gap_again": 2
+ },
+ "services": [
+  {
+   "service": "Andhra Pradesh and Telangana",
+   "states": [
+    "Andhra Pradesh",
+    "Telangana"
+   ],
+   "slug": "andhra-pradesh-and-telangana",
+   "audits": [
+    "AP-2003",
+    "AP-2013",
+    "TS-2018"
+   ],
+   "first_audit_year": "2003",
+   "latest_audit_year": "2017",
+   "repeated_gaps": [],
+   "comparisons_declined": 7,
+   "promises_not_reaudited": 1,
+   "page": "states/andhra-pradesh-and-telangana.html"
+  },
+  {
+   "service": "Assam",
+   "states": [
+    "Assam"
+   ],
+   "slug": "assam",
+   "audits": [
+    "AS-2007",
+    "AS-2018",
+    "AS-2026"
+   ],
+   "first_audit_year": "2007",
+   "latest_audit_year": "2025",
+   "repeated_gaps": [
+    {
+     "metric_id": "aerial_status",
+     "status": "REPEATED_UNRESOLVED",
+     "months": 88,
+     "two_audits": true,
+     "from_finding": "AS18-AER",
+     "to_finding": "AS26-AER"
+    },
+    {
+     "metric_id": "vacancy_pct",
+     "status": "REPEATED_WORSENED",
+     "months": 96,
+     "two_audits": true,
+     "from_finding": "AS18-MP",
+     "to_finding": "AS26-MP"
+    },
+    {
+     "metric_id": "highrise_data",
+     "status": "REPEATED_UNRESOLVED",
+     "months": 120,
+     "two_audits": true,
+     "from_finding": "AS07-HR",
+     "to_finding": "AS18-HR"
+    },
+    {
+     "metric_id": "hydrants",
+     "status": "REPEATED_UNRESOLVED",
+     "months": 88,
+     "two_audits": true,
+     "from_finding": "AS18-HY",
+     "to_finding": "AS26-HY"
+    },
+    {
+     "metric_id": "fire_tax",
+     "status": "REPEATED_UNRESOLVED",
+     "months": 124,
+     "two_audits": true,
+     "from_finding": "AS07-TAX",
+     "to_finding": "AS18-TAX"
+    }
+   ],
+   "comparisons_declined": 11,
+   "promises_not_reaudited": 5,
+   "page": "states/assam.html"
+  },
+  {
+   "service": "Bihar",
+   "states": [
+    "Bihar"
+   ],
+   "slug": "bihar",
+   "audits": [
+    "BR-2003"
+   ],
+   "first_audit_year": "2003",
+   "latest_audit_year": "2003",
+   "repeated_gaps": [],
+   "comparisons_declined": 0,
+   "promises_not_reaudited": 0,
+   "page": "states/bihar.html"
+  },
+  {
+   "service": "Delhi",
+   "states": [
+    "Delhi"
+   ],
+   "slug": "delhi",
+   "audits": [
+    "DL-2016",
+    "DL-2026"
+   ],
+   "first_audit_year": "2015",
+   "latest_audit_year": "2024",
+   "repeated_gaps": [],
+   "comparisons_declined": 7,
+   "promises_not_reaudited": 1,
+   "page": "states/delhi.html"
+  },
+  {
+   "service": "Haryana",
+   "states": [
+    "Haryana"
+   ],
+   "slug": "haryana",
+   "audits": [
+    "HR-2003"
+   ],
+   "first_audit_year": "2003",
+   "latest_audit_year": "2003",
+   "repeated_gaps": [],
+   "comparisons_declined": 0,
+   "promises_not_reaudited": 0,
+   "page": "states/haryana.html"
+  },
+  {
+   "service": "Himachal Pradesh",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "slug": "himachal-pradesh",
+   "audits": [
+    "HP-2017",
+    "HP-2022"
+   ],
+   "first_audit_year": "2016",
+   "latest_audit_year": "2021",
+   "repeated_gaps": [
+    {
+     "metric_id": "vulnerable_survey",
+     "status": "REPEATED_UNRESOLVED",
+     "months": 55,
+     "two_audits": true,
+     "from_finding": "HP17-HR",
+     "to_finding": "HP22-HR"
+    }
+   ],
+   "comparisons_declined": 4,
+   "promises_not_reaudited": 0,
+   "page": "states/himachal-pradesh.html"
+  },
+  {
+   "service": "Karnataka",
+   "states": [
+    "Karnataka"
+   ],
+   "slug": "karnataka",
+   "audits": [
+    "KA-2003",
+    "KA-2024"
+   ],
+   "first_audit_year": "2003",
+   "latest_audit_year": "2022",
+   "repeated_gaps": [],
+   "comparisons_declined": 1,
+   "promises_not_reaudited": 0,
+   "page": "states/karnataka.html"
+  },
+  {
+   "service": "Kerala",
+   "states": [
+    "Kerala"
+   ],
+   "slug": "kerala",
+   "audits": [
+    "KL-2003",
+    "KL-2017"
+   ],
+   "first_audit_year": "2003",
+   "latest_audit_year": "2016",
+   "repeated_gaps": [
+    {
+     "metric_id": "fire_rules",
+     "status": "REPEATED_UNRESOLVED",
+     "months": 166,
+     "two_audits": true,
+     "from_finding": "KL03-RU",
+     "to_finding": "KL17-RU"
+    }
+   ],
+   "comparisons_declined": 2,
+   "promises_not_reaudited": 1,
+   "page": "states/kerala.html"
+  },
+  {
+   "service": "Madhya Pradesh",
+   "states": [
+    "Madhya Pradesh"
+   ],
+   "slug": "madhya-pradesh",
+   "audits": [
+    "MP-2003",
+    "MP-2017"
+   ],
+   "first_audit_year": "2003",
+   "latest_audit_year": "2016",
+   "repeated_gaps": [
+    {
+     "metric_id": "fire_act",
+     "status": "REPEATED_UNRESOLVED",
+     "months": 166,
+     "two_audits": true,
+     "from_finding": "MP03-ACT",
+     "to_finding": "MP17-ACT"
+    }
+   ],
+   "comparisons_declined": 2,
+   "promises_not_reaudited": 1,
+   "page": "states/madhya-pradesh.html"
+  },
+  {
+   "service": "Maharashtra",
+   "states": [
+    "Maharashtra"
+   ],
+   "slug": "maharashtra",
+   "audits": [
+    "MH-2003",
+    "MH-2016",
+    "MH-2022"
+   ],
+   "first_audit_year": "2003",
+   "latest_audit_year": "2021",
+   "repeated_gaps": [],
+   "comparisons_declined": 5,
+   "promises_not_reaudited": 1,
+   "page": "states/maharashtra.html"
+  },
+  {
+   "service": "Odisha",
+   "states": [
+    "Odisha"
+   ],
+   "slug": "odisha",
+   "audits": [
+    "OD-2003",
+    "OD-2017"
+   ],
+   "first_audit_year": "2003",
+   "latest_audit_year": "2016",
+   "repeated_gaps": [
+    {
+     "metric_id": "fire_rules",
+     "status": "REPEATED_UNRESOLVED",
+     "months": 163,
+     "two_audits": true,
+     "from_finding": "OD03-RU",
+     "to_finding": "OD17-RU"
+    }
+   ],
+   "comparisons_declined": 1,
+   "promises_not_reaudited": 1,
+   "page": "states/odisha.html"
+  },
+  {
+   "service": "Puducherry",
+   "states": [
+    "Puducherry"
+   ],
+   "slug": "puducherry",
+   "audits": [
+    "PY-2003",
+    "PY-2018"
+   ],
+   "first_audit_year": "2003",
+   "latest_audit_year": "2018",
+   "repeated_gaps": [
+    {
+     "metric_id": "fire_act",
+     "status": "REPEATED_UNRESOLVED",
+     "months": 180,
+     "two_audits": true,
+     "from_finding": "PY03-ACT",
+     "to_finding": "PY18-ACT"
+    }
+   ],
+   "comparisons_declined": 1,
+   "promises_not_reaudited": 4,
+   "page": "states/puducherry.html"
+  },
+  {
+   "service": "West Bengal",
+   "states": [
+    "West Bengal"
+   ],
+   "slug": "west-bengal",
+   "audits": [
+    "WB-2001",
+    "WB-2010",
+    "WB-2021"
+   ],
+   "first_audit_year": "2001",
+   "latest_audit_year": "2019",
+   "repeated_gaps": [
+    {
+     "metric_id": "station_delay",
+     "status": "REPEATED_UNRESOLVED",
+     "months": 119,
+     "two_audits": true,
+     "from_finding": "WB10-DL",
+     "to_finding": "WB21-DL"
+    },
+    {
+     "metric_id": "fireman_vacancy_pct",
+     "status": "REPEATED_WORSENED",
+     "months": 109,
+     "two_audits": true,
+     "from_finding": "WB10-FO",
+     "to_finding": "WB21-FO"
+    },
+    {
+     "metric_id": "licensed_agency",
+     "status": "REPEATED_UNRESOLVED",
+     "months": 108,
+     "two_audits": true,
+     "from_finding": "WB10-LA",
+     "to_finding": "WB21-LA"
+    }
+   ],
+   "comparisons_declined": 3,
+   "promises_not_reaudited": 0,
+   "page": "states/west-bengal.html"
+  }
+ ]
+}

@@ -1,0 +1,4682 @@
+{
+ "AP03-FT": {
+  "recipe": "6957edf414c86a2e56e80fe91ac7a36c665ff54df94f685cde08b5535bea8c9d",
+  "mode": "EXACT_BBOX",
+  "source_id": "AP-2003",
+  "pdf_sha256": "f02e5a6ef6264c50f304cad80d50ddded6c07364bc7dc28cc0cb6f7336013509",
+  "pdf_page": 21,
+  "quote_sha256": "c12389dbf9e2762b44ee82b6aeff36cc6434e40439e4bcc697c502223a6da764",
+  "crop_pt": [
+   61.3,
+   494.7,
+   547.3,
+   624.3
+  ],
+  "words_highlighted": 9,
+  "file": "AP03-FT.webp",
+  "bytes": 24076,
+  "sha256": "3853eef110f7e450f517da4ccf9f2135ef3fba4fa55e101f748539eb4098dd58"
+ },
+ "AP03-RR": {
+  "recipe": "b498502ba9adb0ff4d267feda2e1ade55f8bc6b1b19b6b3e67e99d98d9b0d8f3",
+  "mode": "EXACT_BBOX",
+  "source_id": "AP-2003",
+  "pdf_sha256": "f02e5a6ef6264c50f304cad80d50ddded6c07364bc7dc28cc0cb6f7336013509",
+  "pdf_page": 19,
+  "quote_sha256": "33447cfdbe1324ac24738cccf8f8377c4edab137091675281570a170d1680b94",
+  "crop_pt": [
+   63.4,
+   154.9,
+   547.3,
+   323.5
+  ],
+  "words_highlighted": 31,
+  "file": "AP03-RR.webp",
+  "bytes": 34454,
+  "sha256": "aadb2e149dbcaeaa098ef196f3e53275f5f4fd127ac65d5afc2accd3409dda6d"
+ },
+ "AP03-RU": {
+  "recipe": "04700b9c3d3e8b819c3b3083f05531c02057ecf50145ea5dfb5ced8eaa63e4f3",
+  "mode": "EXACT_BBOX",
+  "source_id": "AP-2003",
+  "pdf_sha256": "f02e5a6ef6264c50f304cad80d50ddded6c07364bc7dc28cc0cb6f7336013509",
+  "pdf_page": 20,
+  "quote_sha256": "367828a337814f81db1c3ecee544aec1a0160690d8ff54ab452e3e9ce5d19e35",
+  "crop_pt": [
+   62.7,
+   524.6,
+   547.4,
+   667.4
+  ],
+  "words_highlighted": 23,
+  "file": "AP03-RU.webp",
+  "bytes": 33852,
+  "sha256": "6311f0f6dc14542b4a4bc6033bf359d6810603ddde68aaa3ca5f628dedbf060d"
+ },
+ "AP03-ST": {
+  "recipe": "d049c7c4c236e2b7c58d34fa750356b5bb769acadabcd96ca7fa56190d77c077",
+  "mode": "EXACT_BBOX",
+  "source_id": "AP-2003",
+  "pdf_sha256": "f02e5a6ef6264c50f304cad80d50ddded6c07364bc7dc28cc0cb6f7336013509",
+  "pdf_page": 18,
+  "quote_sha256": "7c2468f1370636c842e6d033d0ae96fcf8703d6c029f87a53241bdd97ac236ef",
+  "crop_pt": [
+   62.7,
+   558.2,
+   546.8,
+   694.1
+  ],
+  "words_highlighted": 14,
+  "file": "AP03-ST.webp",
+  "bytes": 24482,
+  "sha256": "2db44d5c0525f17fa334fc431aab35f199a7e29c54ec3d200e059534ee564868"
+ },
+ "AP03-VAC": {
+  "recipe": "c09e6d6907df175bfa166801c31ec25d9c109a3e840030375df7995e331a5573",
+  "mode": "EXACT_BBOX",
+  "source_id": "AP-2003",
+  "pdf_sha256": "f02e5a6ef6264c50f304cad80d50ddded6c07364bc7dc28cc0cb6f7336013509",
+  "pdf_page": 22,
+  "quote_sha256": "b0ffc55bd8213b09e45cddc672d7d64d9c94a986dfd81cfdc16b9c30a025bac3",
+  "crop_pt": [
+   62.7,
+   318.6,
+   546.8,
+   455.8
+  ],
+  "words_highlighted": 21,
+  "file": "AP03-VAC.webp",
+  "bytes": 21536,
+  "sha256": "6c7c68b9217db91692cab78c08e107d5e3563f1f2b8c817e209c95ad30db3923"
+ },
+ "AP13-FM": {
+  "recipe": "be925b35c23a54de216ba4627ef045b402fc57a7c3e373a1eb738181f77ea55e",
+  "mode": "EXACT_BBOX",
+  "source_id": "AP-2013",
+  "pdf_sha256": "7ccec8724d97446c6fae06e6adfb75c980d15345c63618c69f50789bf0adfc4d",
+  "pdf_page": 25,
+  "quote_sha256": "909701de6fdbd94b76a15b33536de56651bb6756fff3ca2ab9bdf05708721784",
+  "crop_pt": [
+   115.8,
+   345.4,
+   530.6,
+   467.6
+  ],
+  "words_highlighted": 9,
+  "file": "AP13-FM.webp",
+  "bytes": 14812,
+  "sha256": "e0df784c05cc49f339b050436c628519fc1ca5bde73f0e01ddda6bbc10c7671c"
+ },
+ "AP13-FT": {
+  "recipe": "4d9c431bec831f64b9692a46c49e8dc976db850778a853d24a36d85de3f8aade",
+  "mode": "EXACT_BBOX",
+  "source_id": "AP-2013",
+  "pdf_sha256": "7ccec8724d97446c6fae06e6adfb75c980d15345c63618c69f50789bf0adfc4d",
+  "pdf_page": 11,
+  "quote_sha256": "152a5c55b5fc1e49baa1a2780c6b67a6b990a1361384a711a5546f9587f875e1",
+  "crop_pt": [
+   115.8,
+   30.3,
+   530.7,
+   156.4
+  ],
+  "words_highlighted": 19,
+  "file": "AP13-FT.webp",
+  "bytes": 17154,
+  "sha256": "1fa4e8cfe4b1b89a328fadf9539bb6481b9add83869d01d6ab74969692ab5a44"
+ },
+ "AP13-RR": {
+  "recipe": "fc60167e7cf969c55ae65e827e2389fc1551b117975263f35724d06b0fcb0d1c",
+  "mode": "EXACT_BBOX",
+  "source_id": "AP-2013",
+  "pdf_sha256": "7ccec8724d97446c6fae06e6adfb75c980d15345c63618c69f50789bf0adfc4d",
+  "pdf_page": 13,
+  "quote_sha256": "37637bf5b2a672d3c037fb8fae01879ead5784ce0f8a15da8a2b8b03028cc215",
+  "crop_pt": [
+   115.8,
+   602.0,
+   530.6,
+   748.8
+  ],
+  "words_highlighted": 36,
+  "file": "AP13-RR.webp",
+  "bytes": 23432,
+  "sha256": "bd9e436380a5e3506b702c7ba9612fedbb08c4d2986fd3384596f309e15ff6dd"
+ },
+ "AP13-RT": {
+  "recipe": "bf803586c2f085cd077b8b7262ed76fd171e27b0e94f513f30334d92b3c507ee",
+  "mode": "EXACT_BBOX",
+  "source_id": "AP-2013",
+  "pdf_sha256": "7ccec8724d97446c6fae06e6adfb75c980d15345c63618c69f50789bf0adfc4d",
+  "pdf_page": 14,
+  "quote_sha256": "68ee97f813fb0a9b240e9f02ddd6b801e68103919f432e63076eb0168d5c207d",
+  "crop_pt": [
+   115.8,
+   30.4,
+   531.2,
+   143.2
+  ],
+  "words_highlighted": 12,
+  "file": "AP13-RT.webp",
+  "bytes": 21626,
+  "sha256": "62769e421b010f036fa8f07ec2b41e645414097ebb81487906c8c9d710bf6cfe"
+ },
+ "AP13-RU": {
+  "recipe": "908bd06d4c0634f7feeb81b5783412c4d57ab7561b404579afd52a79e298d2d7",
+  "mode": "EXACT_BBOX",
+  "source_id": "AP-2013",
+  "pdf_sha256": "7ccec8724d97446c6fae06e6adfb75c980d15345c63618c69f50789bf0adfc4d",
+  "pdf_page": 15,
+  "quote_sha256": "3e2160ae826cecac870f9632680fb3aaf782a0b4ae70caf9780265e105f5fcdc",
+  "crop_pt": [
+   115.8,
+   255.1,
+   530.7,
+   411.2
+  ],
+  "words_highlighted": 38,
+  "file": "AP13-RU.webp",
+  "bytes": 30260,
+  "sha256": "359b753b801647ad094690ee2ddb04a99ddcea663d2bdae89480abf5c8ebf748"
+ },
+ "AP13-ST": {
+  "recipe": "01d0a5cea5a2d81ac4112c71694f33b5b74e5a8995bc5f0ed93dfc51bd6442c5",
+  "mode": "EXACT_BBOX",
+  "source_id": "AP-2013",
+  "pdf_sha256": "7ccec8724d97446c6fae06e6adfb75c980d15345c63618c69f50789bf0adfc4d",
+  "pdf_page": 8,
+  "quote_sha256": "e49a71e56107e1f152bd063d43bca160620c96429d446be7df1c5c6f8be5cd60",
+  "crop_pt": [
+   115.8,
+   30.4,
+   531.2,
+   163.8
+  ],
+  "words_highlighted": 11,
+  "file": "AP13-ST.webp",
+  "bytes": 22308,
+  "sha256": "095410492193cf01e4d74206ee0bb32f1290e5617ee867428aa3963f490dbf6c"
+ },
+ "AP13-WA": {
+  "recipe": "1d7149f35b57597a29ab120ac3a81bc512eec414fd3dfa69adc32b8c0a00b54c",
+  "mode": "EXACT_BBOX",
+  "source_id": "AP-2013",
+  "pdf_sha256": "7ccec8724d97446c6fae06e6adfb75c980d15345c63618c69f50789bf0adfc4d",
+  "pdf_page": 10,
+  "quote_sha256": "042694ad1c9f3454e0db58456ad2f39d63578f4188e5f498c987eb124c9c8075",
+  "crop_pt": [
+   115.8,
+   430.3,
+   531.2,
+   564.9
+  ],
+  "words_highlighted": 20,
+  "file": "AP13-WA.webp",
+  "bytes": 24408,
+  "sha256": "a0a091775e5097f512212b80c8e932bd8f8303e8b9d5a3a9ef9f9b6cdc88df3c"
+ },
+ "AS07-AER": {
+  "recipe": "4dfce054060e1c4eff68f57e2e4db0a73def9d376f98c641e69dfc89a9f3654b",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2007",
+  "pdf_sha256": "ebb66e41312e14df1ea42b14c38189b50a1dd20b6b67e5d867c25886ee66ece9",
+  "pdf_page": 8,
+  "quote_sha256": "f6d9146731b7230b6d0347f9c0043fb186c1c65554f8881e6c154ae3d0f960a3",
+  "crop_pt": [
+   112.1,
+   329.1,
+   530.5,
+   479.0
+  ],
+  "words_highlighted": 24,
+  "file": "AS07-AER.webp",
+  "bytes": 36360,
+  "sha256": "4a352d873b73c553c2d5960cf1ecd6e2502fee46bdf4730d247254dea320c028"
+ },
+ "AS07-CU": {
+  "recipe": "a5a45244f0dbb0547a865dcaf7137d4e0a8416beabbff805b72f79dfe7f4da07",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2007",
+  "pdf_sha256": "ebb66e41312e14df1ea42b14c38189b50a1dd20b6b67e5d867c25886ee66ece9",
+  "pdf_page": 15,
+  "quote_sha256": "5db78fceee476d362f6f311dea4156c08df2aa47e6870af1b9cef49b8e2d6eb4",
+  "crop_pt": [
+   91.6,
+   80.4,
+   554.2,
+   227.6
+  ],
+  "words_highlighted": 10,
+  "file": "AS07-CU.webp",
+  "bytes": 29772,
+  "sha256": "33657b1748db270b2dd37084e176c284bac50eaa9fba2f27833502a5d569b180"
+ },
+ "AS07-FT": {
+  "recipe": "652db3c73664aa455edfcc2b6ad7a86e5e4eed59b0b2bce3d705366ca19e0af1",
+  "mode": "FULL_PAGE_FALLBACK",
+  "source_id": "AS-2007",
+  "pdf_sha256": "ebb66e41312e14df1ea42b14c38189b50a1dd20b6b67e5d867c25886ee66ece9",
+  "pdf_page": 8,
+  "quote_sha256": "219b56bbf953889acb8d9673d99bbe2293984b7248453d5cd1d0b182bd1e5b02",
+  "crop_pt": [
+   0,
+   0,
+   612.0,
+   792.0
+  ],
+  "words_highlighted": 0,
+  "file": "AS07-FT.webp",
+  "bytes": 92244,
+  "sha256": "18361129b5a410a0071ffbb78809b0e37b0690c4d563182fadf91f492df0f05d"
+ },
+ "AS07-HR": {
+  "recipe": "cd513f2259104c6875d54b952b97506c7d672018e8ba1e3af4635f82f00fce79",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2007",
+  "pdf_sha256": "ebb66e41312e14df1ea42b14c38189b50a1dd20b6b67e5d867c25886ee66ece9",
+  "pdf_page": 13,
+  "quote_sha256": "9b27cbb233f615cd98aad49b275a807891726804106c574f62b0e13ebb07aa36",
+  "crop_pt": [
+   115.5,
+   112.0,
+   530.5,
+   272.2
+  ],
+  "words_highlighted": 32,
+  "file": "AS07-HR.webp",
+  "bytes": 39504,
+  "sha256": "e7de5c0683443ab35c5354e9b1983bc26867e4477fa4b4aeb323c10a31fb5935"
+ },
+ "AS07-MP": {
+  "recipe": "e45e3f462e2937b3244cc85dbad995535cb57a106f9a36630c6274599e5191ff",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2007",
+  "pdf_sha256": "ebb66e41312e14df1ea42b14c38189b50a1dd20b6b67e5d867c25886ee66ece9",
+  "pdf_page": 6,
+  "quote_sha256": "7747418b9c0a7aa14f7d4b7d192f90afe682354a25be26df27ff82906e539c43",
+  "crop_pt": [
+   67.7,
+   627.4,
+   532.1,
+   725.7
+  ],
+  "words_highlighted": 6,
+  "file": "AS07-MP.webp",
+  "bytes": 12696,
+  "sha256": "c5aea39054078127c330200095cabb3f7d82326b77d080f22209bd5d06e8e5bd"
+ },
+ "AS07-ST-R": {
+  "recipe": "e91bbcd6a1b6a2f9c0f5d53fe8de6a5766133df5970b00990789ad2772522a81",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2007",
+  "pdf_sha256": "ebb66e41312e14df1ea42b14c38189b50a1dd20b6b67e5d867c25886ee66ece9",
+  "pdf_page": 4,
+  "quote_sha256": "0a7a8facc7a22e9721c43680d63aa61ab33f3577f52b7dfe079fee96af63e656",
+  "crop_pt": [
+   115.5,
+   582.3,
+   530.5,
+   725.7
+  ],
+  "words_highlighted": 46,
+  "file": "AS07-ST-R.webp",
+  "bytes": 22090,
+  "sha256": "5374fb065c446d36db8ab6795d93449b9e9e6442b930acfbd3c895632c86c638"
+ },
+ "AS07-ST-U": {
+  "recipe": "e91bbcd6a1b6a2f9c0f5d53fe8de6a5766133df5970b00990789ad2772522a81",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2007",
+  "pdf_sha256": "ebb66e41312e14df1ea42b14c38189b50a1dd20b6b67e5d867c25886ee66ece9",
+  "pdf_page": 4,
+  "quote_sha256": "0a7a8facc7a22e9721c43680d63aa61ab33f3577f52b7dfe079fee96af63e656",
+  "crop_pt": [
+   115.5,
+   582.3,
+   530.5,
+   725.7
+  ],
+  "words_highlighted": 46,
+  "file": "AS07-ST-U.webp",
+  "bytes": 22090,
+  "sha256": "5374fb065c446d36db8ab6795d93449b9e9e6442b930acfbd3c895632c86c638"
+ },
+ "AS07-TAX": {
+  "recipe": "4bb6eac147bac693d74ae7e89208d59cc76a43b9ddb98439bc191c4553333c25",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2007",
+  "pdf_sha256": "ebb66e41312e14df1ea42b14c38189b50a1dd20b6b67e5d867c25886ee66ece9",
+  "pdf_page": 4,
+  "quote_sha256": "29d3824591baea66751c41917f88be408e12d0f7d9e641dfd8aa1d36ba31fc9a",
+  "crop_pt": [
+   115.5,
+   395.4,
+   530.5,
+   528.4
+  ],
+  "words_highlighted": 14,
+  "file": "AS07-TAX.webp",
+  "bytes": 33754,
+  "sha256": "d7a5d21181dae247c78e97259cc4f39b034d82045f350d3668c7898c3ff54c15"
+ },
+ "AS18-AER": {
+  "recipe": "320ae7c83fcbb1c34a0d80dd662a755f343a8be7fab75441c6a5993cec9b0ca3",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 25,
+  "quote_sha256": "4270e0e3269d2bdd1be5f876541235efc0b3d888789fbd4d9de68ad73a6be528",
+  "crop_pt": [
+   79.4,
+   455.3,
+   535.5,
+   619.4
+  ],
+  "words_highlighted": 31,
+  "file": "AS18-AER.webp",
+  "bytes": 35278,
+  "sha256": "ae4ee25e82aa8e04f0bbf9f160690f48d46fea8e79fc8b1b43704c82f8876c9b"
+ },
+ "AS18-BA": {
+  "recipe": "72dc838e2f08447e9efccf6f4a5d520b275ea9878f753556dedd4ba312c3bc50",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 25,
+  "quote_sha256": "faadfe00d8f29d0a97fcd97d5e6a44e1f52dadac3f3603a5bde1eb9e50d60bd5",
+  "crop_pt": [
+   79.4,
+   543.4,
+   535.5,
+   693.9
+  ],
+  "words_highlighted": 28,
+  "file": "AS18-BA.webp",
+  "bytes": 28102,
+  "sha256": "7123845e5fcede335c8c67f7d3a68dab41b9a1995d410cfa21c9676773a45eea"
+ },
+ "AS18-CU": {
+  "recipe": "4355ea42195a92e39e507e08b100def114506d5f2c9ae8a844ac2e77751529de",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 12,
+  "quote_sha256": "1e67bd4ac62132115d834438b795bb1e001b8085a262a4afeec9dc62f7834f76",
+  "crop_pt": [
+   72.8,
+   341.2,
+   535.5,
+   517.6
+  ],
+  "words_highlighted": 16,
+  "file": "AS18-CU.webp",
+  "bytes": 39904,
+  "sha256": "366aa7e157fe93cb20b280e89ec9ce5d2c36d7502e2c6056dca53c3c0492b4d5"
+ },
+ "AS18-EN": {
+  "recipe": "72dc838e2f08447e9efccf6f4a5d520b275ea9878f753556dedd4ba312c3bc50",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 25,
+  "quote_sha256": "faadfe00d8f29d0a97fcd97d5e6a44e1f52dadac3f3603a5bde1eb9e50d60bd5",
+  "crop_pt": [
+   79.4,
+   543.4,
+   535.5,
+   693.9
+  ],
+  "words_highlighted": 28,
+  "file": "AS18-EN.webp",
+  "bytes": 28102,
+  "sha256": "7123845e5fcede335c8c67f7d3a68dab41b9a1995d410cfa21c9676773a45eea"
+ },
+ "AS18-FT": {
+  "recipe": "3227486e8aeab03e7b427868f3ab930eecaa36fa64fc6e50b908a96b75ded250",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 22,
+  "quote_sha256": "5de195b750a0266f8a182dd930022f8662d134f0f683c5a1050757021f99c9e2",
+  "crop_pt": [
+   79.4,
+   431.9,
+   535.6,
+   803.0
+  ],
+  "words_highlighted": 23,
+  "file": "AS18-FT.webp",
+  "bytes": 47526,
+  "sha256": "1a07c2ed482876e31ad1d7333b725b3d2133db9bfb6c56d023e274a4e77f6883"
+ },
+ "AS18-GPS": {
+  "recipe": "533b8747b1d087a45646c0f3780289c8d9de05b836fd824c02d758abe0d0d0a9",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 24,
+  "quote_sha256": "90ee72f070d6ceaf35cf05ddd3755cb67363066b6d549dde5db83508cc5ffc84",
+  "crop_pt": [
+   79.4,
+   549.6,
+   535.6,
+   693.9
+  ],
+  "words_highlighted": 9,
+  "file": "AS18-GPS.webp",
+  "bytes": 28014,
+  "sha256": "0a72729b3a206e79e3730a02d5d811581db279ab1c2e3179d308eefeb8b10bd9"
+ },
+ "AS18-HR": {
+  "recipe": "16f7304fef7556c23151a32bbdfbfa453287834a706b2ee96b89f687f6b165b4",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 14,
+  "quote_sha256": "fdd1d625cf588c0210831e87743ddc18e95f4b684f76bbecba98bb13bbe5a8b7",
+  "crop_pt": [
+   79.4,
+   90.1,
+   535.5,
+   218.9
+  ],
+  "words_highlighted": 16,
+  "file": "AS18-HR.webp",
+  "bytes": 28524,
+  "sha256": "00beceac230ee8d3e785b69dd8b5864470eb45edaac906ea846142aad7da01d9"
+ },
+ "AS18-HY": {
+  "recipe": "8755281627c494808c22619b40097cfa7b529d7887faf8754e13670d217620c2",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 24,
+  "quote_sha256": "ecbe1d73ce2194128b83639e1ce5ee28bbe071856f6c4b099a4bfa3c1ec40422",
+  "crop_pt": [
+   79.4,
+   42.6,
+   535.6,
+   203.9
+  ],
+  "words_highlighted": 24,
+  "file": "AS18-HY.webp",
+  "bytes": 29614,
+  "sha256": "fd6612015634a10e3e501e8644c69a0ff15d81ce0a40cd2e1866c606f5bae5b3"
+ },
+ "AS18-MP": {
+  "recipe": "67028deeb770c2855ec01b16b17f4bf21e65e97551a225eb2880fb8c59702e55",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 26,
+  "quote_sha256": "bfa9471f461fcb5c404c640f257a7c3c83bff5dbfa82ec6f1d180fcdb61ffdba",
+  "crop_pt": [
+   79.4,
+   543.5,
+   535.4,
+   667.1
+  ],
+  "words_highlighted": 7,
+  "file": "AS18-MP.webp",
+  "bytes": 13778,
+  "sha256": "de826da2605ac5934d5617a3bf711cbb2fe7e7819474848e0fa913de8869f785"
+ },
+ "AS18-PX": {
+  "recipe": "72dc838e2f08447e9efccf6f4a5d520b275ea9878f753556dedd4ba312c3bc50",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 25,
+  "quote_sha256": "faadfe00d8f29d0a97fcd97d5e6a44e1f52dadac3f3603a5bde1eb9e50d60bd5",
+  "crop_pt": [
+   79.4,
+   543.4,
+   535.5,
+   693.9
+  ],
+  "words_highlighted": 28,
+  "file": "AS18-PX.webp",
+  "bytes": 28102,
+  "sha256": "7123845e5fcede335c8c67f7d3a68dab41b9a1995d410cfa21c9676773a45eea"
+ },
+ "AS18-RT": {
+  "recipe": "ad242c0ac5800588eb9f681fba8e36085cc173a2bf21b3cde3247d12a9d96021",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 22,
+  "quote_sha256": "fdb21ae780795ba17f1ede5d8d9e4dc2cd45559a767f9251595c45788e252608",
+  "crop_pt": [
+   79.4,
+   42.6,
+   535.6,
+   187.2
+  ],
+  "words_highlighted": 17,
+  "file": "AS18-RT.webp",
+  "bytes": 25514,
+  "sha256": "be44d8cfbb9949e1a1b0713d8ddefb98a53fa14b760ba9232f6bb1939c15ba40"
+ },
+ "AS18-ST": {
+  "recipe": "19e03b8e8c9177d8cf4babd8958a92ce07376ee26b8d09f556833057939489de",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 20,
+  "quote_sha256": "b87386d36574378e46d8db3a9071059dc541c4146f4513fe4c3328ef7aea5470",
+  "crop_pt": [
+   79.4,
+   669.1,
+   535.4,
+   755.9
+  ],
+  "words_highlighted": 8,
+  "file": "AS18-ST.webp",
+  "bytes": 11512,
+  "sha256": "76b7c7c68dc9b3e63c9ba80ce9375249d993fee9d468e10cdf3fd6a7581ad655"
+ },
+ "AS18-ST-R": {
+  "recipe": "e86f76604d66caeb169e0dca793f38d3891b66b4e28222ce818e62751572b33b",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 20,
+  "quote_sha256": "70f2760c21b4c89d6102fb83fd0f9c6b78316a05acf47d7c3f1719ca97199690",
+  "crop_pt": [
+   79.4,
+   658.7,
+   535.4,
+   755.9
+  ],
+  "words_highlighted": 8,
+  "file": "AS18-ST-R.webp",
+  "bytes": 12410,
+  "sha256": "28c20ff3fb72d43f5b63c8195e8e9bb1cde2b6df1b61121573653065bcc5cedb"
+ },
+ "AS18-ST-U": {
+  "recipe": "fc08c17771a3f781540944a98121bfca916f97d018d932dec7b0055e64f5e886",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 20,
+  "quote_sha256": "29f97695b0c481eb4a0d1f2dc7f0111cd06f9f403f9eae2643e35a502ed943b2",
+  "crop_pt": [
+   79.4,
+   658.7,
+   535.4,
+   755.9
+  ],
+  "words_highlighted": 8,
+  "file": "AS18-ST-U.webp",
+  "bytes": 12232,
+  "sha256": "fa8b8e0c326a49f24249572f3121d6b0c9fadb0fc2cf5a7b6487229753de05bf"
+ },
+ "AS18-TAX": {
+  "recipe": "aabd280e7f30d19b9cd2457565db559a8576b342422f400d9421042a9ad4f3a9",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 11,
+  "quote_sha256": "27ff8cdee7be96649e2de40cb4f69c5eb3ebcc5b8e28ab5c6947e1a76afbc6e6",
+  "crop_pt": [
+   79.4,
+   120.1,
+   535.4,
+   249.4
+  ],
+  "words_highlighted": 12,
+  "file": "AS18-TAX.webp",
+  "bytes": 25570,
+  "sha256": "2867159967fce8813d203923f39f3fb2d9a7da1cf9f156fc4b9cf56f22800896"
+ },
+ "AS26-AER": {
+  "recipe": "5db507cb7ba5bef67d90810a6b436d90a8a5aa26aca76f548fbd16509bb93ee9",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 114,
+  "quote_sha256": "c08394740f5f27c475fd01b1d3114cfc3dae1cfe33e0051d40899d56a088afc1",
+  "crop_pt": [
+   83.5,
+   61.0,
+   523.1,
+   183.1
+  ],
+  "words_highlighted": 30,
+  "file": "AS26-AER.webp",
+  "bytes": 21874,
+  "sha256": "e8c6074586cf7d502591f1ef370b741289ac90ff6a1c90ef0483a9b4978a12c5"
+ },
+ "AS26-BA": {
+  "recipe": "ea8d1c5e82749fc0884e77e25d701fabe62386668f3a9e62f3416bf4afb233bb",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 114,
+  "quote_sha256": "ca8c8874b053b8070cc4c725a927a318dc0d383c5bf2213259bd46a89b623bf6",
+  "crop_pt": [
+   83.5,
+   91.2,
+   523.1,
+   402.4
+  ],
+  "words_highlighted": 22,
+  "file": "AS26-BA.webp",
+  "bytes": 26188,
+  "sha256": "a61237a770654d1dc29508ec4d029c3c3a8c7edf6898922ccc75058ee6517a92"
+ },
+ "AS26-CU": {
+  "recipe": "cd4ae16937fd4f76010f3b890c7c21f93eeae89b2e6e0f5549e7fd16c63cc054",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 102,
+  "quote_sha256": "c669579930a92d5f41b2312480174754edcef5ea3650f84cb73f54b70a5c4348",
+  "crop_pt": [
+   83.5,
+   616.7,
+   523.0,
+   740.1
+  ],
+  "words_highlighted": 11,
+  "file": "AS26-CU.webp",
+  "bytes": 28208,
+  "sha256": "cfceb61846a9ac4dc9f7e837fee485e8cb172ad75bedcb2c6d243d985d9ca026"
+ },
+ "AS26-EN": {
+  "recipe": "ea8d1c5e82749fc0884e77e25d701fabe62386668f3a9e62f3416bf4afb233bb",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 114,
+  "quote_sha256": "ca8c8874b053b8070cc4c725a927a318dc0d383c5bf2213259bd46a89b623bf6",
+  "crop_pt": [
+   83.5,
+   91.2,
+   523.1,
+   402.4
+  ],
+  "words_highlighted": 22,
+  "file": "AS26-EN.webp",
+  "bytes": 26188,
+  "sha256": "a61237a770654d1dc29508ec4d029c3c3a8c7edf6898922ccc75058ee6517a92"
+ },
+ "AS26-FT": {
+  "recipe": "7323e096e4e615f7f6d9a70801f246768356641ebf9eb3cc92b01268312c4aba",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 108,
+  "quote_sha256": "87811c1c07413523971f4b98d2db7c6e0c2fcbe1cc4efdf08f52464ca709c546",
+  "crop_pt": [
+   75.7,
+   324.5,
+   530.4,
+   826.0
+  ],
+  "words_highlighted": 45,
+  "file": "AS26-FT.webp",
+  "bytes": 78588,
+  "sha256": "4751f31e6f1f2db81be77a070a8e8972b1ed9d7e478fd5fa28e00731b0f76bbe"
+ },
+ "AS26-GPS": {
+  "recipe": "3f7f9e7404f2d7e303114461a135d291f0ac1bba05565a1b02a1dc547069266b",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 110,
+  "quote_sha256": "84968e56ccf65efc1ebb0f361a9d4d8fcaa0b4d7e157b9e95b73c80c0a85174c",
+  "crop_pt": [
+   83.5,
+   535.3,
+   523.0,
+   674.6
+  ],
+  "words_highlighted": 18,
+  "file": "AS26-GPS.webp",
+  "bytes": 30598,
+  "sha256": "ef3bc09a4c06ed6b751f57655cc94534af4f6bcbac8b7775345ec2edaa96f536"
+ },
+ "AS26-HR": {
+  "recipe": "f4b26c3a1033abd333b080714f0a086fe9516370c410aeb6510d739610d3b568",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 104,
+  "quote_sha256": "ed85a4928eb85088a1c0231478444fb2e1eeab58cc38996e58cbb68dc7935306",
+  "crop_pt": [
+   83.5,
+   318.5,
+   523.1,
+   542.9
+  ],
+  "words_highlighted": 50,
+  "file": "AS26-HR.webp",
+  "bytes": 46090,
+  "sha256": "28fd53e72dfb256eebe185a071a56c937557ad7e63bbc0981a48bee8f4876a13"
+ },
+ "AS26-HY": {
+  "recipe": "79613583f96c32b91694a5a268cc60a3fb0d8afc82bc418c0c6857ab27fb935b",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 109,
+  "quote_sha256": "28f3383dd417961e86eb9272ea5ba7b15deed4bb94090cc924ddf843e48228dd",
+  "crop_pt": [
+   119.5,
+   372.1,
+   559.0,
+   544.1
+  ],
+  "words_highlighted": 24,
+  "file": "AS26-HY.webp",
+  "bytes": 24370,
+  "sha256": "43095ca16e66ac55b658fb32c811ebd771846e19a887f64faed270da53c02c21"
+ },
+ "AS26-LAW": {
+  "recipe": "4e68081a6e2deee346418f50c98ad668620ecfd143cede10da215de6a730ca21",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 100,
+  "quote_sha256": "3be0346c963c6a7a23ea2abac3ef73237b726c619cf7f4e296984cee5766720f",
+  "crop_pt": [
+   83.5,
+   224.1,
+   523.0,
+   378.4
+  ],
+  "words_highlighted": 22,
+  "file": "AS26-LAW.webp",
+  "bytes": 26652,
+  "sha256": "ee25e58e1c16f403ceab157fcea27ff9ffe00be0ab2f8c25137dc6a696fa9ac9"
+ },
+ "AS26-MP": {
+  "recipe": "bfefc81c6543982f215a314e960c82e3b2bc9b145c797664497c400bc4641cfe",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 115,
+  "quote_sha256": "16fea85db5c71c033e8208ab797582382115a2c76dd6ef6e12d7642a1fdb7b05",
+  "crop_pt": [
+   118.4,
+   147.4,
+   559.1,
+   287.2
+  ],
+  "words_highlighted": 7,
+  "file": "AS26-MP.webp",
+  "bytes": 17018,
+  "sha256": "bf0e913d6047542f6942bf13cf4eb3dab16dd08d704c5d15b4fc2e0dc777b525"
+ },
+ "AS26-PX": {
+  "recipe": "ea8d1c5e82749fc0884e77e25d701fabe62386668f3a9e62f3416bf4afb233bb",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 114,
+  "quote_sha256": "ca8c8874b053b8070cc4c725a927a318dc0d383c5bf2213259bd46a89b623bf6",
+  "crop_pt": [
+   83.5,
+   91.2,
+   523.1,
+   402.4
+  ],
+  "words_highlighted": 22,
+  "file": "AS26-PX.webp",
+  "bytes": 26188,
+  "sha256": "a61237a770654d1dc29508ec4d029c3c3a8c7edf6898922ccc75058ee6517a92"
+ },
+ "AS26-RT": {
+  "recipe": "5b7f3501dd9d53dbf9179ab4be027cbe3edd7922bc4b5feaa1bef45bed3077fd",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 113,
+  "quote_sha256": "1240bb6488aaf75b1d955c8489a921cb312dd2efc78f8cd99089bd537be639da",
+  "crop_pt": [
+   119.5,
+   61.0,
+   559.0,
+   187.0
+  ],
+  "words_highlighted": 2,
+  "file": "AS26-RT.webp",
+  "bytes": 4664,
+  "sha256": "1dcb22321e52340b16db9456d833c63c75cf5cb8def887a94d15453d9daa853e"
+ },
+ "AS26-ST": {
+  "recipe": "44cada437b8f2bf1bf8641056a80df44b3f55f7500994b4d18584747b583717d",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 107,
+  "quote_sha256": "3fd83bddd794eeed2162b5fb72e31206f92b5b74c30a1446471fb97f48600c19",
+  "crop_pt": [
+   119.5,
+   423.1,
+   559.0,
+   562.4
+  ],
+  "words_highlighted": 23,
+  "file": "AS26-ST.webp",
+  "bytes": 30334,
+  "sha256": "36a77fe92ebe815790c567170db61d5ccf77286fff4108557bd8029765372c79"
+ },
+ "BR03-HR": {
+  "recipe": "49a00fe0ec84b45b78f12c35863937a1832b434a062ef02311f9a91a9b468a77",
+  "mode": "EXACT_BBOX",
+  "source_id": "BR-2003",
+  "pdf_sha256": "7923a775c78723cb60f8fb24af6b6faadc1ab36ea6c862b08d1790a1b3dccf77",
+  "pdf_page": 53,
+  "quote_sha256": "74bf53f292b0532f597e91aeb93138c67c4f192b30180af602eaf681abf81000",
+  "crop_pt": [
+   61.3,
+   356.1,
+   547.4,
+   502.4
+  ],
+  "words_highlighted": 13,
+  "file": "BR03-HR.webp",
+  "bytes": 31462,
+  "sha256": "c91b85a32ac92649b628e1783648e5bb1532100ed8bd4f61f287e4dce4499b2f"
+ },
+ "BR03-HY": {
+  "recipe": "db9768cebdd83f34e65962536888522a02aeeb7590522a412cc89b5b22bfd4f4",
+  "mode": "EXACT_BBOX",
+  "source_id": "BR-2003",
+  "pdf_sha256": "7923a775c78723cb60f8fb24af6b6faadc1ab36ea6c862b08d1790a1b3dccf77",
+  "pdf_page": 52,
+  "quote_sha256": "ed17e24230439781c248b9e80ca17d75f0257e00c9a5c46b9c8ef2ecf0f59ed6",
+  "crop_pt": [
+   61.3,
+   555.1,
+   547.4,
+   673.4
+  ],
+  "words_highlighted": 16,
+  "file": "BR03-HY.webp",
+  "bytes": 25544,
+  "sha256": "293c39a4c6f0d4883901e7a0153ecf6b9cc2d71a8d6d15e8edfac97138e3744c"
+ },
+ "BR03-RR": {
+  "recipe": "bba6c4e5c98e8c57b2f29cf5575d2a524f7b928adc7ba743050c24f7ad9b2c3d",
+  "mode": "EXACT_BBOX",
+  "source_id": "BR-2003",
+  "pdf_sha256": "7923a775c78723cb60f8fb24af6b6faadc1ab36ea6c862b08d1790a1b3dccf77",
+  "pdf_page": 52,
+  "quote_sha256": "f70a7dd142a5bb77f414d7b1e0610bf6375e8782745bb42f7d8742196f881de9",
+  "crop_pt": [
+   61.3,
+   463.4,
+   547.4,
+   584.2
+  ],
+  "words_highlighted": 10,
+  "file": "BR03-RR.webp",
+  "bytes": 26356,
+  "sha256": "714fdce7b24f622864d28f7458f16d3eb09ee9300019127db5bd488315978fba"
+ },
+ "BR03-RU": {
+  "recipe": "aab654b6a48b32dc1b840852434d8f8adfdab56571130bd029266adeccbe83a1",
+  "mode": "EXACT_BBOX",
+  "source_id": "BR-2003",
+  "pdf_sha256": "7923a775c78723cb60f8fb24af6b6faadc1ab36ea6c862b08d1790a1b3dccf77",
+  "pdf_page": 48,
+  "quote_sha256": "0b8f3ba440216f7132a3ad79981b3fd72ba8bbf036bdeb0d1e967d858f175f27",
+  "crop_pt": [
+   166.3,
+   455.2,
+   547.4,
+   597.8
+  ],
+  "words_highlighted": 22,
+  "file": "BR03-RU.webp",
+  "bytes": 26638,
+  "sha256": "aa2b9b94c114aadf409036b4268dbfd62a4b74dd36d2461c2d50c7c4034cc7cf"
+ },
+ "BR03-ST": {
+  "recipe": "b143529b8e84fbf6086c12ace968148fbaac35ee22ec2c4587b8f202edcad3bc",
+  "mode": "EXACT_BBOX",
+  "source_id": "BR-2003",
+  "pdf_sha256": "7923a775c78723cb60f8fb24af6b6faadc1ab36ea6c862b08d1790a1b3dccf77",
+  "pdf_page": 50,
+  "quote_sha256": "db1332941975d24fb7e66889ae675a72ef96584046f577ae30b9cbb34cba5f77",
+  "crop_pt": [
+   61.3,
+   105.0,
+   547.3,
+   260.7
+  ],
+  "words_highlighted": 27,
+  "file": "BR03-ST.webp",
+  "bytes": 37944,
+  "sha256": "2b817b66953483e4850fea415fcdb432323c9e58e11d9ea8eb603a2cfd2331d7"
+ },
+ "BR03-VAC": {
+  "recipe": "151600ae0e116b5f1a2bc80a68a3c4d2d4dc7979dfe266bbeb0a25e8c93de875",
+  "mode": "EXACT_BBOX",
+  "source_id": "BR-2003",
+  "pdf_sha256": "7923a775c78723cb60f8fb24af6b6faadc1ab36ea6c862b08d1790a1b3dccf77",
+  "pdf_page": 53,
+  "quote_sha256": "029733374ee640ba93b700cab3a012c1780968b06dc0c0b0b9899d3d8dcef8d6",
+  "crop_pt": [
+   61.3,
+   651.7,
+   547.4,
+   736.5
+  ],
+  "words_highlighted": 4,
+  "file": "BR03-VAC.webp",
+  "bytes": 6980,
+  "sha256": "d8f1fe8ba490aec8a147479d65d07fb7769fc07e1f85a293c2ec61fad510fe8d"
+ },
+ "DL09-RS": {
+  "recipe": "bce6d813c5c7819f5cb504232bb8f86214edeb3ce6f595697a2fd716dff27963",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2026",
+  "pdf_sha256": "cd57db77818b09739a236726852c346cefcd3c7470e105b29127e76c97506672",
+  "pdf_page": 42,
+  "quote_sha256": "961f492fc43f1e4dc5a7fbb4c598b8d48adfc59ae5c6ace218bbc667c613b56b",
+  "crop_pt": [
+   60.0,
+   69.4,
+   463.7,
+   205.9
+  ],
+  "words_highlighted": 22,
+  "file": "DL09-RS.webp",
+  "bytes": 28856,
+  "sha256": "1d065129f8f9626c29deaad005ee58d45c5451e14f91e0630f88aca021da979a"
+ },
+ "DL09-RT": {
+  "recipe": "dcd914344ebff8f4d1ffdd3fce17ecc737a25fb3377b571f54bfc018cc7b0aa9",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2016",
+  "pdf_sha256": "ce925f566d8a81d08457c127fa883527936de4a384a1de7f5c682fad508cec73",
+  "pdf_page": 52,
+  "quote_sha256": "ce6112242e6ce37dafe2ad856c0105438acf6207acc25a5d7fc3334b86c77808",
+  "crop_pt": [
+   68.5,
+   608.2,
+   480.0,
+   724.3
+  ],
+  "words_highlighted": 14,
+  "file": "DL09-RT.webp",
+  "bytes": 23106,
+  "sha256": "d1b167ba08d633bcc6149ba8666ea7c3f2eb6cb7fe17e087541454e26968bf2a"
+ },
+ "DL09-ST": {
+  "recipe": "0f72013e91ea757514a8e654f1eaa8b903d4726ef6b7d8e2af348c16aa8726e1",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2016",
+  "pdf_sha256": "ce925f566d8a81d08457c127fa883527936de4a384a1de7f5c682fad508cec73",
+  "pdf_page": 48,
+  "quote_sha256": "23c326c2cb2b0d3915579daea39193c308fcc5ad04e217fa709929ed85d89583",
+  "crop_pt": [
+   68.5,
+   421.3,
+   480.0,
+   568.0
+  ],
+  "words_highlighted": 20,
+  "file": "DL09-ST.webp",
+  "bytes": 26100,
+  "sha256": "bf8d09a7094e808992e7f994c657eced093adb26ee59e763fe2e99837f363ae8"
+ },
+ "DL09-TS": {
+  "recipe": "bce6d813c5c7819f5cb504232bb8f86214edeb3ce6f595697a2fd716dff27963",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2026",
+  "pdf_sha256": "cd57db77818b09739a236726852c346cefcd3c7470e105b29127e76c97506672",
+  "pdf_page": 42,
+  "quote_sha256": "961f492fc43f1e4dc5a7fbb4c598b8d48adfc59ae5c6ace218bbc667c613b56b",
+  "crop_pt": [
+   60.0,
+   69.4,
+   463.7,
+   205.9
+  ],
+  "words_highlighted": 22,
+  "file": "DL09-TS.webp",
+  "bytes": 28856,
+  "sha256": "1d065129f8f9626c29deaad005ee58d45c5451e14f91e0630f88aca021da979a"
+ },
+ "DL14-RT": {
+  "recipe": "ae130d996e83228135ba264dc555c01d5c34c710f3bba48b69cfc37fd0f2d2ae",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2016",
+  "pdf_sha256": "ce925f566d8a81d08457c127fa883527936de4a384a1de7f5c682fad508cec73",
+  "pdf_page": 52,
+  "quote_sha256": "31d6e175dffbb484a5a7eed42e881c52270ca2337c266df2a531d491c418e9ca",
+  "crop_pt": [
+   68.5,
+   231.6,
+   480.0,
+   374.3
+  ],
+  "words_highlighted": 13,
+  "file": "DL14-RT.webp",
+  "bytes": 22474,
+  "sha256": "2cbbb3503e6edff753d378baa5253f89f0d2871eb0067fc6e61fb6502fa71d58"
+ },
+ "DL15-OP": {
+  "recipe": "d46df66007a412e733670dcc02f8265f73e7a16384cfafde1058dfa070653223",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2016",
+  "pdf_sha256": "ce925f566d8a81d08457c127fa883527936de4a384a1de7f5c682fad508cec73",
+  "pdf_page": 50,
+  "quote_sha256": "d9f189b5efc60f45a7159a250bbd40560607108d78ed34c0c2487d9a5145c573",
+  "crop_pt": [
+   68.5,
+   481.5,
+   480.0,
+   604.5
+  ],
+  "words_highlighted": 8,
+  "file": "DL15-OP.webp",
+  "bytes": 19968,
+  "sha256": "f547a36d43eaeb6ab42f4e91535b9811af8b1dbcb1768848eafd9580ded50709"
+ },
+ "DL16-FT": {
+  "recipe": "048e805014cb38d65783090d766b1d56c23e559e02f6bb28dc2934c53ba8a226",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2016",
+  "pdf_sha256": "ce925f566d8a81d08457c127fa883527936de4a384a1de7f5c682fad508cec73",
+  "pdf_page": 49,
+  "quote_sha256": "244d2367ee8f43b83e1f4bda3ff293f7e4072fe48660024a91874972edea98b7",
+  "crop_pt": [
+   141.0,
+   77.6,
+   552.0,
+   224.2
+  ],
+  "words_highlighted": 40,
+  "file": "DL16-FT.webp",
+  "bytes": 24152,
+  "sha256": "3c7614b3726697d2333d21ee01446eb9fdffa540431edec5928bbd4b953c586c"
+ },
+ "DL16-GPS": {
+  "recipe": "f92b8809c6e568fa5b68f046e8b8fcee00cf70da9bcb2fa13e20d3b255fe80fe",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2016",
+  "pdf_sha256": "ce925f566d8a81d08457c127fa883527936de4a384a1de7f5c682fad508cec73",
+  "pdf_page": 53,
+  "quote_sha256": "4f2401962d27b885a0cded60fcd1133ec88a356f7366df652fe99f16d803a2d8",
+  "crop_pt": [
+   141.0,
+   174.2,
+   552.0,
+   321.4
+  ],
+  "words_highlighted": 12,
+  "file": "DL16-GPS.webp",
+  "bytes": 29092,
+  "sha256": "c9021d561f4fdb863f69b05a00112f9978f8817b1b4965aeca75162f0fd0a42b"
+ },
+ "DL16-HR": {
+  "recipe": "0eb2ee5392d9ac93020e7b22df62fad07115b3b22135ea78b53e95574ca8c4ee",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2016",
+  "pdf_sha256": "ce925f566d8a81d08457c127fa883527936de4a384a1de7f5c682fad508cec73",
+  "pdf_page": 54,
+  "quote_sha256": "459ae13c6b2dca2724724f8def080b9df4ec7194aa30a1fc03e9b535e0c5f534",
+  "crop_pt": [
+   68.5,
+   194.6,
+   480.0,
+   316.6
+  ],
+  "words_highlighted": 8,
+  "file": "DL16-HR.webp",
+  "bytes": 24554,
+  "sha256": "31a9622edbc4a41b73e5a248444ef3b5c2c52c1a434a433f7480df4a4e961c53"
+ },
+ "DL16-ST": {
+  "recipe": "0d0f894685eefa2897438ea3d01b284e9f444e4adfeb55b20d197d2b8fa4978e",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2016",
+  "pdf_sha256": "ce925f566d8a81d08457c127fa883527936de4a384a1de7f5c682fad508cec73",
+  "pdf_page": 48,
+  "quote_sha256": "6c8c976133580c1091fee9841a5ed2e97fd36f3c7b1249e8ac22f4f73821cd3d",
+  "crop_pt": [
+   68.5,
+   252.7,
+   480.0,
+   390.7
+  ],
+  "words_highlighted": 26,
+  "file": "DL16-ST.webp",
+  "bytes": 30146,
+  "sha256": "423436d26be0684088113576ad1551375663cc9d992cb0910aa5fd4a5a58a861"
+ },
+ "DL24-OP": {
+  "recipe": "92705732012df0106dd018fe9dbf59476776d0d782c2dae7cb3153a31e7939c9",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2026",
+  "pdf_sha256": "cd57db77818b09739a236726852c346cefcd3c7470e105b29127e76c97506672",
+  "pdf_page": 42,
+  "quote_sha256": "582961c0c46508dd048badea34cdf2db9fa08cca42960d0f32fdb56fcc420730",
+  "crop_pt": [
+   60.0,
+   524.0,
+   463.7,
+   663.8
+  ],
+  "words_highlighted": 9,
+  "file": "DL24-OP.webp",
+  "bytes": 23112,
+  "sha256": "653a649bb6919616fa16618b81627dca83e44ef34768d1160720953b28f882f4"
+ },
+ "DL24-RS": {
+  "recipe": "bce6d813c5c7819f5cb504232bb8f86214edeb3ce6f595697a2fd716dff27963",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2026",
+  "pdf_sha256": "cd57db77818b09739a236726852c346cefcd3c7470e105b29127e76c97506672",
+  "pdf_page": 42,
+  "quote_sha256": "961f492fc43f1e4dc5a7fbb4c598b8d48adfc59ae5c6ace218bbc667c613b56b",
+  "crop_pt": [
+   60.0,
+   69.4,
+   463.7,
+   205.9
+  ],
+  "words_highlighted": 22,
+  "file": "DL24-RS.webp",
+  "bytes": 28856,
+  "sha256": "1d065129f8f9626c29deaad005ee58d45c5451e14f91e0630f88aca021da979a"
+ },
+ "DL24-RT": {
+  "recipe": "24c5f714db301cf4fdb28627e51c70e92a5d3e111a3109e357f8ca2dfa44d81e",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2026",
+  "pdf_sha256": "cd57db77818b09739a236726852c346cefcd3c7470e105b29127e76c97506672",
+  "pdf_page": 48,
+  "quote_sha256": "db55eefcb52f893cfc78e6824686477d022ba31abcb2a12cf04c4d3e65030de1",
+  "crop_pt": [
+   60.0,
+   368.3,
+   463.8,
+   509.7
+  ],
+  "words_highlighted": 17,
+  "file": "DL24-RT.webp",
+  "bytes": 25556,
+  "sha256": "8646def317cce6f31ad44cce496c8681633f472ac2ac686836158b236694a733"
+ },
+ "DL24-TS": {
+  "recipe": "bce6d813c5c7819f5cb504232bb8f86214edeb3ce6f595697a2fd716dff27963",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2026",
+  "pdf_sha256": "cd57db77818b09739a236726852c346cefcd3c7470e105b29127e76c97506672",
+  "pdf_page": 42,
+  "quote_sha256": "961f492fc43f1e4dc5a7fbb4c598b8d48adfc59ae5c6ace218bbc667c613b56b",
+  "crop_pt": [
+   60.0,
+   69.4,
+   463.7,
+   205.9
+  ],
+  "words_highlighted": 22,
+  "file": "DL24-TS.webp",
+  "bytes": 28856,
+  "sha256": "1d065129f8f9626c29deaad005ee58d45c5451e14f91e0630f88aca021da979a"
+ },
+ "DL26-GPS": {
+  "recipe": "dc90adebf91f5d712718ab5644d18351e5dec7b09aa7031ece598bd6f883d61f",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2026",
+  "pdf_sha256": "cd57db77818b09739a236726852c346cefcd3c7470e105b29127e76c97506672",
+  "pdf_page": 49,
+  "quote_sha256": "3e0020533f73da89d822514725d633d41792402dddfdc89a19bf0c0c735fea78",
+  "crop_pt": [
+   132.0,
+   436.6,
+   535.7,
+   573.0
+  ],
+  "words_highlighted": 18,
+  "file": "DL26-GPS.webp",
+  "bytes": 28178,
+  "sha256": "9c2e90c81c98c1f571d3ec84643d43531697dd9e2d22172211107982af9e3264"
+ },
+ "DL26-ST": {
+  "recipe": "e47e4feca79ff7cce5ccac88e9ce23f2fde36f699a39cc9b225443f5c5459d41",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2026",
+  "pdf_sha256": "cd57db77818b09739a236726852c346cefcd3c7470e105b29127e76c97506672",
+  "pdf_page": 41,
+  "quote_sha256": "1e7539f7ffde616fd4811a397b33802e87e37e2748176464935a0d24b4aa45d8",
+  "crop_pt": [
+   132.0,
+   218.3,
+   535.7,
+   354.7
+  ],
+  "words_highlighted": 24,
+  "file": "DL26-ST.webp",
+  "bytes": 29136,
+  "sha256": "a4485059a6feb5e0d10fa5ba60fd7962827e0eb962b975b2305cb4ed30cf3d8c"
+ },
+ "HP17-CO": {
+  "recipe": "de2791cd6ce88f0b320189aac79905e30df4ec021b37217b36130916425db586",
+  "mode": "EXACT_BBOX",
+  "source_id": "HP-2017",
+  "pdf_sha256": "ec97c7bee01d7896d0faf2d4354ae8396fc4ed44e835ab87117edd5c16abad89",
+  "pdf_page": 62,
+  "quote_sha256": "3193c16742303c468a8cadcc4b88e5ae9c5e55be56e05a525a23ab05c0c8e655",
+  "crop_pt": [
+   106.8,
+   611.3,
+   550.7,
+   745.3
+  ],
+  "words_highlighted": 20,
+  "file": "HP17-CO.webp",
+  "bytes": 31350,
+  "sha256": "7b7d3d255ed6d7659e49a07a462abd1514f9e532fac4a9f4772247eb627de41a"
+ },
+ "HP17-FL": {
+  "recipe": "e63a8dc4e96a470044d0b50205708789fa0857d79530e3b8d9f16ce66f806a90",
+  "mode": "EXACT_BBOX",
+  "source_id": "HP-2017",
+  "pdf_sha256": "ec97c7bee01d7896d0faf2d4354ae8396fc4ed44e835ab87117edd5c16abad89",
+  "pdf_page": 62,
+  "quote_sha256": "083fc785d49e29da988ee0fee9100e79c875cca964277ed0db471b5c4ea62709",
+  "crop_pt": [
+   106.8,
+   391.5,
+   550.7,
+   517.1
+  ],
+  "words_highlighted": 3,
+  "file": "HP17-FL.webp",
+  "bytes": 17732,
+  "sha256": "8a7a502f3d8aea6f29a73433496b3caa86e8339155f9ea1a9a24314cfe598747"
+ },
+ "HP17-HR": {
+  "recipe": "62a4c9e94f5a77f35733a908603ddb028fb44e9c0a36809915af3921451f4ad3",
+  "mode": "EXACT_BBOX",
+  "source_id": "HP-2017",
+  "pdf_sha256": "ec97c7bee01d7896d0faf2d4354ae8396fc4ed44e835ab87117edd5c16abad89",
+  "pdf_page": 61,
+  "quote_sha256": "ea876f4d174e12d514cbc1f16f506bd9d3e9f32017cef1f40bcf468340857d5b",
+  "crop_pt": [
+   106.8,
+   621.7,
+   550.7,
+   759.6
+  ],
+  "words_highlighted": 13,
+  "file": "HP17-HR.webp",
+  "bytes": 28462,
+  "sha256": "ca210fee570d0679ef4e52255ce05155db76f71aecc8b067cfef869df93d5597"
+ },
+ "HP17-RR": {
+  "recipe": "0a734508ac36a09b84c3d503c7e79c2172dce79f03d7eb5eb62bcf9df2c45eb3",
+  "mode": "EXACT_BBOX",
+  "source_id": "HP-2017",
+  "pdf_sha256": "ec97c7bee01d7896d0faf2d4354ae8396fc4ed44e835ab87117edd5c16abad89",
+  "pdf_page": 63,
+  "quote_sha256": "f5662792153c56222c9122683c3823eaa74622329787a9c88428ced24bccf2d0",
+  "crop_pt": [
+   106.8,
+   590.2,
+   550.6,
+   728.0
+  ],
+  "words_highlighted": 20,
+  "file": "HP17-RR.webp",
+  "bytes": 28900,
+  "sha256": "aa9f4f4206353a3428895590558e1c16dc04525e53341768ba90028b4e8cde38"
+ },
+ "HP17-ST": {
+  "recipe": "b283bc4be420b976e3d77ad3146d0dad1c3480e26aad964e597388cb4670eabc",
+  "mode": "EXACT_BBOX",
+  "source_id": "HP-2017",
+  "pdf_sha256": "ec97c7bee01d7896d0faf2d4354ae8396fc4ed44e835ab87117edd5c16abad89",
+  "pdf_page": 62,
+  "quote_sha256": "0bbb89db64051db76410a2e8d7d9db12dacd6590f1703f1cff0e2a811c0925d3",
+  "crop_pt": [
+   106.8,
+   35.4,
+   550.7,
+   149.0
+  ],
+  "words_highlighted": 24,
+  "file": "HP17-ST.webp",
+  "bytes": 24608,
+  "sha256": "372e61e683c25e1b7deebe7002a8ad4053d352b9789902b80c142960d33c9782"
+ },
+ "HP22-CC": {
+  "recipe": "36c4a81893c8c40c92519c488df6e5d05dd87bf608601267ea8c1fb9f5c11cbd",
+  "mode": "EXACT_BBOX",
+  "source_id": "HP-2022",
+  "pdf_sha256": "9890ad862b5d3cfaa8015ef518e280587ca54a8ef1324524488570d8240fe054",
+  "pdf_page": 5,
+  "quote_sha256": "c9ad3f63b23ac0140ad305bfa0e1caa45eba47c12fe020e57cdfd4bb2f289062",
+  "crop_pt": [
+   96.0,
+   625.4,
+   535.4,
+   761.3
+  ],
+  "words_highlighted": 31,
+  "file": "HP22-CC.webp",
+  "bytes": 29420,
+  "sha256": "5d724702b8632995d3f6c7cb6f721285fd98fc53e2ccf3ab90b272a3fbea30d1"
+ },
+ "HP22-CO": {
+  "recipe": "e85a9785398cce29e918776f71d2c51b23c3b1eee2a8b473af3335036a83aa22",
+  "mode": "EXACT_BBOX",
+  "source_id": "HP-2022",
+  "pdf_sha256": "9890ad862b5d3cfaa8015ef518e280587ca54a8ef1324524488570d8240fe054",
+  "pdf_page": 11,
+  "quote_sha256": "3cc69a6f1a09d6b29ed675e92c5e39d6d57bf69703c9462febfc667efe2323cc",
+  "crop_pt": [
+   96.0,
+   338.9,
+   535.4,
+   500.3
+  ],
+  "words_highlighted": 19,
+  "file": "HP22-CO.webp",
+  "bytes": 31572,
+  "sha256": "742d5bf21523e5b1ed3ef4e2cbc5bc5e88d1996ac8bc082ce86b9c5b0c6969f6"
+ },
+ "HP22-FL": {
+  "recipe": "ba720d7e99032bc4a9cb76d45db59ac9d8a7e8eb9a464fbb521fe5b55bad255c",
+  "mode": "EXACT_BBOX",
+  "source_id": "HP-2022",
+  "pdf_sha256": "9890ad862b5d3cfaa8015ef518e280587ca54a8ef1324524488570d8240fe054",
+  "pdf_page": 10,
+  "quote_sha256": "e17ce5c3081a06b8156a6811c399a2bcbd5ca4728d9abf502a881809de71ef34",
+  "crop_pt": [
+   96.0,
+   122.4,
+   535.6,
+   240.7
+  ],
+  "words_highlighted": 4,
+  "file": "HP22-FL.webp",
+  "bytes": 14534,
+  "sha256": "355eb64a99fc37421ac0f07d397f9c52ebf8399508befd5eedadc76678ba6e54"
+ },
+ "HP22-HR": {
+  "recipe": "da0b312eac7639685b4a3f21d154f5405c26241e8733d01244e39cdd486f3730",
+  "mode": "EXACT_BBOX",
+  "source_id": "HP-2022",
+  "pdf_sha256": "9890ad862b5d3cfaa8015ef518e280587ca54a8ef1324524488570d8240fe054",
+  "pdf_page": 6,
+  "quote_sha256": "d38be86bd8684fe9e3404eee80431f02a6509298d45c9fce4d7bf89c77fdb8de",
+  "crop_pt": [
+   96.0,
+   238.6,
+   535.6,
+   399.9
+  ],
+  "words_highlighted": 23,
+  "file": "HP22-HR.webp",
+  "bytes": 34042,
+  "sha256": "a3b654c17158544f1c0bf64599b8d81a4ec0d148f6f3dfbaabecce57783db282"
+ },
+ "HP22-MP": {
+  "recipe": "3e24b7eacb072119639fbba1c5bb923bb9ef86606a82b2a5190556d90d9cae6d",
+  "mode": "EXACT_BBOX",
+  "source_id": "HP-2022",
+  "pdf_sha256": "9890ad862b5d3cfaa8015ef518e280587ca54a8ef1324524488570d8240fe054",
+  "pdf_page": 12,
+  "quote_sha256": "aeb4bec6955a16c28fe86ae9fe47c426edfc8bd8ab29533fb70b95e29d8045cc",
+  "crop_pt": [
+   96.0,
+   365.3,
+   535.4,
+   497.6
+  ],
+  "words_highlighted": 5,
+  "file": "HP22-MP.webp",
+  "bytes": 15422,
+  "sha256": "092cfd3f260d9afdc7ed6d2ef452482a39edac596a649ca54a8bc060356c1ea7"
+ },
+ "HP22-RT": {
+  "recipe": "4c810ae947e190e6b4c71a5f9e39b01c8bcaf0bc163cba916ca57bf604ce32c7",
+  "mode": "EXACT_BBOX",
+  "source_id": "HP-2022",
+  "pdf_sha256": "9890ad862b5d3cfaa8015ef518e280587ca54a8ef1324524488570d8240fe054",
+  "pdf_page": 14,
+  "quote_sha256": "ba8e11433d7184209c5f692ffbd5fcf22bdb626bf4ed805a020ea7c81203870e",
+  "crop_pt": [
+   96.0,
+   216.3,
+   535.5,
+   345.1
+  ],
+  "words_highlighted": 4,
+  "file": "HP22-RT.webp",
+  "bytes": 14846,
+  "sha256": "4257a45e0c52f9dbb02504f4566396178f46662d80205ddbb140d8ae2fbd82e4"
+ },
+ "HP22-ST": {
+  "recipe": "27bf59e372a3815b59b1f1831a72df9d23aee2897590de09d7b87eb2a804eddf",
+  "mode": "EXACT_BBOX",
+  "source_id": "HP-2022",
+  "pdf_sha256": "9890ad862b5d3cfaa8015ef518e280587ca54a8ef1324524488570d8240fe054",
+  "pdf_page": 5,
+  "quote_sha256": "0fe98a40ae7f7c1a60a46cfe0989fd5f0074a3582427f2f005c9580d0efd63cb",
+  "crop_pt": [
+   96.0,
+   645.0,
+   535.4,
+   761.3
+  ],
+  "words_highlighted": 34,
+  "file": "HP22-ST.webp",
+  "bytes": 27014,
+  "sha256": "6f93d53f84fe6567d4a64e25e429686e0bd920b671adc2660fe0dddc5adaa4dc"
+ },
+ "HR03-ACT": {
+  "recipe": "5f19ced89c660f6e3450ae167a5949487021365a18937262951cc978ac802627",
+  "mode": "EXACT_BBOX",
+  "source_id": "HR-2003",
+  "pdf_sha256": "9eab79598016b398b3c083e9d6d0db016bad78786882d3c5eb8d6dc8179403ea",
+  "pdf_page": 47,
+  "quote_sha256": "a5d2f1e917aec34bcc2c33e01796f56bdb4a64ce61b2240bdf35e54006da662e",
+  "crop_pt": [
+   150.0,
+   46.3,
+   553.6,
+   136.8
+  ],
+  "words_highlighted": 9,
+  "file": "HR03-ACT.webp",
+  "bytes": 10142,
+  "sha256": "bed011c952e2f224a0777f840861d32f500f6ec9fe9cbe2c8a81f14ae4d69fbb"
+ },
+ "HR03-AER": {
+  "recipe": "dac17f0c99256d16c9c07c92fe6434453e010c728550eb0a3eaa7cf25fb30081",
+  "mode": "EXACT_BBOX",
+  "source_id": "HR-2003",
+  "pdf_sha256": "9eab79598016b398b3c083e9d6d0db016bad78786882d3c5eb8d6dc8179403ea",
+  "pdf_page": 52,
+  "quote_sha256": "91de351c122c2a759b5ca526730bad1c078fea97944145cf7042f8587ec381f2",
+  "crop_pt": [
+   37.7,
+   486.1,
+   553.5,
+   623.5
+  ],
+  "words_highlighted": 11,
+  "file": "HR03-AER.webp",
+  "bytes": 22678,
+  "sha256": "877df3e6274c7645b4d880c6dede89f3c7ccbdd7d9b911e011577e08954fb22a"
+ },
+ "HR03-FT": {
+  "recipe": "3b47c2bfa9ad0c8e90c8218c8c8a3ac7333b46c03770dbcb0b976c5763323e30",
+  "mode": "EXACT_BBOX",
+  "source_id": "HR-2003",
+  "pdf_sha256": "9eab79598016b398b3c083e9d6d0db016bad78786882d3c5eb8d6dc8179403ea",
+  "pdf_page": 52,
+  "quote_sha256": "36799c958235e935b363202f95d7d9a100137c91b472547a46389b4c569e4ed5",
+  "crop_pt": [
+   37.7,
+   177.0,
+   553.5,
+   286.0
+  ],
+  "words_highlighted": 32,
+  "file": "HR03-FT.webp",
+  "bytes": 23062,
+  "sha256": "5c7ef54caba098e6dfdd9d7928fd003270abd9789deccc81ceb64ee1d3364555"
+ },
+ "HR03-HR": {
+  "recipe": "4938a51b5df0743bd91b6836a49485cfca2590607dcdfbd74b33ae545242056d",
+  "mode": "EXACT_BBOX",
+  "source_id": "HR-2003",
+  "pdf_sha256": "9eab79598016b398b3c083e9d6d0db016bad78786882d3c5eb8d6dc8179403ea",
+  "pdf_page": 54,
+  "quote_sha256": "8ffd5d664111a7c78353131d995272a8d76a7bbd8e9acaaaded2a6d02da0cbe5",
+  "crop_pt": [
+   37.7,
+   46.3,
+   553.6,
+   171.4
+  ],
+  "words_highlighted": 17,
+  "file": "HR03-HR.webp",
+  "bytes": 27728,
+  "sha256": "54c0e032fa478f022fa5e989075ad7712130412001d380c9fdadabeb5235fb36"
+ },
+ "HR03-HY": {
+  "recipe": "847a4164f55149cf16e94b8af8cfef9b7e0e184010d8ce23602853b9f24347fb",
+  "mode": "EXACT_BBOX",
+  "source_id": "HR-2003",
+  "pdf_sha256": "9eab79598016b398b3c083e9d6d0db016bad78786882d3c5eb8d6dc8179403ea",
+  "pdf_page": 51,
+  "quote_sha256": "3572c2b9e952e88d988fbf58ea61e40da7efbaec2b94a2a05b22714ef000be54",
+  "crop_pt": [
+   37.7,
+   436.8,
+   553.6,
+   573.4
+  ],
+  "words_highlighted": 10,
+  "file": "HR03-HY.webp",
+  "bytes": 25564,
+  "sha256": "6b9bd22c8f9ae3f3ec1247c2a883650e9054204c693998e2edcd7fff04a83dc1"
+ },
+ "HR03-MP": {
+  "recipe": "60406f2255ed7271f25e2a94a1e525020f3c02a2aa7c5d68afff73e13fc192e9",
+  "mode": "EXACT_BBOX",
+  "source_id": "HR-2003",
+  "pdf_sha256": "9eab79598016b398b3c083e9d6d0db016bad78786882d3c5eb8d6dc8179403ea",
+  "pdf_page": 54,
+  "quote_sha256": "1cb13604d3b8a38969a12867d13eecf66f8fcce9ac412942d8ee97d12039fc90",
+  "crop_pt": [
+   37.7,
+   639.2,
+   553.6,
+   799.9
+  ],
+  "words_highlighted": 13,
+  "file": "HR03-MP.webp",
+  "bytes": 18696,
+  "sha256": "fb6da4a1d9e98f3a6f9fa8292387b6e463542adb27c44bf6fc6d5095ee932f99"
+ },
+ "HR03-RT": {
+  "recipe": "402a88267ef3f3f6d0d33529a17ee6f85fb6ce7f1ee49227f2900b80f22a8d3e",
+  "mode": "EXACT_BBOX",
+  "source_id": "HR-2003",
+  "pdf_sha256": "9eab79598016b398b3c083e9d6d0db016bad78786882d3c5eb8d6dc8179403ea",
+  "pdf_page": 53,
+  "quote_sha256": "208af8d184cad55a5fb21fb340ed318f279a3186f41abe4871507e13f3558e42",
+  "crop_pt": [
+   37.7,
+   501.4,
+   571.7,
+   640.9
+  ],
+  "words_highlighted": 21,
+  "file": "HR03-RT.webp",
+  "bytes": 27640,
+  "sha256": "23e2c5500806f3a2af6c9bd25626485d4eef77edafe1bc3a28d0251433cb0021"
+ },
+ "HR03-ST": {
+  "recipe": "3d46afbc3ce4445c3c5f6515f4e8f2d91752d784c7e0195a53a2aeddbb6d4b74",
+  "mode": "EXACT_BBOX",
+  "source_id": "HR-2003",
+  "pdf_sha256": "9eab79598016b398b3c083e9d6d0db016bad78786882d3c5eb8d6dc8179403ea",
+  "pdf_page": 50,
+  "quote_sha256": "a5bac5a1434204816070211e370ef54d59d851e789174cfb3c52028def12492e",
+  "crop_pt": [
+   37.7,
+   539.6,
+   553.5,
+   677.5
+  ],
+  "words_highlighted": 14,
+  "file": "HR03-ST.webp",
+  "bytes": 21572,
+  "sha256": "abcec08e6775cd60989ab63cde5a7427b4452e1d9e63d4ad45f9130aebba0a3e"
+ },
+ "I-AP13-FPW": {
+  "recipe": "3575b2389cdf37be7f1f0b33da9b54e38ff0c3f96d3e6ba3d47f6cef601a9132",
+  "mode": "EXACT_BBOX",
+  "source_id": "AP-2013",
+  "pdf_sha256": "7ccec8724d97446c6fae06e6adfb75c980d15345c63618c69f50789bf0adfc4d",
+  "pdf_page": 18,
+  "quote_sha256": "3a467b184db116a01bba72dee003e6676e7768863d8b9c8191cdf8f1a8d038b5",
+  "crop_pt": [
+   115.8,
+   327.6,
+   531.2,
+   471.5
+  ],
+  "words_highlighted": 16,
+  "file": "I-AP13-FPW.webp",
+  "bytes": 33206,
+  "sha256": "ab29c4c3c44b976d157b899f1aadc86070b40bf8a73af21478f5b731ec27c816"
+ },
+ "I-AS26-LAW": {
+  "recipe": "4e68081a6e2deee346418f50c98ad668620ecfd143cede10da215de6a730ca21",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 100,
+  "quote_sha256": "3be0346c963c6a7a23ea2abac3ef73237b726c619cf7f4e296984cee5766720f",
+  "crop_pt": [
+   83.5,
+   224.1,
+   523.0,
+   378.4
+  ],
+  "words_highlighted": 22,
+  "file": "I-AS26-LAW.webp",
+  "bytes": 26652,
+  "sha256": "ee25e58e1c16f403ceab157fcea27ff9ffe00be0ab2f8c25137dc6a696fa9ac9"
+ },
+ "I-DL14-RT": {
+  "recipe": "be46095f5da4b5c8c23ec3e5f3b40eb2b14fb6291731dbdb2776e099250eb0f9",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2016",
+  "pdf_sha256": "ce925f566d8a81d08457c127fa883527936de4a384a1de7f5c682fad508cec73",
+  "pdf_page": 52,
+  "quote_sha256": "68ea4d6a10758e3cdc446aa30d54b16f6aaaa2ec6e04138de623344716f1dec7",
+  "crop_pt": [
+   68.5,
+   642.5,
+   480.0,
+   770.8
+  ],
+  "words_highlighted": 21,
+  "file": "I-DL14-RT.webp",
+  "bytes": 23448,
+  "sha256": "61d394e0a195899fe0b4cd3cf971c5bc9d04588af14fdc7e21957f71478ad9eb"
+ },
+ "I-DL24-OP": {
+  "recipe": "b568d66ec1a38eef767abba245e9e3fc456574c76705aafb4192617bbe257261",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2026",
+  "pdf_sha256": "cd57db77818b09739a236726852c346cefcd3c7470e105b29127e76c97506672",
+  "pdf_page": 42,
+  "quote_sha256": "d2bfe046fb9d7c0a875212020ac321f685b92a10fbe412f9810b7c20386a03b0",
+  "crop_pt": [
+   60.0,
+   524.0,
+   463.7,
+   663.8
+  ],
+  "words_highlighted": 12,
+  "file": "I-DL24-OP.webp",
+  "bytes": 23338,
+  "sha256": "df731aae376793c4735e179a06ebc1ee6b49a9e7d1432bdf09b0877ee32561fa"
+ },
+ "I-HP22-CC": {
+  "recipe": "0a36b902c1ae342b84ff88e748815cce376d764f8380ec9773747619475f1ae1",
+  "mode": "EXACT_BBOX",
+  "source_id": "HP-2022",
+  "pdf_sha256": "9890ad862b5d3cfaa8015ef518e280587ca54a8ef1324524488570d8240fe054",
+  "pdf_page": 5,
+  "quote_sha256": "d8812ebf675877a0da7f3b07a2876b7dee62886c56e704f1a1f7ab17cb3a93cc",
+  "crop_pt": [
+   96.0,
+   678.1,
+   535.4,
+   808.6
+  ],
+  "words_highlighted": 12,
+  "file": "I-HP22-CC.webp",
+  "bytes": 18066,
+  "sha256": "cb9ce3f04f5df51c9e459b6336d4ddeffd51b55279d836acc5877ef6347f2558"
+ },
+ "I-TS18-ST": {
+  "recipe": "ba95c794b856c678cec1697902c3be518675af80ceb7f9a7ba8591ae284a98aa",
+  "mode": "EXACT_BBOX",
+  "source_id": "TS-2018",
+  "pdf_sha256": "4c2561c4f9082be3b6e9fc64344cbac5d15688ca78904dc3bb206e0bd3220680",
+  "pdf_page": 117,
+  "quote_sha256": "efce6e03b58bbd8beabe8c2027492d863713725b6504c7a3508aefe8084fbe21",
+  "crop_pt": [
+   78.0,
+   527.4,
+   533.9,
+   669.7
+  ],
+  "words_highlighted": 13,
+  "file": "I-TS18-ST.webp",
+  "bytes": 23638,
+  "sha256": "fc9a21e34c0d193fa6154a083425d945a9849f795d8945919672e4efaeabce1e"
+ },
+ "KA03-AER": {
+  "recipe": "179c05777358b6bd28dee74ba96ce436db91116087aea394e50e2747860c1344",
+  "mode": "EXACT_BBOX",
+  "source_id": "KA-2003",
+  "pdf_sha256": "7b6a387e0bd82155cc5eb754c6a4bd92a6be86debe28a72087de985ad2e35084",
+  "pdf_page": 41,
+  "quote_sha256": "0b3722e7f0ff9177fc72e716a6d6685f06b60cc080c136a67c0f0c53abf7fef6",
+  "crop_pt": [
+   79.1,
+   287.0,
+   553.9,
+   403.4
+  ],
+  "words_highlighted": 6,
+  "file": "KA03-AER.webp",
+  "bytes": 15730,
+  "sha256": "01e2001f0b6997b13c093d15780fd990608c40cd165075c3a377f1e7b631097f"
+ },
+ "KA03-FT": {
+  "recipe": "f121807d33538406cbfe820683ee4c08053e8e4d6ba4617dccca2a46e0a7dafd",
+  "mode": "EXACT_BBOX",
+  "source_id": "KA-2003",
+  "pdf_sha256": "7b6a387e0bd82155cc5eb754c6a4bd92a6be86debe28a72087de985ad2e35084",
+  "pdf_page": 41,
+  "quote_sha256": "a63e9eaf690cf5147661dd9d9bb85cb28ad441f46140baa59978bd8c0b703f29",
+  "crop_pt": [
+   79.1,
+   114.3,
+   553.9,
+   224.0
+  ],
+  "words_highlighted": 7,
+  "file": "KA03-FT.webp",
+  "bytes": 17976,
+  "sha256": "9347feab99e35f0b1fc90b9730179eca12bed35ca5f65d6a9b99fffede2f3d03"
+ },
+ "KA03-MP": {
+  "recipe": "7e27c35fdbd1ff417a4d10b06d2071703517acb129785bffd0ccb7cc1eb29cbf",
+  "mode": "EXACT_BBOX",
+  "source_id": "KA-2003",
+  "pdf_sha256": "7b6a387e0bd82155cc5eb754c6a4bd92a6be86debe28a72087de985ad2e35084",
+  "pdf_page": 42,
+  "quote_sha256": "ae369aee5594e765175b38f59eb65ca48fad23632c3112d2237f66baa11d9917",
+  "crop_pt": [
+   118.6,
+   618.2,
+   553.5,
+   704.7
+  ],
+  "words_highlighted": 8,
+  "file": "KA03-MP.webp",
+  "bytes": 9054,
+  "sha256": "1f107cbd17139e3ce3362a91a18d1ed208e941c5298500289ef0ac27789ea395"
+ },
+ "KA03-NOC": {
+  "recipe": "9f12af64c76452f19e7be259073d29918a91ea446195cf1af956642322af13fd",
+  "mode": "EXACT_BBOX",
+  "source_id": "KA-2003",
+  "pdf_sha256": "7b6a387e0bd82155cc5eb754c6a4bd92a6be86debe28a72087de985ad2e35084",
+  "pdf_page": 45,
+  "quote_sha256": "64564448f70eda934f94bcbfe4eb0411b559501799fbba6fff195d53ca84a16b",
+  "crop_pt": [
+   48.0,
+   485.7,
+   553.6,
+   612.9
+  ],
+  "words_highlighted": 17,
+  "file": "KA03-NOC.webp",
+  "bytes": 37822,
+  "sha256": "b9ce760e91505b7e4136bc1b9d667daa2d5369880fde5c50e4a57f97df063100"
+ },
+ "KA03-ST": {
+  "recipe": "667d4ef68afeea418ee5368e165e376c83e885a33dabda508e9b16e52e626980",
+  "mode": "EXACT_BBOX",
+  "source_id": "KA-2003",
+  "pdf_sha256": "7b6a387e0bd82155cc5eb754c6a4bd92a6be86debe28a72087de985ad2e35084",
+  "pdf_page": 40,
+  "quote_sha256": "e1a88a13eb932ef62a32b23556532bb2889cbd0f28af00a9d9d42faa0f1470d9",
+  "crop_pt": [
+   47.6,
+   71.3,
+   553.7,
+   224.4
+  ],
+  "words_highlighted": 11,
+  "file": "KA03-ST.webp",
+  "bytes": 22952,
+  "sha256": "574e249823d5fa774024442a872d168eff79941f8b26624ba8816fed2b30c07e"
+ },
+ "KA24-NOC": {
+  "recipe": "1b5c67a2290071d9f252f3f30b83c446fa4da3dcb1c6f43db65911fced2bfafc",
+  "mode": "EXACT_BBOX",
+  "source_id": "KA-2024",
+  "pdf_sha256": "e06de8bde7e1823b8208dffc8439520219e8681f819c7f0bbc4a4c321eb40b1f",
+  "pdf_page": 46,
+  "quote_sha256": "bcc20d04431ad6439fcfe70b0a8b2fd85d818f6d7f9dc61c497896714da4844c",
+  "crop_pt": [
+   149.9,
+   379.2,
+   553.6,
+   710.9
+  ],
+  "words_highlighted": 29,
+  "file": "KA24-NOC.webp",
+  "bytes": 49590,
+  "sha256": "448ca7573de245f2e3c1d095ce8ed0c2a61d9d7f47b1b909dcd5956de9c50d42"
+ },
+ "KL03-AER": {
+  "recipe": "6b3d9992ff2ae4e1b8b7cc0cf532c1dd7ea2894bdbc3cfd3ba74651fa5d1cf22",
+  "mode": "EXACT_BBOX",
+  "source_id": "KL-2003",
+  "pdf_sha256": "f7b611a941b0a89873042eefe6c76df3e31997ad44dfb499222d83cc86e1b060",
+  "pdf_page": 5,
+  "quote_sha256": "6bcbe6b7f3db69bf729d2686b8a318ca1124da830beecfc884cd22abdd59738e",
+  "crop_pt": [
+   150.0,
+   551.9,
+   553.7,
+   697.0
+  ],
+  "words_highlighted": 16,
+  "file": "KL03-AER.webp",
+  "bytes": 28064,
+  "sha256": "ee008631328f9613873c0e9eda3370197fc7beabb4d4c00702bd364a90834b60"
+ },
+ "KL03-HR": {
+  "recipe": "468dba7ec378bb71c80d837c6b66d0e2083e6a167314a1db22f15214b1d3cdc7",
+  "mode": "EXACT_BBOX",
+  "source_id": "KL-2003",
+  "pdf_sha256": "f7b611a941b0a89873042eefe6c76df3e31997ad44dfb499222d83cc86e1b060",
+  "pdf_page": 5,
+  "quote_sha256": "f35ddb7189740da18bade386ebacad714b3a102fbd36f1b0833c5a168ccf092d",
+  "crop_pt": [
+   150.0,
+   512.2,
+   553.7,
+   677.2
+  ],
+  "words_highlighted": 26,
+  "file": "KL03-HR.webp",
+  "bytes": 28552,
+  "sha256": "b5792a553d71cc0ec6749a34c6f26d316a5dc2b207979e7d06a527814e8ce844"
+ },
+ "KL03-RU": {
+  "recipe": "9cdb0e02be9ecef82afdcb187d3cd0182dd6e85294506092883806aa5c2e6d73",
+  "mode": "EXACT_BBOX",
+  "source_id": "KL-2003",
+  "pdf_sha256": "f7b611a941b0a89873042eefe6c76df3e31997ad44dfb499222d83cc86e1b060",
+  "pdf_page": 5,
+  "quote_sha256": "8a4849caa0d99b91fa64c6efac4e312670d0032265446af1f63cde0c33254946",
+  "crop_pt": [
+   150.0,
+   585.4,
+   553.7,
+   724.6
+  ],
+  "words_highlighted": 17,
+  "file": "KL03-RU.webp",
+  "bytes": 26590,
+  "sha256": "ea7d815ae6cc202ca7953650f4d748b103b9b50efb93fc6c30fdce1f3e3d0ee7"
+ },
+ "KL17-AER": {
+  "recipe": "cac7a3cb6fa2734c1e2e47e05c5f62da032e80c8b21bf1bc4bca1f558ed774e1",
+  "mode": "EXACT_BBOX",
+  "source_id": "KL-2017",
+  "pdf_sha256": "b7474a07d6b1f9f28d3c59802d83a2485a841161da2c00636ba91fece2a77583",
+  "pdf_page": 12,
+  "quote_sha256": "37341fcecf2f4afd919adfe6dfae22186dc3fb90aa428b355f01e29c923fe372",
+  "crop_pt": [
+   150.0,
+   271.1,
+   553.5,
+   432.2
+  ],
+  "words_highlighted": 24,
+  "file": "KL17-AER.webp",
+  "bytes": 40488,
+  "sha256": "eaaec2515f4c90e6e8c05f9c008aceab00d31708463e90ee1d7113eb4e7f87c9"
+ },
+ "KL17-HR": {
+  "recipe": "e679adf62d7ad2c35820119bf6e898e1d8f9b9d1f9f91f3d2351dc5801bdba0c",
+  "mode": "EXACT_BBOX",
+  "source_id": "KL-2017",
+  "pdf_sha256": "b7474a07d6b1f9f28d3c59802d83a2485a841161da2c00636ba91fece2a77583",
+  "pdf_page": 4,
+  "quote_sha256": "436e9a4bcea29a198670d53eca5d1d353f457c588c147873c6b6a8d24155b0bb",
+  "crop_pt": [
+   150.0,
+   284.7,
+   553.6,
+   437.7
+  ],
+  "words_highlighted": 21,
+  "file": "KL17-HR.webp",
+  "bytes": 35830,
+  "sha256": "1d34a7d10ba6e06a18f0aa7ef93eb68eeb428393db3bbd279fbafb27afca904c"
+ },
+ "KL17-MP": {
+  "recipe": "262cd7fcb6da394875abdd7dbb95b483ed1f92d5fa0207f2371955c20e5bd772",
+  "mode": "EXACT_BBOX",
+  "source_id": "KL-2017",
+  "pdf_sha256": "b7474a07d6b1f9f28d3c59802d83a2485a841161da2c00636ba91fece2a77583",
+  "pdf_page": 8,
+  "quote_sha256": "413723e1fdb01d6d010f8cbfcd49f0aea0757a705eeb4abbbb164019fed261fc",
+  "crop_pt": [
+   150.0,
+   594.9,
+   553.5,
+   741.8
+  ],
+  "words_highlighted": 12,
+  "file": "KL17-MP.webp",
+  "bytes": 28452,
+  "sha256": "94ca9ba047b660897c44bf058166e2d89a2e07ee8276f044127e3a8c69c2afc3"
+ },
+ "KL17-RT": {
+  "recipe": "58e19a5785d1d4c4d98e75255da4af52cff543429fd621b05aabd732cffec059",
+  "mode": "EXACT_BBOX",
+  "source_id": "KL-2017",
+  "pdf_sha256": "b7474a07d6b1f9f28d3c59802d83a2485a841161da2c00636ba91fece2a77583",
+  "pdf_page": 11,
+  "quote_sha256": "474548e58433a2aa7f920d24cfaa8f1654798919f6f7fa9e363a2e751ebb701d",
+  "crop_pt": [
+   150.0,
+   47.3,
+   553.6,
+   191.0
+  ],
+  "words_highlighted": 13,
+  "file": "KL17-RT.webp",
+  "bytes": 28598,
+  "sha256": "4f739957bcea28a632cd3780bc19aff18483765a2883e843b997a28d82a45478"
+ },
+ "KL17-RU": {
+  "recipe": "4acd0830ef1dea004cc29d78decd47cb5e1d576658928f838f51bce64fdfd21a",
+  "mode": "EXACT_BBOX",
+  "source_id": "KL-2017",
+  "pdf_sha256": "b7474a07d6b1f9f28d3c59802d83a2485a841161da2c00636ba91fece2a77583",
+  "pdf_page": 3,
+  "quote_sha256": "c88b7eaa321bbb3c175d5a0e0672f4ca542c746bf572948b43043bd29c1469e8",
+  "crop_pt": [
+   150.0,
+   160.4,
+   553.6,
+   315.3
+  ],
+  "words_highlighted": 19,
+  "file": "KL17-RU.webp",
+  "bytes": 41912,
+  "sha256": "440e786adf9522f294915082dd100603686cfde7e0e43f0ea502ba2281c8e37d"
+ },
+ "KL17-ST": {
+  "recipe": "e50e94088c7d3b4363b3d241d9b0a2601b4afc7045dda3d1b96c817f25c73615",
+  "mode": "EXACT_BBOX",
+  "source_id": "KL-2017",
+  "pdf_sha256": "b7474a07d6b1f9f28d3c59802d83a2485a841161da2c00636ba91fece2a77583",
+  "pdf_page": 11,
+  "quote_sha256": "706c518b83dcd2f2d5d4a367437196ac1e6ee31b8ad29b12a2792b62edbf1d42",
+  "crop_pt": [
+   150.0,
+   119.0,
+   553.6,
+   260.1
+  ],
+  "words_highlighted": 11,
+  "file": "KL17-ST.webp",
+  "bytes": 36204,
+  "sha256": "3fca41df52b6e4fabbe25f02966544cba1eb7ab32cdc8cfa54972f8afeb234dc"
+ },
+ "MH03-ACT": {
+  "recipe": "bc28fd1f6c702b3ac10f0e014d4858e27bf4f455ccfc0a3581b5d0deaf80f0f1",
+  "mode": "EXACT_BBOX",
+  "source_id": "MH-2003",
+  "pdf_sha256": "ab6567266ebff11776e964ffadf2832f3a6958a7244c81552a92f64dc4acf12f",
+  "pdf_page": 26,
+  "quote_sha256": "7c36435d8496a2aa88bb9dd6066978b324cf4ed1531668372a5aa0d55ed3d2ce",
+  "crop_pt": [
+   150.0,
+   212.2,
+   553.6,
+   351.4
+  ],
+  "words_highlighted": 19,
+  "file": "MH03-ACT.webp",
+  "bytes": 31630,
+  "sha256": "d874cdc73a7a4f1c1c88265034663d96ae8be88dca8172235af262c1e822b272"
+ },
+ "MH03-FT": {
+  "recipe": "795dd1b2b14d33c9d69030c31318047b50250990b97851ca6e94178f00106c01",
+  "mode": "EXACT_BBOX",
+  "source_id": "MH-2003",
+  "pdf_sha256": "ab6567266ebff11776e964ffadf2832f3a6958a7244c81552a92f64dc4acf12f",
+  "pdf_page": 33,
+  "quote_sha256": "2e686076469a0f39d5fdeb0b3141cef15d778263da473adc2a4deabfa56a1a4a",
+  "crop_pt": [
+   37.7,
+   511.9,
+   553.5,
+   651.1
+  ],
+  "words_highlighted": 17,
+  "file": "MH03-FT.webp",
+  "bytes": 27182,
+  "sha256": "e72e9087efed32c42179fbed42a8fb32e5c214a02d4925be15dbcb5c8a784382"
+ },
+ "MH03-MP": {
+  "recipe": "ca30e600e764a53a8d5219bee5ac17099d5871721c8c5a2607058a189b75fe0a",
+  "mode": "EXACT_BBOX",
+  "source_id": "MH-2003",
+  "pdf_sha256": "ab6567266ebff11776e964ffadf2832f3a6958a7244c81552a92f64dc4acf12f",
+  "pdf_page": 25,
+  "quote_sha256": "122f8fb008a6e7b0cd8e11c6b1f13fa8ce986e7d87772a4e98ee26e1416ee0d2",
+  "crop_pt": [
+   150.0,
+   593.1,
+   553.6,
+   690.8
+  ],
+  "words_highlighted": 23,
+  "file": "MH03-MP.webp",
+  "bytes": 13870,
+  "sha256": "8c32fc2cd86a56fccfe953fa0bc454eaa70c9c06a1ae51a5de2cc0772ca7d6ff"
+ },
+ "MH03-ST": {
+  "recipe": "b1e2fdf558872b262fe277ceea1a26dd5a310d790f784ef1afc24b71554df152",
+  "mode": "EXACT_BBOX",
+  "source_id": "MH-2003",
+  "pdf_sha256": "ab6567266ebff11776e964ffadf2832f3a6958a7244c81552a92f64dc4acf12f",
+  "pdf_page": 32,
+  "quote_sha256": "1079189a45d0613ec2d95a97a9def1fa4dccbb7e52a4c19b8410c04b99997273",
+  "crop_pt": [
+   37.7,
+   255.6,
+   553.7,
+   403.0
+  ],
+  "words_highlighted": 17,
+  "file": "MH03-ST.webp",
+  "bytes": 32048,
+  "sha256": "75020d16eb8e81664ac95b1304aceb4d408d7d8672ee90d295f53c386df76571"
+ },
+ "MH16-ACT": {
+  "recipe": "0ecca864e52107c76a16f7f57712d5c06a4a1d4a49829072efc9792fa99d44cf",
+  "mode": "EXACT_BBOX",
+  "source_id": "MH-2016",
+  "pdf_sha256": "ae26fbc448fdeee5630a271fa80f7a912c39a75ebebc8e20c68d02360c22ed5c",
+  "pdf_page": 6,
+  "quote_sha256": "35df67b025986329bb505694b0920b22f721b684900b3d699dc4938fdbfbb0b7",
+  "crop_pt": [
+   59.4,
+   132.1,
+   462.9,
+   275.3
+  ],
+  "words_highlighted": 23,
+  "file": "MH16-ACT.webp",
+  "bytes": 29260,
+  "sha256": "1f4568da9b29ad6825cfbbc56507aef6389945b9594e1a570e7901f7616d1a9f"
+ },
+ "MH16-FD": {
+  "recipe": "1201941369abcbdee40ed7e9454bf9fc1871f5fcaf2879f541276916b663de10",
+  "mode": "EXACT_BBOX",
+  "source_id": "MH-2016",
+  "pdf_sha256": "ae26fbc448fdeee5630a271fa80f7a912c39a75ebebc8e20c68d02360c22ed5c",
+  "pdf_page": 6,
+  "quote_sha256": "02d921ff6ed656b36a9126d466ee865e308b46dfbc4fa5abd9bc4e42ca9b2496",
+  "crop_pt": [
+   59.4,
+   272.2,
+   462.9,
+   421.9
+  ],
+  "words_highlighted": 10,
+  "file": "MH16-FD.webp",
+  "bytes": 33406,
+  "sha256": "42fdde238d35da189f0c7e855250270f19f9d8e44e6831efaa5b698f74d53ba9"
+ },
+ "MH16-ST": {
+  "recipe": "eecd300143f0111ca95cf11bf3c3ab24839a3dd2f49c0e2ac6e04825a9b7830d",
+  "mode": "EXACT_BBOX",
+  "source_id": "MH-2016",
+  "pdf_sha256": "ae26fbc448fdeee5630a271fa80f7a912c39a75ebebc8e20c68d02360c22ed5c",
+  "pdf_page": 8,
+  "quote_sha256": "bc7b47fade9affc2b7f3f36d375ea5d530ab94c60c0694fb815fbd8138a34dba",
+  "crop_pt": [
+   59.4,
+   204.4,
+   462.9,
+   751.7
+  ],
+  "words_highlighted": 23,
+  "file": "MH16-ST.webp",
+  "bytes": 93358,
+  "sha256": "b479e4f09f09c02f7dbba93dd264fa48976cf97e2599e3d5c722fdd53680a9bf"
+ },
+ "MH16-TS": {
+  "recipe": "d9edb8f8e3909908c1758efaee8c4848616a997aa5c7a6f5ed3b79d43ddfbd7c",
+  "mode": "EXACT_BBOX",
+  "source_id": "MH-2016",
+  "pdf_sha256": "ae26fbc448fdeee5630a271fa80f7a912c39a75ebebc8e20c68d02360c22ed5c",
+  "pdf_page": 10,
+  "quote_sha256": "5da5c1763a34aa6b54ae924088861faa430b0198a5d52c1eba28e46f3a03b593",
+  "crop_pt": [
+   59.4,
+   87.3,
+   462.9,
+   230.0
+  ],
+  "words_highlighted": 10,
+  "file": "MH16-TS.webp",
+  "bytes": 29584,
+  "sha256": "14fa2a2a37c1beafb102ee676469f8f06dddf657db7e87f267ca07d3145a905b"
+ },
+ "MH22-FD": {
+  "recipe": "f0aca5d714ec2cbdc631cbf655c6c4c07f7e9516f20e4a429977a0a931dec5fb",
+  "mode": "EXACT_BBOX",
+  "source_id": "MH-2022",
+  "pdf_sha256": "ebf86918eee7373f1558867826381c554176f7f3e32e4e4c56d5049b2ac2ed0b",
+  "pdf_page": 81,
+  "quote_sha256": "5eebf322c2cda6eb3c83f3957dba9135af29c2fcc1ee9baeaa63e2a0dd211324",
+  "crop_pt": [
+   132.0,
+   258.1,
+   535.5,
+   397.4
+  ],
+  "words_highlighted": 15,
+  "file": "MH22-FD.webp",
+  "bytes": 29724,
+  "sha256": "8c9138bf98c986f1d76631bcb6d949bec107cca77ebe5abbecffd1c0a024fb33"
+ },
+ "MH22-MP": {
+  "recipe": "b0051e18cb580a7176077469d3808548cd073a75ce411d18cf70aa32c1a9a9b5",
+  "mode": "EXACT_BBOX",
+  "source_id": "MH-2022",
+  "pdf_sha256": "ebf86918eee7373f1558867826381c554176f7f3e32e4e4c56d5049b2ac2ed0b",
+  "pdf_page": 81,
+  "quote_sha256": "84b1a222425c44a662429129398a99bc672bbd4c6649cf7dbd3f3aa626ec28ec",
+  "crop_pt": [
+   132.0,
+   380.5,
+   535.5,
+   519.8
+  ],
+  "words_highlighted": 16,
+  "file": "MH22-MP.webp",
+  "bytes": 28662,
+  "sha256": "952c7a27bddd30cc5b630d2f7c105ce3ad7b0397cdf6c60826c6643947264295"
+ },
+ "MH22-ST": {
+  "recipe": "0f02c2fd67b4aa1178828ff8ebe9f361fe85d202472c4731c63465807817c477",
+  "mode": "EXACT_BBOX",
+  "source_id": "MH-2022",
+  "pdf_sha256": "ebf86918eee7373f1558867826381c554176f7f3e32e4e4c56d5049b2ac2ed0b",
+  "pdf_page": 82,
+  "quote_sha256": "c40d919d265daa807f47d1bcee9535f47321583967cd6b48a260d2c3a251f4f6",
+  "crop_pt": [
+   60.0,
+   34.6,
+   463.6,
+   177.2
+  ],
+  "words_highlighted": 22,
+  "file": "MH22-ST.webp",
+  "bytes": 28786,
+  "sha256": "fe184017e524b8c4c5372e7b2e6937d20065fd17d07daa1a74e69f9440244787"
+ },
+ "MP03-ACT": {
+  "recipe": "bcf3c3f4cd9d083df25f2234f59d541e455af3a65cc80bd065724cd928469594",
+  "mode": "EXACT_BBOX",
+  "source_id": "MP-2003",
+  "pdf_sha256": "88739ecd48d52ceabb89f6771d8eb6ec350679f3ca8d701ca8f6d58e748941c6",
+  "pdf_page": 45,
+  "quote_sha256": "4bf0ab2ac0b9e0d150682cc8ede035827084ef5bbfa9e846690f41081262e2ff",
+  "crop_pt": [
+   150.0,
+   225.6,
+   553.6,
+   372.4
+  ],
+  "words_highlighted": 19,
+  "file": "MP03-ACT.webp",
+  "bytes": 36908,
+  "sha256": "ae5ad438ff0556da2854888f690d31ccb41c84bbb8eed2e6e8c56fd7abadc67b"
+ },
+ "MP03-ST": {
+  "recipe": "45e6dccbb72a309dfafdbfa18dbadfc8ad515f8b2fbd559fa2491940b5b11ef1",
+  "mode": "EXACT_BBOX",
+  "source_id": "MP-2003",
+  "pdf_sha256": "88739ecd48d52ceabb89f6771d8eb6ec350679f3ca8d701ca8f6d58e748941c6",
+  "pdf_page": 45,
+  "quote_sha256": "12775dfe598e33040199a1fd1489a576ec223961396d6ad9c552e175428e6f9c",
+  "crop_pt": [
+   150.0,
+   280.8,
+   553.6,
+   420.0
+  ],
+  "words_highlighted": 27,
+  "file": "MP03-ST.webp",
+  "bytes": 28648,
+  "sha256": "3ffe6a8f21b23a310ff8aa0305a5ef58f248273af46208c1c95146a440e3a00c"
+ },
+ "MP17-ACT": {
+  "recipe": "e5d8d7d6c4a36714c7da8150150486e9be29934f86ea7ce4c192a735f9a11b1d",
+  "mode": "EXACT_BBOX",
+  "source_id": "MP-2017",
+  "pdf_sha256": "2305432c7373b457cb993a7539a84d4239c802af291f08a344c8c9ae7a4dc218",
+  "pdf_page": 4,
+  "quote_sha256": "0e385dc7ff09727bd4cf302b68d32dae59d5f356d5f6175b5bbe4c7d842cca4b",
+  "crop_pt": [
+   62.9,
+   316.2,
+   553.5,
+   438.6
+  ],
+  "words_highlighted": 11,
+  "file": "MP17-ACT.webp",
+  "bytes": 23592,
+  "sha256": "07554259d0cdeefe3579f4322a153c749c6281b48a30bb265adeab7fbfe69119"
+ },
+ "MP17-RR": {
+  "recipe": "6816a6ee7a42bac8cb8c2f8f68dd9cb179ccf44c466ebf20213f9bdab497bdec",
+  "mode": "EXACT_BBOX",
+  "source_id": "MP-2017",
+  "pdf_sha256": "2305432c7373b457cb993a7539a84d4239c802af291f08a344c8c9ae7a4dc218",
+  "pdf_page": 11,
+  "quote_sha256": "5ef14f0ebd6d55de32c80a9186660706d7bffbde33bd91a2e22d91f0544c53ed",
+  "crop_pt": [
+   62.5,
+   35.0,
+   553.6,
+   192.6
+  ],
+  "words_highlighted": 12,
+  "file": "MP17-RR.webp",
+  "bytes": 32458,
+  "sha256": "ae646b75472069faaa2700918bf1c8784aefa76532ceb8dd077750c438cd40f2"
+ },
+ "MP17-ST-B": {
+  "recipe": "9a6a4ef447835195e4a4a5b4c528ab60ab215b3b4e54b2aef786b8ab33c4ebfa",
+  "mode": "EXACT_BBOX",
+  "source_id": "MP-2017",
+  "pdf_sha256": "2305432c7373b457cb993a7539a84d4239c802af291f08a344c8c9ae7a4dc218",
+  "pdf_page": 7,
+  "quote_sha256": "f0ab63b6f5483339e25fd3b434885c7956ae967cf08686dc348a3162b78e09ac",
+  "crop_pt": [
+   48.0,
+   102.0,
+   553.4,
+   226.2
+  ],
+  "words_highlighted": 13,
+  "file": "MP17-ST-B.webp",
+  "bytes": 32488,
+  "sha256": "7a55e862e16475a196c8d7e5d4fa785a3fcedd9384d77e4efb373c0f4d0fa075"
+ },
+ "MP17-ST-J": {
+  "recipe": "03eb80c8bb23a05c71fb7278196e91f8d3da06f11ce427451d1c31194a2e22f0",
+  "mode": "EXACT_BBOX",
+  "source_id": "MP-2017",
+  "pdf_sha256": "2305432c7373b457cb993a7539a84d4239c802af291f08a344c8c9ae7a4dc218",
+  "pdf_page": 7,
+  "quote_sha256": "118e4f2817fc643c7ec23e30f5ba13f3b7f31cf03b61ec4f4da620488d7ad27e",
+  "crop_pt": [
+   48.0,
+   441.9,
+   553.4,
+   570.5
+  ],
+  "words_highlighted": 22,
+  "file": "MP17-ST-J.webp",
+  "bytes": 27978,
+  "sha256": "b13b263f47dadf5fc9cb191b9bcf176b8c5e521b888025fcec95f00d5d65e3e7"
+ },
+ "O-AS": {
+  "recipe": "77ad7470be72a6d338d43bf9ef5d834caf82f1d0310a7c3fc47027fa755ac0c6",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 31,
+  "quote_sha256": "ad5d739c5f7db930ca8ba296a4cfb96c59b2aef1dc733d064bdf888de2b0e961",
+  "crop_pt": [
+   79.4,
+   42.8,
+   535.4,
+   168.4
+  ],
+  "words_highlighted": 9,
+  "file": "O-AS.webp",
+  "bytes": 16012,
+  "sha256": "b50e3051e1dac2d215d6b627c3249a517261883ac0e39ec08a258af34b3528f5"
+ },
+ "O-AS-ATN": {
+  "recipe": "59e97c8f22254d0bb7432c8f28f90f8d47678c3b284bfa74485d7be37fcfab85",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 137,
+  "quote_sha256": "b4fe1ede0019af7a48cd54a4f214c4275ce4f507918ae6f25f0e834baec56165",
+  "crop_pt": [
+   119.5,
+   311.6,
+   559.1,
+   456.9
+  ],
+  "words_highlighted": 12,
+  "file": "O-AS-ATN.webp",
+  "bytes": 30254,
+  "sha256": "f1e96da82c36627367269139ed7976664666059ff276b3a7d46993c62b3a2584"
+ },
+ "O-DL": {
+  "recipe": "7143089a9a67db6a5cf34453b650f67af4fbc561d4ea392e4da15169dcd7ea78",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2016",
+  "pdf_sha256": "ce925f566d8a81d08457c127fa883527936de4a384a1de7f5c682fad508cec73",
+  "pdf_page": 47,
+  "quote_sha256": "f4a55035f59e3b9ccfce59df83a78df936f592f39ef3169cc74d54ca3baf375f",
+  "crop_pt": [
+   141.0,
+   112.9,
+   552.0,
+   246.5
+  ],
+  "words_highlighted": 19,
+  "file": "O-DL.webp",
+  "bytes": 20344,
+  "sha256": "616489eb93ad3efcc0e6a65734850c9255eca96de2a96bfe8222d995135d35ae"
+ },
+ "O-HP": {
+  "recipe": "c7a83805952c09c65ece96faf0b94d173d8ee890be6ac6b79b8600a4773de75e",
+  "mode": "EXACT_BBOX",
+  "source_id": "HP-2022",
+  "pdf_sha256": "9890ad862b5d3cfaa8015ef518e280587ca54a8ef1324524488570d8240fe054",
+  "pdf_page": 14,
+  "quote_sha256": "1d5490698b7af8d592af5e635e4c7c9ce16f5fc1469689cc3b3490192e4f246d",
+  "crop_pt": [
+   96.0,
+   580.8,
+   535.5,
+   722.9
+  ],
+  "words_highlighted": 22,
+  "file": "O-HP.webp",
+  "bytes": 29324,
+  "sha256": "53471a8e15d3bd26964cd59989658d897547d4ad5ee7843b2c0684c7cdf83f5a"
+ },
+ "O-HP-PAC": {
+  "recipe": "515249820770a8f8255a621d115c8282a2dabc03d32012047e2d52ee699cd96b",
+  "mode": "EXACT_BBOX",
+  "source_id": "HP-2022",
+  "pdf_sha256": "9890ad862b5d3cfaa8015ef518e280587ca54a8ef1324524488570d8240fe054",
+  "pdf_page": 6,
+  "quote_sha256": "d6669c049c8ddaa4ad5d8e0a087c77263357e57283dfeb66aebef277d2b9af7b",
+  "crop_pt": [
+   96.0,
+   199.5,
+   535.6,
+   360.9
+  ],
+  "words_highlighted": 23,
+  "file": "O-HP-PAC.webp",
+  "bytes": 29048,
+  "sha256": "90166d573b728bea0917feb7c6289e268f0383a8d61e6ea6655c2044359eebe1"
+ },
+ "O-KL": {
+  "recipe": "909940304cd21880fb407b6c178a296e595669e78d239d604a51db94e9021988",
+  "mode": "EXACT_BBOX",
+  "source_id": "KL-2017",
+  "pdf_sha256": "b7474a07d6b1f9f28d3c59802d83a2485a841161da2c00636ba91fece2a77583",
+  "pdf_page": 1,
+  "quote_sha256": "1230899327ed8d88647156f555211d8aaf3ea8f931fc2a04e4f0775208e2f8cf",
+  "crop_pt": [
+   150.0,
+   456.8,
+   553.6,
+   597.7
+  ],
+  "words_highlighted": 18,
+  "file": "O-KL.webp",
+  "bytes": 38184,
+  "sha256": "431d4b2253470f0f742b1e8ac4eb38355d1f0110bf74056a776d31ff0130f9b1"
+ },
+ "O-KL-PAC": {
+  "recipe": "e1faaa7aae1a717146f788f0a8826db93863b279e6c3743287296d35ed41c553",
+  "mode": "EXACT_BBOX",
+  "source_id": "KL-2017",
+  "pdf_sha256": "b7474a07d6b1f9f28d3c59802d83a2485a841161da2c00636ba91fece2a77583",
+  "pdf_page": 3,
+  "quote_sha256": "653a23d0680178cb3b81fdfba8df1e26685a1e6709e8ed103dd565467e943727",
+  "crop_pt": [
+   150.0,
+   71.9,
+   553.6,
+   232.4
+  ],
+  "words_highlighted": 19,
+  "file": "O-KL-PAC.webp",
+  "bytes": 39254,
+  "sha256": "15340602b211176d9fbc68c2ee0f39c24638e5ea5c87d9632b6124ef53f75ae0"
+ },
+ "O-TS": {
+  "recipe": "54d811eead2aafdcfb7200bea9ba334a5caf83e2897a06c5f6f1bdf9b2b289f6",
+  "mode": "EXACT_BBOX",
+  "source_id": "TS-2018",
+  "pdf_sha256": "4c2561c4f9082be3b6e9fc64344cbac5d15688ca78904dc3bb206e0bd3220680",
+  "pdf_page": 115,
+  "quote_sha256": "25ee60bb73756b8d0327a291347a312d39a2ff9da6f2befc9a00d11dcbd164d8",
+  "crop_pt": [
+   78.0,
+   69.2,
+   535.6,
+   213.9
+  ],
+  "words_highlighted": 15,
+  "file": "O-TS.webp",
+  "bytes": 28274,
+  "sha256": "6cae62a60bfefd7867a33d6fd683e6462c4607053f25a0de099494b3049c27a1"
+ },
+ "OD03-AER": {
+  "recipe": "98724f52eddf3d13d0a06a33c888efc317a35623ada9779ae512df404f53408c",
+  "mode": "EXACT_BBOX",
+  "source_id": "OD-2003",
+  "pdf_sha256": "bea0189ef99fed59715e585df67c688200e454569af4fb098e59617ef6f01454",
+  "pdf_page": 32,
+  "quote_sha256": "a3b610f51ab73229a4ae9df2ab09dcdf4b1a3cb4a1af9790a0c6e577e013592a",
+  "crop_pt": [
+   37.7,
+   72.0,
+   553.6,
+   197.2
+  ],
+  "words_highlighted": 17,
+  "file": "OD03-AER.webp",
+  "bytes": 34064,
+  "sha256": "271d9fd7f4ca37620a587903488df278f2839f4aaf9a51886877256e08264e1c"
+ },
+ "OD03-DR": {
+  "recipe": "668339372002935a301154f5dd54ac604627825fb8ab94ceabd84d8ea44fdefd",
+  "mode": "EXACT_BBOX",
+  "source_id": "OD-2003",
+  "pdf_sha256": "bea0189ef99fed59715e585df67c688200e454569af4fb098e59617ef6f01454",
+  "pdf_page": 27,
+  "quote_sha256": "efa0d533316afc2590a4c9c0d3216338b6841cb76a654c588bc9a5f3dc649d03",
+  "crop_pt": [
+   150.0,
+   575.9,
+   553.5,
+   728.9
+  ],
+  "words_highlighted": 16,
+  "file": "OD03-DR.webp",
+  "bytes": 25248,
+  "sha256": "69d8009964b7638020c1f1bb9dee83de14c5e67ca0af89247828dfccfc7caf1f"
+ },
+ "OD03-RU": {
+  "recipe": "df724600156193ff32d8025c355e0cfe479582036a5e535365cd4b8e979776e9",
+  "mode": "EXACT_BBOX",
+  "source_id": "OD-2003",
+  "pdf_sha256": "bea0189ef99fed59715e585df67c688200e454569af4fb098e59617ef6f01454",
+  "pdf_page": 29,
+  "quote_sha256": "8235b8b1c886259bf6a9759e2d531071112a1a069184ce949ff63b8260c90720",
+  "crop_pt": [
+   37.7,
+   448.3,
+   553.6,
+   604.0
+  ],
+  "words_highlighted": 27,
+  "file": "OD03-RU.webp",
+  "bytes": 41032,
+  "sha256": "b18b626311275378aee83c259d5ca763dcd5b2a61c45eb4be0b7f28480c79a31"
+ },
+ "OD03-ST": {
+  "recipe": "09c8c97f38d16fb4aa27a2dd577d6834ea05ed83febc97a660b89250c36c2641",
+  "mode": "EXACT_BBOX",
+  "source_id": "OD-2003",
+  "pdf_sha256": "bea0189ef99fed59715e585df67c688200e454569af4fb098e59617ef6f01454",
+  "pdf_page": 28,
+  "quote_sha256": "cb267081a0de51fd55dec11681aeafc563eec1e9d7b07a721ef1d925d8949a9f",
+  "crop_pt": [
+   109.9,
+   345.7,
+   553.6,
+   469.3
+  ],
+  "words_highlighted": 8,
+  "file": "OD03-ST.webp",
+  "bytes": 21142,
+  "sha256": "070f9cc9a871b75f482ef7554a86d6225e6a7a42d08f6671ee734b63eeb90d1a"
+ },
+ "OD17-AER": {
+  "recipe": "abc0c8c300dbb47fab9ee589530888ef304f3916214f5a3dc390693900d04a02",
+  "mode": "EXACT_BBOX",
+  "source_id": "OD-2017",
+  "pdf_sha256": "09ef2307a208eed5f9b6d6a333816c3050bb75ede6fbbeab9f45059ee3cd42ad",
+  "pdf_page": 157,
+  "quote_sha256": "ba2481b50dacaa34e463d38529a9d6a4eafbaf74a04c024b2448c4ed6eb0ce98",
+  "crop_pt": [
+   150.0,
+   474.7,
+   553.6,
+   641.9
+  ],
+  "words_highlighted": 30,
+  "file": "OD17-AER.webp",
+  "bytes": 26108,
+  "sha256": "4f30845750e717ec7e0f1a274acbb9f157dd1ad58b3915ed2bedf088af471456"
+ },
+ "OD17-FT": {
+  "recipe": "7c61d4019f0bccb09ad5bcab25458838ad56001a4b6a753869d12f8eea48a51f",
+  "mode": "EXACT_BBOX",
+  "source_id": "OD-2017",
+  "pdf_sha256": "09ef2307a208eed5f9b6d6a333816c3050bb75ede6fbbeab9f45059ee3cd42ad",
+  "pdf_page": 157,
+  "quote_sha256": "c0a3485b1c876b34161037fa7b651508deada3dd95be6f501517f31de298e21c",
+  "crop_pt": [
+   150.0,
+   392.0,
+   553.6,
+   503.3
+  ],
+  "words_highlighted": 6,
+  "file": "OD17-FT.webp",
+  "bytes": 13874,
+  "sha256": "f019cc4a262c74a8ef83a5715d81e06e35b1bd15f030de3d9b43b19ebaedfc7f"
+ },
+ "OD17-HZ": {
+  "recipe": "86bb2b088bbbf0d0d0d464142421a7bcbdf65d0764883ba740346f154d06913f",
+  "mode": "EXACT_BBOX",
+  "source_id": "OD-2017",
+  "pdf_sha256": "09ef2307a208eed5f9b6d6a333816c3050bb75ede6fbbeab9f45059ee3cd42ad",
+  "pdf_page": 148,
+  "quote_sha256": "3e73ebff30ee04beb4ad7d188b63a491624c8009e27f660cc92f5206d5c7304c",
+  "crop_pt": [
+   150.0,
+   202.6,
+   560.3,
+   343.7
+  ],
+  "words_highlighted": 7,
+  "file": "OD17-HZ.webp",
+  "bytes": 33538,
+  "sha256": "db8b84b1df2cfb35d2c15c0e6d7b9c8470b3bb56002d4d6e9b645c067011a38c"
+ },
+ "OD17-NOC": {
+  "recipe": "e7e9a05cf769fb05aa7fda5fcaeccb318238bd1bbd44084dda4d018473c2f9f4",
+  "mode": "EXACT_BBOX",
+  "source_id": "OD-2017",
+  "pdf_sha256": "09ef2307a208eed5f9b6d6a333816c3050bb75ede6fbbeab9f45059ee3cd42ad",
+  "pdf_page": 158,
+  "quote_sha256": "8ec9e7716faa2527dce641c44bdece557b99f459f11e6f2eeff22854335d0cdd",
+  "crop_pt": [
+   150.0,
+   195.7,
+   553.6,
+   349.7
+  ],
+  "words_highlighted": 23,
+  "file": "OD17-NOC.webp",
+  "bytes": 29680,
+  "sha256": "87be1c5d711eb0e29b4f7329d9d318cf04335d76483f0a300c1fed373f371b4c"
+ },
+ "OD17-RT": {
+  "recipe": "bddf58c37cc87a23f2d3bf107804e255a416d91df2f0bec6e4f29706fe870174",
+  "mode": "EXACT_BBOX",
+  "source_id": "OD-2017",
+  "pdf_sha256": "09ef2307a208eed5f9b6d6a333816c3050bb75ede6fbbeab9f45059ee3cd42ad",
+  "pdf_page": 156,
+  "quote_sha256": "b0b6235c74586da1aca2ec6a165f42dd640826800ecdbfe6219e07844497f907",
+  "crop_pt": [
+   150.0,
+   315.8,
+   553.6,
+   440.9
+  ],
+  "words_highlighted": 22,
+  "file": "OD17-RT.webp",
+  "bytes": 25616,
+  "sha256": "4891f11742c365eb4c8246ca745181737bb28c436ee120cd652bcda892015e3f"
+ },
+ "OD17-RU": {
+  "recipe": "cd3528c6766e9312166e4fa5740467ca1451d4e325dab608467dc915589d1a35",
+  "mode": "EXACT_BBOX",
+  "source_id": "OD-2017",
+  "pdf_sha256": "09ef2307a208eed5f9b6d6a333816c3050bb75ede6fbbeab9f45059ee3cd42ad",
+  "pdf_page": 149,
+  "quote_sha256": "8a250ce1030fa1cd6e7a509be52cf2e3e5c72edeba94d356f6a7299a8c98ce95",
+  "crop_pt": [
+   150.0,
+   351.4,
+   560.3,
+   504.1
+  ],
+  "words_highlighted": 22,
+  "file": "OD17-RU.webp",
+  "bytes": 33002,
+  "sha256": "2b85f218c5581b770c1a6539756516d36c2d3177bab057f2f78877319e8b2d57"
+ },
+ "OD17-ST": {
+  "recipe": "1c66cd063e6ae5c4c2406c4373bc4004b70f6f9fd5cbe9383cbfd2bf162841c2",
+  "mode": "EXACT_BBOX",
+  "source_id": "OD-2017",
+  "pdf_sha256": "09ef2307a208eed5f9b6d6a333816c3050bb75ede6fbbeab9f45059ee3cd42ad",
+  "pdf_page": 148,
+  "quote_sha256": "a67a99f7dc892cb7fdc619edae85ea6f8dc2105867c4f95d75c6d3905a0d4c4f",
+  "crop_pt": [
+   150.0,
+   106.1,
+   560.3,
+   288.5
+  ],
+  "words_highlighted": 25,
+  "file": "OD17-ST.webp",
+  "bytes": 44424,
+  "sha256": "3a83fa4e0e7f96740f3249a8557eac55ccb55d5c8b437455547648853c11bc65"
+ },
+ "PY03-ACT": {
+  "recipe": "1da0972fc62097ddcd4a667f4960d58d1a4eeeea0a6a1abea4de831b3533db00",
+  "mode": "EXACT_BBOX",
+  "source_id": "PY-2003",
+  "pdf_sha256": "233e2cdb3f96a04f8962d44d22d5cc79839de830fb47c5125a03df577cea0e76",
+  "pdf_page": 39,
+  "quote_sha256": "64e9ddd12ab9ea1e7ca97eaf48a09f328f186ba36f912bb7c34112066af7459e",
+  "crop_pt": [
+   37.7,
+   196.2,
+   548.8,
+   321.5
+  ],
+  "words_highlighted": 11,
+  "file": "PY03-ACT.webp",
+  "bytes": 28340,
+  "sha256": "b1193ac0869c1c64da6ec3943d63d774e53b0ac0bf410a5c4927a158a050c804"
+ },
+ "PY03-RT": {
+  "recipe": "87c760f5bb322f1726dd2e90270eefc868ed334eab71d0d122097810d3a72e87",
+  "mode": "EXACT_BBOX",
+  "source_id": "PY-2003",
+  "pdf_sha256": "233e2cdb3f96a04f8962d44d22d5cc79839de830fb47c5125a03df577cea0e76",
+  "pdf_page": 42,
+  "quote_sha256": "c02c3cec6704369cd39fce4b9b497aa9a7cf5ba714db8550b4d6c4c56cb53999",
+  "crop_pt": [
+   37.7,
+   180.6,
+   548.5,
+   304.1
+  ],
+  "words_highlighted": 21,
+  "file": "PY03-RT.webp",
+  "bytes": 20960,
+  "sha256": "19854ce89bd86e951b8e0202dd761ceabb15d68a1906aa2e1009c8d141ac2ba4"
+ },
+ "PY03-ST": {
+  "recipe": "981cb463d237ff735361df57b3920a668b9d49065d2ac1bf0475aa234cf563cd",
+  "mode": "EXACT_BBOX",
+  "source_id": "PY-2003",
+  "pdf_sha256": "233e2cdb3f96a04f8962d44d22d5cc79839de830fb47c5125a03df577cea0e76",
+  "pdf_page": 38,
+  "quote_sha256": "fab507726972408d315e606ebc842a316b98f1eece44a130c7209008c25b0dd7",
+  "crop_pt": [
+   155.8,
+   664.4,
+   548.5,
+   791.9
+  ],
+  "words_highlighted": 10,
+  "file": "PY03-ST.webp",
+  "bytes": 22058,
+  "sha256": "21ab0987d2d575fe3fca37d4746ea97a3d274c0e008915b7a4f3e6cf88371849"
+ },
+ "PY18-ACT": {
+  "recipe": "fac83ec45a2203bb3c9d52b7550ecca9d9107f96253c375705e34296d096f52d",
+  "mode": "EXACT_BBOX",
+  "source_id": "PY-2018",
+  "pdf_sha256": "6d266f3ac4943e05e46aa14e286e3b557138bb127748aa2cef80429ade516939",
+  "pdf_page": 6,
+  "quote_sha256": "6b378524ac42d82122b31a3d405d1c8036f2c5fdaf1a085ffaf60a8e7ca61a03",
+  "crop_pt": [
+   139.2,
+   661.6,
+   542.6,
+   794.1
+  ],
+  "words_highlighted": 36,
+  "file": "PY18-ACT.webp",
+  "bytes": 24270,
+  "sha256": "00644f0efb41b83161ddce5cd7c288d28ef76b817b504154a21db080751b75f0"
+ },
+ "PY18-CO": {
+  "recipe": "3fdeed8fe15519c653e62e592c9800e273d47dd0a03db943bea89290a46335fe",
+  "mode": "EXACT_BBOX",
+  "source_id": "PY-2018",
+  "pdf_sha256": "6d266f3ac4943e05e46aa14e286e3b557138bb127748aa2cef80429ade516939",
+  "pdf_page": 12,
+  "quote_sha256": "47deea1ef948d8e2f41c0b7dc040cb8153c49048e7d0db15afb33ea7239504c6",
+  "crop_pt": [
+   139.2,
+   542.8,
+   542.8,
+   715.6
+  ],
+  "words_highlighted": 31,
+  "file": "PY18-CO.webp",
+  "bytes": 39002,
+  "sha256": "a7afccb9eddad5728823f12a2e2a4951af8ce455239a244b51bd5a83d08f3bf8"
+ },
+ "PY18-HR": {
+  "recipe": "7b6e63533033bd0a709eea67fa88857313a322069eb25e3bf8af10315ea28376",
+  "mode": "EXACT_BBOX",
+  "source_id": "PY-2018",
+  "pdf_sha256": "6d266f3ac4943e05e46aa14e286e3b557138bb127748aa2cef80429ade516939",
+  "pdf_page": 7,
+  "quote_sha256": "22a89fe4c3ed1b3eb31febe9a2202da0fd0e343e80c799c56b980910d3834144",
+  "crop_pt": [
+   139.2,
+   360.9,
+   542.7,
+   509.7
+  ],
+  "words_highlighted": 15,
+  "file": "PY18-HR.webp",
+  "bytes": 27954,
+  "sha256": "99aeaea50dfcd5c957bfb6630cff7a2c8cd37054bc7ff8ad47aea844fb20e645"
+ },
+ "PY18-RR": {
+  "recipe": "ed65793e04a44dfa3b68ea7c829331565d5fa6d7b0fea95bc84530dccd931aa5",
+  "mode": "EXACT_BBOX",
+  "source_id": "PY-2018",
+  "pdf_sha256": "6d266f3ac4943e05e46aa14e286e3b557138bb127748aa2cef80429ade516939",
+  "pdf_page": 8,
+  "quote_sha256": "64c66c5d921e70d193ae102b3176177ba015b318c4536a3932534430a57b9da1",
+  "crop_pt": [
+   139.2,
+   283.1,
+   542.7,
+   427.6
+  ],
+  "words_highlighted": 13,
+  "file": "PY18-RR.webp",
+  "bytes": 31058,
+  "sha256": "4376f737d4f372cf14754abf712922a5c30baf923c8dbf5ee634d17935d12e9f"
+ },
+ "PY18-ST": {
+  "recipe": "af683eea5da1d817e40d89a601d5f5d0d9ce212e37f5d2e76582a3086a55cdf4",
+  "mode": "EXACT_BBOX",
+  "source_id": "PY-2018",
+  "pdf_sha256": "6d266f3ac4943e05e46aa14e286e3b557138bb127748aa2cef80429ade516939",
+  "pdf_page": 9,
+  "quote_sha256": "3288d83731661df0fe3716cbc1ef1d8fba1734042259fddc319e6a528f0e981c",
+  "crop_pt": [
+   134.6,
+   513.8,
+   542.7,
+   759.3
+  ],
+  "words_highlighted": 13,
+  "file": "PY18-ST.webp",
+  "bytes": 35740,
+  "sha256": "8d9c464a8a47690270aabff7cf930217f261e9ef8036736b1c0b2f953d86b075"
+ },
+ "R-AP03-ALL": {
+  "recipe": "412c3349ca7a333109d22a01c152219d2c359463f134f17407a3f86a27e0dec0",
+  "mode": "EXACT_BBOX",
+  "source_id": "AP-2003",
+  "pdf_sha256": "f02e5a6ef6264c50f304cad80d50ddded6c07364bc7dc28cc0cb6f7336013509",
+  "pdf_page": 29,
+  "quote_sha256": "3717d024fc125960ef0adb80513cb8f5581aa791fccf34dea338b070324367e4",
+  "crop_pt": [
+   166.3,
+   385.2,
+   547.3,
+   451.6
+  ],
+  "words_highlighted": 7,
+  "file": "R-AP03-ALL.webp",
+  "bytes": 11608,
+  "sha256": "9a6b374820b0d32bc33b104b5d4a5c1a6e26bc27722d28c733fb7ba8c43fbb38"
+ },
+ "R-AP13-BU": {
+  "recipe": "c57d9064a282e6cf6f6c6555949656224fdcf7eeeee496a22d229dd72bca74f3",
+  "mode": "EXACT_BBOX",
+  "source_id": "AP-2013",
+  "pdf_sha256": "7ccec8724d97446c6fae06e6adfb75c980d15345c63618c69f50789bf0adfc4d",
+  "pdf_page": 29,
+  "quote_sha256": "4512ad1464268c233cc23fac5684a40a442a480ee55f3e395aedc57187b9a492",
+  "crop_pt": [
+   115.8,
+   560.5,
+   530.6,
+   674.5
+  ],
+  "words_highlighted": 26,
+  "file": "R-AP13-BU.webp",
+  "bytes": 24212,
+  "sha256": "625f10b72d35f61e9ddf462ff3d7764fad97e06e62a51c145fd68e7d2b2c8931"
+ },
+ "R-AP13-FM": {
+  "recipe": "708bc82f344327fe0dbeb793c633e1dc801881756cf710b36f8b6d32fbf148e5",
+  "mode": "EXACT_BBOX",
+  "source_id": "AP-2013",
+  "pdf_sha256": "7ccec8724d97446c6fae06e6adfb75c980d15345c63618c69f50789bf0adfc4d",
+  "pdf_page": 25,
+  "quote_sha256": "57a31b665489abbfef393b3e0352122616161962f75af2550e29319333809834",
+  "crop_pt": [
+   115.8,
+   364.3,
+   530.6,
+   501.5
+  ],
+  "words_highlighted": 8,
+  "file": "R-AP13-FM.webp",
+  "bytes": 19030,
+  "sha256": "e2f88ac01a838af17f5628ae212b16b25279b88419be88cc759147bb8cb5f822"
+ },
+ "R-AP13-FT": {
+  "recipe": "ecef8aaf585cd56dc2ade15a03929dd01d471db1b48ff1a47a7547ece21ff31e",
+  "mode": "EXACT_BBOX",
+  "source_id": "AP-2013",
+  "pdf_sha256": "7ccec8724d97446c6fae06e6adfb75c980d15345c63618c69f50789bf0adfc4d",
+  "pdf_page": 11,
+  "quote_sha256": "e403857b27deef42e0739e35a2225600e5e76185d644103c11b0a2e54b92d42e",
+  "crop_pt": [
+   115.8,
+   464.6,
+   530.7,
+   620.0
+  ],
+  "words_highlighted": 22,
+  "file": "R-AP13-FT.webp",
+  "bytes": 26940,
+  "sha256": "976f041d8b9cbd392bce5aff6d58ff2b1e189d3bcba18c25a7566a24e5e81cbe"
+ },
+ "R-AP13-MSB": {
+  "recipe": "9db29a7aab5edcf8103990b081afefe6a899cfec710bd808bb3b2c866fabc029",
+  "mode": "EXACT_BBOX",
+  "source_id": "AP-2013",
+  "pdf_sha256": "7ccec8724d97446c6fae06e6adfb75c980d15345c63618c69f50789bf0adfc4d",
+  "pdf_page": 17,
+  "quote_sha256": "ee6c39d88188af8079a174f822769eb109ec7e7cb528994048d9583b033d8618",
+  "crop_pt": [
+   115.8,
+   287.4,
+   530.7,
+   453.9
+  ],
+  "words_highlighted": 19,
+  "file": "R-AP13-MSB.webp",
+  "bytes": 26830,
+  "sha256": "331b65076cc06d36c3962bf7a2c3d59940ada07a8bf697a1dfcb4d2e15bd0a28"
+ },
+ "R-AP13-RT": {
+  "recipe": "ab2b3c5419970031a18bc833ec454bbd6872b74f7b27c36e154c02a4dc203626",
+  "mode": "EXACT_BBOX",
+  "source_id": "AP-2013",
+  "pdf_sha256": "7ccec8724d97446c6fae06e6adfb75c980d15345c63618c69f50789bf0adfc4d",
+  "pdf_page": 14,
+  "quote_sha256": "b810fbe8c090f3a6ce99c50751dd4b60a47fd741994fbdeedec02f6198ef8c2b",
+  "crop_pt": [
+   115.8,
+   440.8,
+   531.2,
+   601.6
+  ],
+  "words_highlighted": 32,
+  "file": "R-AP13-RT.webp",
+  "bytes": 26582,
+  "sha256": "c1b91a13e36104c355da9761ca39784d879ca71f9fb20737731ca4d1415d5c65"
+ },
+ "R-AP13-WA": {
+  "recipe": "26b65c66250952351513ba3648d9f9e187b516849e67a1f3d2c4f85f33e7843c",
+  "mode": "EXACT_BBOX",
+  "source_id": "AP-2013",
+  "pdf_sha256": "7ccec8724d97446c6fae06e6adfb75c980d15345c63618c69f50789bf0adfc4d",
+  "pdf_page": 10,
+  "quote_sha256": "0cb72ebb186385c9e7e86261dc79aa29fa4c3c57bc9269b164092f5803243dc6",
+  "crop_pt": [
+   115.8,
+   495.7,
+   531.2,
+   651.7
+  ],
+  "words_highlighted": 24,
+  "file": "R-AP13-WA.webp",
+  "bytes": 27048,
+  "sha256": "6428d1d899c36c1865ff071dec9e4110f76e3bee7b688b761fce95af829a22ab"
+ },
+ "R-AS07-ALL": {
+  "recipe": "8a4998eea6af72e77280a19fcd04cf8a7afdd2379f884e5773e8b1722370038b",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2007",
+  "pdf_sha256": "ebb66e41312e14df1ea42b14c38189b50a1dd20b6b67e5d867c25886ee66ece9",
+  "pdf_page": 17,
+  "quote_sha256": "3c8dede2b357c24471e9fc28f91c1728f1eb06060c0655e66212a4eff4101cd8",
+  "crop_pt": [
+   115.5,
+   616.8,
+   530.5,
+   725.7
+  ],
+  "words_highlighted": 7,
+  "file": "R-AS07-ALL.webp",
+  "bytes": 17450,
+  "sha256": "c1bbb1db79e1afc7a46786959cabb04c2564f4eda51deafae6ec05f253aac4e5"
+ },
+ "R-AS18-CN": {
+  "recipe": "ecb97083a9febe3547d549003cce81326dc80ada6b5400283a32cbdbc49b6314",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 21,
+  "quote_sha256": "926229ce6ebe724ddbf8019f4b3bc884869aef0fec21c3361b8b32127fe3123d",
+  "crop_pt": [
+   74.3,
+   263.3,
+   546.5,
+   370.2
+  ],
+  "words_highlighted": 27,
+  "file": "R-AS18-CN.webp",
+  "bytes": 23382,
+  "sha256": "11c08784dd03a9cf398d8e34749766cdfc0bf3aec7cd671f948e2c1b32a1aa57"
+ },
+ "R-AS18-DC": {
+  "recipe": "621e25ef2f36df3313f0576ff16805b91a9dd7b4add44f36491bc450b568aaa6",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 12,
+  "quote_sha256": "7b34f84975c4a3b34223016ab126500db27d3294eb7a367368964b6a23feeb61",
+  "crop_pt": [
+   72.8,
+   543.6,
+   535.5,
+   700.3
+  ],
+  "words_highlighted": 21,
+  "file": "R-AS18-DC.webp",
+  "bytes": 30022,
+  "sha256": "d097be1cc68b248269dff0b515ce34c40c3be6c0b3f6ebe82f5c9555c4b1d429"
+ },
+ "R-AS18-EQ": {
+  "recipe": "b0104ca80c41ba0f64614ea256c400d52fa9e79325d36786cdebe22dd5a14824",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 26,
+  "quote_sha256": "50952f6aebb116a367ec8c5a0f7da5016f1acc7d56a715692f746d0ffbac3162",
+  "crop_pt": [
+   79.4,
+   267.7,
+   535.4,
+   415.0
+  ],
+  "words_highlighted": 19,
+  "file": "R-AS18-EQ.webp",
+  "bytes": 21060,
+  "sha256": "8bd9c9c6d0784fd2ab56a95c4af950ba6999f3f4f621a387fa660219dc9b1458"
+ },
+ "R-AS18-MP": {
+  "recipe": "8412c993da22accdc8287ef6e6aca033109d11f44a840e6be073edbaa967e701",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 10,
+  "quote_sha256": "f6a4d8f1ef444eef5268215e2d8fb1c41a5d7d6d3083d9f74644aebfa52bc0ef",
+  "crop_pt": [
+   79.4,
+   138.0,
+   535.6,
+   282.7
+  ],
+  "words_highlighted": 16,
+  "file": "R-AS18-MP.webp",
+  "bytes": 30248,
+  "sha256": "1c58b6e230250b901f61da032fdd8d9f01f2a0d44f06657d339070616184f63a"
+ },
+ "R-AS18-NOC": {
+  "recipe": "e29c500d2228bb0594de6b7e3f595b3ac93768c837146ba24c2b7177f1f734d1",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 14,
+  "quote_sha256": "7c309241646b2e0f9febc9e179adf58b4146acc17aa01c676c05ee633b470a3b",
+  "crop_pt": [
+   79.4,
+   352.2,
+   535.5,
+   505.0
+  ],
+  "words_highlighted": 14,
+  "file": "R-AS18-NOC.webp",
+  "bytes": 25700,
+  "sha256": "9429f3db5484af33fb0c0b1390b878f394bf0f8e00c1624573fb4dfa43c992f3"
+ },
+ "R-AS18-RB": {
+  "recipe": "49fcd54c812b527ba0efa9b2eae785c454621c5958c45df91b2605a1fce68e09",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 27,
+  "quote_sha256": "b7d651538737c835ebfd9da19706242da9a6572da0e8c52b60c1c7f59a288e6c",
+  "crop_pt": [
+   79.4,
+   149.8,
+   535.6,
+   314.5
+  ],
+  "words_highlighted": 21,
+  "file": "R-AS18-RB.webp",
+  "bytes": 32136,
+  "sha256": "3d0dab825ba901523f9cf6ab439a2ebb398d72e819bff84aa8ad1493a6862f47"
+ },
+ "R-AS18-RT": {
+  "recipe": "dbfe3ad9c3acf0087b81a8a9b87cc9ab8a0563c8a1197d0aabe3faeba2d40c1a",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 22,
+  "quote_sha256": "d60c52a5ea20e81ec1962c51ff0d80e4db1aeecedac73a6f4cc2936e7c62b855",
+  "crop_pt": [
+   79.4,
+   165.6,
+   535.6,
+   307.6
+  ],
+  "words_highlighted": 24,
+  "file": "R-AS18-RT.webp",
+  "bytes": 26962,
+  "sha256": "94ea4209c8f6e22e58e350b351de0b2e9da2e7c20f45e3b2257f68686af9e9ad"
+ },
+ "R-AS18-ST": {
+  "recipe": "d61a7bc78ba80f30736b2c40ed61f3aead6651917060e11428541be8e15aabe4",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 20,
+  "quote_sha256": "dbc05a1074d8ae6b39687d926774d0d9087d2d371758f1097f9bc0d984ca303f",
+  "crop_pt": [
+   79.4,
+   492.0,
+   535.4,
+   646.6
+  ],
+  "words_highlighted": 16,
+  "file": "R-AS18-ST.webp",
+  "bytes": 32436,
+  "sha256": "d1ecd7bb1bb17a9dc26ea346f11af8e651a2caf0213bd7ab2740ba67abc901c0"
+ },
+ "R-AS18-TAX": {
+  "recipe": "d26880d0d4b68edb0760fa5e6a08af0f2ef83d97a9da01fa534c7bd8cd711ed3",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 11,
+  "quote_sha256": "13f9c225c14cbbb09203d90c8f963f05908f02d5958ebc38e5154fe8b614fb0c",
+  "crop_pt": [
+   79.4,
+   211.9,
+   535.4,
+   359.3
+  ],
+  "words_highlighted": 23,
+  "file": "R-AS18-TAX.webp",
+  "bytes": 22398,
+  "sha256": "b9e1acb8ac83b686f51ea9a7a82a9e66bd4ed5bc7b1470638559ee92f45d840e"
+ },
+ "R-AS18-WA": {
+  "recipe": "3643cde8b1f5cb4561f7ca3a3d0835cb99da2befb885b025e5a478638ae6f844",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2018",
+  "pdf_sha256": "8e5680a1823598bafcb28c93eef7644a3d112f08ad16bb9d19cf931c305a8831",
+  "pdf_page": 24,
+  "quote_sha256": "aff071eaf84c83f2bc026991ecf069d8a77088ba5f7dd8d85ee8eed9bab6e6f9",
+  "crop_pt": [
+   79.4,
+   397.6,
+   535.6,
+   552.5
+  ],
+  "words_highlighted": 14,
+  "file": "R-AS18-WA.webp",
+  "bytes": 25400,
+  "sha256": "3b7a466bc5e70ddeed2a64e6a53c2ef21d8a35d769f8439adf748d7d4192d7b4"
+ },
+ "R-AS26-AER": {
+  "recipe": "72fd496675e0181e8c8fb1459abf2ec2d4b2e6d5fa0817f716505cc38bad2676",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 114,
+  "quote_sha256": "d7a6c80abdd21087d9db4f8e8127e3a4cbe315ebbea0931689c6ea38050ac114",
+  "crop_pt": [
+   83.5,
+   477.6,
+   523.1,
+   629.7
+  ],
+  "words_highlighted": 23,
+  "file": "R-AS26-AER.webp",
+  "bytes": 25502,
+  "sha256": "17e58de5189c099e6e6dee2d21d1bc8a52004b2c38ba93128037737f3ef87215"
+ },
+ "R-AS26-CU": {
+  "recipe": "4deb46ad57f3e75bf4838112774a9fb63ff2294efd17aa5ca83ab9f81f553380",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 103,
+  "quote_sha256": "2d51f440c1748ae2bcb2a873ec0692651751dde6979bb56854304b41647f9c1a",
+  "crop_pt": [
+   119.5,
+   122.9,
+   559.0,
+   262.2
+  ],
+  "words_highlighted": 13,
+  "file": "R-AS26-CU.webp",
+  "bytes": 30324,
+  "sha256": "4a5f9b73c1e2ef4fe23911751f49ef9c39fa0a4ab7205fc29d2d8d49a5303909"
+ },
+ "R-AS26-FT": {
+  "recipe": "d3c62be2d49bc848553bc6d55f720b985977530b607797d6ca5342920c0a4c36",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 109,
+  "quote_sha256": "39ffe9c6eb436f98f59ce3ae3794323713d35468f81b2fe6ac43a90779031b53",
+  "crop_pt": [
+   119.5,
+   107.0,
+   559.0,
+   270.0
+  ],
+  "words_highlighted": 28,
+  "file": "R-AS26-FT.webp",
+  "bytes": 34254,
+  "sha256": "fb9b1fb87b2a929e41475f40f4a1c1c167d0c1eee04d19e104b9d24cfccc2d81"
+ },
+ "R-AS26-GPS": {
+  "recipe": "baec56c1ed0b53374a253cc52aca15a8b719fc4ef9b6ada06f649bd4419ef59f",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 111,
+  "quote_sha256": "581c547c8752a73294e0e57f7d492bfd159c56a525a23c85f10b54074eb11d6f",
+  "crop_pt": [
+   84.5,
+   61.0,
+   588.9,
+   216.3
+  ],
+  "words_highlighted": 44,
+  "file": "R-AS26-GPS.webp",
+  "bytes": 28758,
+  "sha256": "39418b52627f23405938eabf0697090df679c5e64f38aac204c507cf8e18c60e"
+ },
+ "R-AS26-HR": {
+  "recipe": "36dc7f9af61006a2bded90589fbe3070cf74bfbc8626060a5bd5ba9aaf40a382",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 104,
+  "quote_sha256": "d668329a0d0a3021c45a110c7015c4572fabd5fcb307181c313a0edb172dd239",
+  "crop_pt": [
+   83.5,
+   558.6,
+   523.1,
+   713.7
+  ],
+  "words_highlighted": 20,
+  "file": "R-AS26-HR.webp",
+  "bytes": 32642,
+  "sha256": "3ea630a6695ad43773161c8bf87fadd1203f01addcdc81c98836bc288b2a46b8"
+ },
+ "R-AS26-HY": {
+  "recipe": "1bea280e1c66ef2d9b502061d8f247ec49f0c3142e2d4b0e462937d67bd15fa6",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 110,
+  "quote_sha256": "356dbf232cf3712c35ff590d66568be273aa907969a01282c76745e9a5bc8130",
+  "crop_pt": [
+   83.5,
+   308.0,
+   523.0,
+   463.2
+  ],
+  "words_highlighted": 18,
+  "file": "R-AS26-HY.webp",
+  "bytes": 36096,
+  "sha256": "af6236361d03d9436f0432c7877b75d5e9cfbed9bc82cdf92bb8a2ce247a687d"
+ },
+ "R-AS26-MP": {
+  "recipe": "882756919bc6ea7b20863783adf0fdbbf082edaaaec885407df97437c98a8013",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 115,
+  "quote_sha256": "0ceb7ee8cea31dee233e8ee85023fe7b891baa0044e62bbe6dbd80022ee626f9",
+  "crop_pt": [
+   118.4,
+   457.4,
+   559.1,
+   624.5
+  ],
+  "words_highlighted": 24,
+  "file": "R-AS26-MP.webp",
+  "bytes": 30326,
+  "sha256": "f3b01eecb8613b553ec19f38da64f59729211e2fee71e7b190bbed29257d2d43"
+ },
+ "R-AS26-RT": {
+  "recipe": "d645bdfb84b2b840c42b23b52688fdba29c3935b138a7732b0f092573598452d",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 113,
+  "quote_sha256": "5b30b0d1633f4bca7488cc930ae00a5283d31edcc7246ff58872bc4200ae9dab",
+  "crop_pt": [
+   119.5,
+   314.4,
+   559.0,
+   539.0
+  ],
+  "words_highlighted": 29,
+  "file": "R-AS26-RT.webp",
+  "bytes": 48278,
+  "sha256": "0c0b0fb1cf02aa7a0185210c662eb0dd633c01d28304efd8ea7180b57a6d6a98"
+ },
+ "R-AS26-ST": {
+  "recipe": "6db2a4d4ce7ada9766a0d68210960ed1e119377d5ec432f2eca5beee48396cb8",
+  "mode": "EXACT_BBOX",
+  "source_id": "AS-2026",
+  "pdf_sha256": "59046d820d09532d801ee71b1666a905e94e0f7060a4fdb980a40ba88703200d",
+  "pdf_page": 108,
+  "quote_sha256": "dc966b8deddbec01c3768842213b84b02d4bcf300897b13fdafc22f4607e5fc0",
+  "crop_pt": [
+   75.7,
+   122.9,
+   530.4,
+   261.3
+  ],
+  "words_highlighted": 24,
+  "file": "R-AS26-ST.webp",
+  "bytes": 25028,
+  "sha256": "4c910750c64751a93434bf0828edf4176b5cc35a7ce7dc0eaea5986c1df12fbf"
+ },
+ "R-BR03-ALL": {
+  "recipe": "de4da507ff20abd5c61f1f2e6f8b353774cf7bb68fddfcf46d23ded4800b30e5",
+  "mode": "EXACT_BBOX",
+  "source_id": "BR-2003",
+  "pdf_sha256": "7923a775c78723cb60f8fb24af6b6faadc1ab36ea6c862b08d1790a1b3dccf77",
+  "pdf_page": 55,
+  "quote_sha256": "9f4e6164f2dba86910644c33ad5e1e137ec13e22b28116ec90e596bac221f1a8",
+  "crop_pt": [
+   61.3,
+   404.9,
+   547.4,
+   514.3
+  ],
+  "words_highlighted": 7,
+  "file": "R-BR03-ALL.webp",
+  "bytes": 12964,
+  "sha256": "cdd0c5699f8380a758b940b025f4a78065ae4924951c3dbdd423972360414d6b"
+ },
+ "R-DL16-EQ": {
+  "recipe": "3e6e2fd9f13a40c411b5b9355d914945e6b44dce5d502f5da54e5a990d246446",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2016",
+  "pdf_sha256": "ce925f566d8a81d08457c127fa883527936de4a384a1de7f5c682fad508cec73",
+  "pdf_page": 49,
+  "quote_sha256": "3568fdd07b5d01dfe3c88e9a60cb63f174f2d9372c3c8370639d8f1c78e7950c",
+  "crop_pt": [
+   141.0,
+   379.6,
+   552.0,
+   542.0
+  ],
+  "words_highlighted": 17,
+  "file": "R-DL16-EQ.webp",
+  "bytes": 23690,
+  "sha256": "7c4a87992376e3d1d66a39fc1ad47ef364bd6bd4de4b294d629839e079d627b9"
+ },
+ "R-DL16-FK": {
+  "recipe": "3a248d9112738ab187acbd608c856e858bbbff22c8a907fcc7b036ec6781252b",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2016",
+  "pdf_sha256": "ce925f566d8a81d08457c127fa883527936de4a384a1de7f5c682fad508cec73",
+  "pdf_page": 54,
+  "quote_sha256": "4c9730ec53cc0efc33052d15d3a2ddf027e748f3942b0a536f1cef823a277977",
+  "crop_pt": [
+   68.5,
+   479.5,
+   480.0,
+   621.9
+  ],
+  "words_highlighted": 13,
+  "file": "R-DL16-FK.webp",
+  "bytes": 27376,
+  "sha256": "2b518e91ae3a907663b99369af72dd9fa53e8647570ffa248ce82785f408f8d6"
+ },
+ "R-DL16-GPS": {
+  "recipe": "70170b719ea6dd27d147d1506cf2bb51f99651b811c89fdf4183a004f924d587",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2016",
+  "pdf_sha256": "ce925f566d8a81d08457c127fa883527936de4a384a1de7f5c682fad508cec73",
+  "pdf_page": 53,
+  "quote_sha256": "afebae8696e231f59a38f703c4af9fd86cb4f98223a9aa57ec4450d63bb925af",
+  "crop_pt": [
+   141.0,
+   142.2,
+   552.0,
+   276.0
+  ],
+  "words_highlighted": 19,
+  "file": "R-DL16-GPS.webp",
+  "bytes": 30472,
+  "sha256": "e25107bf1c05cb703faac767dde125b2dcda58db8b30cf2655976fb559ef3158"
+ },
+ "R-DL16-HR": {
+  "recipe": "68b906cf1e1d1eba379372135ff65db2ebc9884ea1898330a6f7cff7a2531baa",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2016",
+  "pdf_sha256": "ce925f566d8a81d08457c127fa883527936de4a384a1de7f5c682fad508cec73",
+  "pdf_page": 54,
+  "quote_sha256": "2879428ad71b5d159977634e233e79557ef92fe1c5af22286fbd4869e84bc0ed",
+  "crop_pt": [
+   68.5,
+   194.6,
+   480.0,
+   405.3
+  ],
+  "words_highlighted": 21,
+  "file": "R-DL16-HR.webp",
+  "bytes": 42644,
+  "sha256": "873442ab47798d7add1b1f82b29b326b9ca0081524a67e4d58ddf79c17bdf98e"
+ },
+ "R-DL16-RS": {
+  "recipe": "c313053b50d5a12fa0df1c943cc66bef751b2fa74c8565751b7175018e194048",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2016",
+  "pdf_sha256": "ce925f566d8a81d08457c127fa883527936de4a384a1de7f5c682fad508cec73",
+  "pdf_page": 50,
+  "quote_sha256": "89e0560bddfdda657f6956ff87a663a8478b4a7446ba2a3f7565219b96629b32",
+  "crop_pt": [
+   68.5,
+   174.4,
+   480.0,
+   314.1
+  ],
+  "words_highlighted": 19,
+  "file": "R-DL16-RS.webp",
+  "bytes": 26110,
+  "sha256": "857076598e703af07e774a30720119f663b1d31f27480f44febd6fa9d159b617"
+ },
+ "R-DL16-ST": {
+  "recipe": "4b1d027c1c07002994012f9c09d7f6dfbbcafdb69dc6cacf0ad10645696fb245",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2016",
+  "pdf_sha256": "ce925f566d8a81d08457c127fa883527936de4a384a1de7f5c682fad508cec73",
+  "pdf_page": 48,
+  "quote_sha256": "9d9ead5c76fd666180a9383c04418f220fd6c23fab319fc4dc820af97dc53b49",
+  "crop_pt": [
+   68.5,
+   284.7,
+   480.0,
+   459.1
+  ],
+  "words_highlighted": 26,
+  "file": "R-DL16-ST.webp",
+  "bytes": 35426,
+  "sha256": "4ebd2d66da0287cef19e091ccf883c297ca174fb7c90644043c97c8e668e9548"
+ },
+ "R-DL26-CAP": {
+  "recipe": "e2335b9fe1b8e3491d63095e69f490c12783741bd605b4568cfd50ff7ce58264",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2026",
+  "pdf_sha256": "cd57db77818b09739a236726852c346cefcd3c7470e105b29127e76c97506672",
+  "pdf_page": 42,
+  "quote_sha256": "9f32abf70d02b62b5612b6c9b6d56127d0fb05f5afb0de9ca14577b35e165bfc",
+  "crop_pt": [
+   60.0,
+   660.3,
+   463.7,
+   809.5
+  ],
+  "words_highlighted": 10,
+  "file": "R-DL26-CAP.webp",
+  "bytes": 15186,
+  "sha256": "83145d720ae1f0b3a98af7e69f00721273131468e53502f0535445c7b0ecf59f"
+ },
+ "R-DL26-FSC": {
+  "recipe": "43ff5a14c3a0d2baaa688bfb40edf038e16c0ebdcd7e192d902f3a1b0714a5b0",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2026",
+  "pdf_sha256": "cd57db77818b09739a236726852c346cefcd3c7470e105b29127e76c97506672",
+  "pdf_page": 40,
+  "quote_sha256": "6afac6bda7f744bfcba565d3f92e2ef0696835cfea68bb8e41504be63342725e",
+  "crop_pt": [
+   60.0,
+   133.0,
+   463.7,
+   291.2
+  ],
+  "words_highlighted": 26,
+  "file": "R-DL26-FSC.webp",
+  "bytes": 32334,
+  "sha256": "29219c44361b863d7b07d3ced3715cbce71c4715660c09d91f6e41fcdf1dced2"
+ },
+ "R-DL26-RT": {
+  "recipe": "b56c1c5c8bfc5eb83d757da1a73b0b7f00dce60ac6d1d8af0fe20c1dcc821186",
+  "mode": "EXACT_BBOX",
+  "source_id": "DL-2026",
+  "pdf_sha256": "cd57db77818b09739a236726852c346cefcd3c7470e105b29127e76c97506672",
+  "pdf_page": 48,
+  "quote_sha256": "bd0f4538f9255fdcd9cfa3b5453433cb91215f2242e0141beb7eb85e118a7ed9",
+  "crop_pt": [
+   60.0,
+   522.1,
+   463.8,
+   658.5
+  ],
+  "words_highlighted": 9,
+  "file": "R-DL26-RT.webp",
+  "bytes": 27850,
+  "sha256": "6161837879bb23d12b3a596a31c4818a6911a13cb73a825d4246771fb7718133"
+ },
+ "R-HP17-CO": {
+  "recipe": "a03381ebec526f99509505fc0c349240b9ed1d4b274f82fa3e0f5f2ab45b8b1d",
+  "mode": "EXACT_BBOX",
+  "source_id": "HP-2017",
+  "pdf_sha256": "ec97c7bee01d7896d0faf2d4354ae8396fc4ed44e835ab87117edd5c16abad89",
+  "pdf_page": 62,
+  "quote_sha256": "1255bebda0a71f08bf8555bac29f7de3f8014bb56680f5375d3f1575409d17a4",
+  "crop_pt": [
+   106.8,
+   680.8,
+   550.7,
+   808.4
+  ],
+  "words_highlighted": 17,
+  "file": "R-HP17-CO.webp",
+  "bytes": 22924,
+  "sha256": "9363a26e92bad46c89eb73c714e9901fa3295716f784950817bde3a35468882f"
+ },
+ "R-HP17-FL": {
+  "recipe": "cd6ffe0e3fa6472b56cce6e6a1ea32780b645f6f3ffbf927692c3ccce711753c",
+  "mode": "EXACT_BBOX",
+  "source_id": "HP-2017",
+  "pdf_sha256": "ec97c7bee01d7896d0faf2d4354ae8396fc4ed44e835ab87117edd5c16abad89",
+  "pdf_page": 62,
+  "quote_sha256": "ddf4b47193f143aa344231fbc0d11286ac02bdc653cfbff30dbeffd9b130f108",
+  "crop_pt": [
+   106.8,
+   484.2,
+   550.7,
+   628.2
+  ],
+  "words_highlighted": 14,
+  "file": "R-HP17-FL.webp",
+  "bytes": 28396,
+  "sha256": "b6e2cf6afc27f1c7695e44d12ddac4fbdaa2bbcec7abfd5c577d0e0b16ea948b"
+ },
+ "R-HP17-ST": {
+  "recipe": "ba6a84fd77a2bf688f28c8067521bd44d17dd7dfe719c52002b074cf8d53d078",
+  "mode": "EXACT_BBOX",
+  "source_id": "HP-2017",
+  "pdf_sha256": "ec97c7bee01d7896d0faf2d4354ae8396fc4ed44e835ab87117edd5c16abad89",
+  "pdf_page": 62,
+  "quote_sha256": "71bbca614ed6fd29d9f7c0abd49e2de671dd1a0dc28b48a1f3abd17287b7cf46",
+  "crop_pt": [
+   106.8,
+   35.4,
+   550.7,
+   184.7
+  ],
+  "words_highlighted": 15,
+  "file": "R-HP17-ST.webp",
+  "bytes": 31954,
+  "sha256": "e1f0468e5322ef809db869c6939bda745246c8d70c408479f1d666fc217694e2"
+ },
+ "R-HP22-ALL": {
+  "recipe": "19ed380a1292eb1c19ab30684c3f8e03133935cc0d8bd4b9fbe9b7de42c9629d",
+  "mode": "EXACT_BBOX",
+  "source_id": "HP-2022",
+  "pdf_sha256": "9890ad862b5d3cfaa8015ef518e280587ca54a8ef1324524488570d8240fe054",
+  "pdf_page": 15,
+  "quote_sha256": "287188c2097bcbb07f8a3e54a352eb5331961ce53da72f9444874f7ac6726047",
+  "crop_pt": [
+   96.0,
+   187.5,
+   535.4,
+   324.5
+  ],
+  "words_highlighted": 13,
+  "file": "R-HP22-ALL.webp",
+  "bytes": 21778,
+  "sha256": "3f629dc28c3f492c798a6960cbd97d0345ce17cfcaf55b7c9a01add24b79d989"
+ },
+ "R-HP22-CO": {
+  "recipe": "66ddace0451ef70d145a013224e9530b323d478311c3cc69a987dac82adbd6bb",
+  "mode": "EXACT_BBOX",
+  "source_id": "HP-2022",
+  "pdf_sha256": "9890ad862b5d3cfaa8015ef518e280587ca54a8ef1324524488570d8240fe054",
+  "pdf_page": 11,
+  "quote_sha256": "0cfb08abd4c83758f59c13affc07ea2244ac3c0b035acade586a3c8ac88b1159",
+  "crop_pt": [
+   96.0,
+   444.3,
+   535.4,
+   581.3
+  ],
+  "words_highlighted": 12,
+  "file": "R-HP22-CO.webp",
+  "bytes": 20150,
+  "sha256": "057ccf7830e78fc9b8fdda2d3e9d2ee4b8ed6b2684ec310b90e9819d50eccc5e"
+ },
+ "R-HP22-HR": {
+  "recipe": "da0b312eac7639685b4a3f21d154f5405c26241e8733d01244e39cdd486f3730",
+  "mode": "EXACT_BBOX",
+  "source_id": "HP-2022",
+  "pdf_sha256": "9890ad862b5d3cfaa8015ef518e280587ca54a8ef1324524488570d8240fe054",
+  "pdf_page": 6,
+  "quote_sha256": "d38be86bd8684fe9e3404eee80431f02a6509298d45c9fce4d7bf89c77fdb8de",
+  "crop_pt": [
+   96.0,
+   238.6,
+   535.6,
+   399.9
+  ],
+  "words_highlighted": 23,
+  "file": "R-HP22-HR.webp",
+  "bytes": 34042,
+  "sha256": "a3b654c17158544f1c0bf64599b8d81a4ec0d148f6f3dfbaabecce57783db282"
+ },
+ "R-HP22-MP": {
+  "recipe": "9fc1985439844f4da305fa96b818f338567281e29c04ba08e9f7e758acfce16c",
+  "mode": "EXACT_BBOX",
+  "source_id": "HP-2022",
+  "pdf_sha256": "9890ad862b5d3cfaa8015ef518e280587ca54a8ef1324524488570d8240fe054",
+  "pdf_page": 12,
+  "quote_sha256": "b158650448b4b0cad112ac35022722c58a4a65162181e38a174a144d559a289a",
+  "crop_pt": [
+   96.0,
+   447.6,
+   535.4,
+   592.5
+  ],
+  "words_highlighted": 18,
+  "file": "R-HP22-MP.webp",
+  "bytes": 26246,
+  "sha256": "6bd0b8a0f4296bc2d782f6464881116caf6f91050cd2a5a6e3988c9d86270a0a"
+ },
+ "R-HR03-ALL": {
+  "recipe": "08541b02ce047025e23eba34a23b621fb1db97661af82b6d4dd0a7534476f9e8",
+  "mode": "EXACT_BBOX",
+  "source_id": "HR-2003",
+  "pdf_sha256": "9eab79598016b398b3c083e9d6d0db016bad78786882d3c5eb8d6dc8179403ea",
+  "pdf_page": 56,
+  "quote_sha256": "63932350c8f5cdb2850a77fb4bae772f4815a112834cc354e0f7488146804484",
+  "crop_pt": [
+   37.7,
+   452.3,
+   555.6,
+   536.3
+  ],
+  "words_highlighted": 7,
+  "file": "R-HR03-ALL.webp",
+  "bytes": 13744,
+  "sha256": "170ddc6b406475ec0f6d879d1cab5053811d634a3763556125b7d88dc89a8b32"
+ },
+ "R-KA03-ALL": {
+  "recipe": "87ee60a32d12a548edaeb03412e8af41f4f0a8719561561aa8cf50120999de44",
+  "mode": "EXACT_BBOX",
+  "source_id": "KA-2003",
+  "pdf_sha256": "7b6a387e0bd82155cc5eb754c6a4bd92a6be86debe28a72087de985ad2e35084",
+  "pdf_page": 46,
+  "quote_sha256": "960202f497881facb31b2a2c0746654491b2459b4282ddf80bed4c293250aa6d",
+  "crop_pt": [
+   41.6,
+   486.8,
+   553.5,
+   576.7
+  ],
+  "words_highlighted": 12,
+  "file": "R-KA03-ALL.webp",
+  "bytes": 13514,
+  "sha256": "4168c6ad18845a0b19596c9e02bf83e63b9b44357d69e0622b1cfb3692e476ed"
+ },
+ "R-KA24-NOC": {
+  "recipe": "5ce5a9a24df53c695facd424abf9d20d7871815c8f303c746588141c2832a33d",
+  "mode": "EXACT_BBOX",
+  "source_id": "KA-2024",
+  "pdf_sha256": "e06de8bde7e1823b8208dffc8439520219e8681f819c7f0bbc4a4c321eb40b1f",
+  "pdf_page": 47,
+  "quote_sha256": "90fe6cbf57d8c702d5d45802dafb2eba7649127128f3fbdc06b1ce99edd2c084",
+  "crop_pt": [
+   149.9,
+   340.6,
+   553.6,
+   506.1
+  ],
+  "words_highlighted": 33,
+  "file": "R-KA24-NOC.webp",
+  "bytes": 36048,
+  "sha256": "8e7eedb71f2a364293c047d74e1990a6fe3eb9dabfb967d5b63352b6a864ca8f"
+ },
+ "R-KL17-ACT": {
+  "recipe": "5eb5eb27d4fd0fe7b3df4fe4fd4e8b65d37f203ef8bed6f07968817d49f8caa2",
+  "mode": "EXACT_BBOX",
+  "source_id": "KL-2017",
+  "pdf_sha256": "b7474a07d6b1f9f28d3c59802d83a2485a841161da2c00636ba91fece2a77583",
+  "pdf_page": 7,
+  "quote_sha256": "d8bb11e17aea37b4a110c13512be7be5adbcb0955261a626ce9db728724a1c0c",
+  "crop_pt": [
+   150.0,
+   110.5,
+   553.6,
+   272.1
+  ],
+  "words_highlighted": 26,
+  "file": "R-KL17-ACT.webp",
+  "bytes": 34520,
+  "sha256": "49f9dc1e203cce736d1a01db2b0536d58134731ee733de50beadcc8b68d3451d"
+ },
+ "R-KL17-FT": {
+  "recipe": "70683509ca654431f761869c5279bfdbb84d090477e862746946ad1b8589b9bc",
+  "mode": "EXACT_BBOX",
+  "source_id": "KL-2017",
+  "pdf_sha256": "b7474a07d6b1f9f28d3c59802d83a2485a841161da2c00636ba91fece2a77583",
+  "pdf_page": 10,
+  "quote_sha256": "9c05b7a8a4a901fc1d52ffe3360bb58901aac8c06997bb0be212cc76552e30c6",
+  "crop_pt": [
+   127.6,
+   305.1,
+   553.5,
+   464.3
+  ],
+  "words_highlighted": 17,
+  "file": "R-KL17-FT.webp",
+  "bytes": 30856,
+  "sha256": "ba6861c0eea5a276b2daf7b2cb75ab90215d9de22ea36502a1a4628f4da871fd"
+ },
+ "R-KL17-HR": {
+  "recipe": "a5d0c9399047b993f297cbd279a1a998b29a22a22be3998d2c7780a962b93d09",
+  "mode": "EXACT_BBOX",
+  "source_id": "KL-2017",
+  "pdf_sha256": "b7474a07d6b1f9f28d3c59802d83a2485a841161da2c00636ba91fece2a77583",
+  "pdf_page": 4,
+  "quote_sha256": "821a381f025bfecf93b32dac88bf648a627a165d28ad7e6c6cc03d9a782165ab",
+  "crop_pt": [
+   150.0,
+   359.7,
+   553.6,
+   518.9
+  ],
+  "words_highlighted": 17,
+  "file": "R-KL17-HR.webp",
+  "bytes": 35496,
+  "sha256": "dddc4d5231177b2f835d695ab4a45e0fd1cf08adedf2917389e13307ca809c8a"
+ },
+ "R-KL17-MP": {
+  "recipe": "2c5257c710cc7a13aad6c52838a0377d40260ea1f93fc4b70f463ba1cec79ad3",
+  "mode": "EXACT_BBOX",
+  "source_id": "KL-2017",
+  "pdf_sha256": "b7474a07d6b1f9f28d3c59802d83a2485a841161da2c00636ba91fece2a77583",
+  "pdf_page": 8,
+  "quote_sha256": "c9ce982e28de768122a9da899ba16490d632ec7668920ca181f6b8579652d97d",
+  "crop_pt": [
+   150.0,
+   478.5,
+   553.5,
+   639.3
+  ],
+  "words_highlighted": 23,
+  "file": "R-KL17-MP.webp",
+  "bytes": 40512,
+  "sha256": "0ebb79d13562dc812e450bf92e76f6c4c80abe3d4244300bb0805c81b5edfef3"
+ },
+ "R-KL17-ST": {
+  "recipe": "2d76a064c551cf760a8914b6e3312553476b0ba560c1c6229f87c2bc830cfb45",
+  "mode": "EXACT_BBOX",
+  "source_id": "KL-2017",
+  "pdf_sha256": "b7474a07d6b1f9f28d3c59802d83a2485a841161da2c00636ba91fece2a77583",
+  "pdf_page": 11,
+  "quote_sha256": "72d2c725596b6d47f46a983b47ac3325d52187342b3f719c08064b1318f5df58",
+  "crop_pt": [
+   150.0,
+   171.4,
+   553.6,
+   313.5
+  ],
+  "words_highlighted": 21,
+  "file": "R-KL17-ST.webp",
+  "bytes": 33366,
+  "sha256": "c7f3f259a9a36e08862f5f1eb28dd34dfea206f68397923b8ba0eaacc7dff83c"
+ },
+ "R-MH03-ALL": {
+  "recipe": "49ba2136addcb9e2f4dc647388615669aae5d8e6f10c9fe5737f6c9e6d1d9984",
+  "mode": "EXACT_BBOX",
+  "source_id": "MH-2003",
+  "pdf_sha256": "ab6567266ebff11776e964ffadf2832f3a6958a7244c81552a92f64dc4acf12f",
+  "pdf_page": 36,
+  "quote_sha256": "d3a5a70bd2926503048d16652c4ae92da64e8dea3f6b096964cbb93f4a501ed0",
+  "crop_pt": [
+   150.0,
+   601.0,
+   553.6,
+   679.0
+  ],
+  "words_highlighted": 7,
+  "file": "R-MH03-ALL.webp",
+  "bytes": 14380,
+  "sha256": "76730091169d1b6fa0a1d414c606acda46d8c1989a93af2932fafb85cea1edf0"
+ },
+ "R-MH16-ALL": {
+  "recipe": "017bde5e30f2f04c56059cfa3f230b1b7082a0a02031796a3005fbe8b70befa7",
+  "mode": "EXACT_BBOX",
+  "source_id": "MH-2016",
+  "pdf_sha256": "ae26fbc448fdeee5630a271fa80f7a912c39a75ebebc8e20c68d02360c22ed5c",
+  "pdf_page": 20,
+  "quote_sha256": "f3269014b657fea13ae32c284b958c6915341e72777ac34626f536516bbf870c",
+  "crop_pt": [
+   59.4,
+   554.7,
+   463.0,
+   646.8
+  ],
+  "words_highlighted": 8,
+  "file": "R-MH16-ALL.webp",
+  "bytes": 17864,
+  "sha256": "128467c9a792e99aed2be1a6c4870e6d8148013da216f6a79ccae2f17c373f0c"
+ },
+ "R-MH22-ALL": {
+  "recipe": "d8a2b0fed76c4aa21c0195f6c6f6a17806a66404f6e2b4a065baa0a48875335a",
+  "mode": "EXACT_BBOX",
+  "source_id": "MH-2022",
+  "pdf_sha256": "ebf86918eee7373f1558867826381c554176f7f3e32e4e4c56d5049b2ac2ed0b",
+  "pdf_page": 82,
+  "quote_sha256": "3dbd7a51af7a4227070a9e69e5b4322cc87f04773f51bc69ef2602460a8d6c2f",
+  "crop_pt": [
+   60.0,
+   85.3,
+   463.6,
+   263.0
+  ],
+  "words_highlighted": 36,
+  "file": "R-MH22-ALL.webp",
+  "bytes": 35074,
+  "sha256": "9ff331127f7255ceb19e94383eae0f9d6a78d059d3b6ffb8dbe92722bceba35c"
+ },
+ "R-MP03-ST": {
+  "recipe": "3a42b3f130333a6b7536356c8b300bf59812e227fb91a86401d0c8d47d82473c",
+  "mode": "EXACT_BBOX",
+  "source_id": "MP-2003",
+  "pdf_sha256": "88739ecd48d52ceabb89f6771d8eb6ec350679f3ca8d701ca8f6d58e748941c6",
+  "pdf_page": 48,
+  "quote_sha256": "a09fcaa38d97a6538d1fd3d85887d2d035e3b36c115d7021446171a62a404a71",
+  "crop_pt": [
+   45.6,
+   307.2,
+   553.5,
+   456.1
+  ],
+  "words_highlighted": 16,
+  "file": "R-MP03-ST.webp",
+  "bytes": 31936,
+  "sha256": "7b45ced1d476315d1393d12ce1cbc604250f043a3d6e77362260fd94b98597d3"
+ },
+ "R-MP17-ACT": {
+  "recipe": "0bf706c28ac9255b934f81ad46fc71a6399a8edfc15248ccf892fde6ab96c941",
+  "mode": "EXACT_BBOX",
+  "source_id": "MP-2017",
+  "pdf_sha256": "2305432c7373b457cb993a7539a84d4239c802af291f08a344c8c9ae7a4dc218",
+  "pdf_page": 4,
+  "quote_sha256": "9cfd553242023642243a3a2d06c1f008472f6c913ee4d5551aa887dd48c073da",
+  "crop_pt": [
+   62.9,
+   268.8,
+   553.5,
+   417.3
+  ],
+  "words_highlighted": 15,
+  "file": "R-MP17-ACT.webp",
+  "bytes": 28396,
+  "sha256": "8aa831eed05d6bff03863cfa0aed0b0afccf02d32ec10727a0b1401624810659"
+ },
+ "R-MP17-RR": {
+  "recipe": "4f3d3c2977689f4340152949b7dd3fe416dcf01ea69892ba80c8aac6bcfda38b",
+  "mode": "EXACT_BBOX",
+  "source_id": "MP-2017",
+  "pdf_sha256": "2305432c7373b457cb993a7539a84d4239c802af291f08a344c8c9ae7a4dc218",
+  "pdf_page": 11,
+  "quote_sha256": "57e71c976aedfbd60f83134589a40ceb46aae57f6144d293d025d45b6443b817",
+  "crop_pt": [
+   62.5,
+   96.0,
+   553.6,
+   259.8
+  ],
+  "words_highlighted": 18,
+  "file": "R-MP17-RR.webp",
+  "bytes": 33062,
+  "sha256": "a5a4ac46096f977d0c315c7cd09a07ad7c737e44826751ec377d84009d06f621"
+ },
+ "R-MP17-ST": {
+  "recipe": "268b8b57bae5aa4c8b1bc587ef59a163ed2d125a007fbb9cdc72fc81990f1dc0",
+  "mode": "EXACT_BBOX",
+  "source_id": "MP-2017",
+  "pdf_sha256": "2305432c7373b457cb993a7539a84d4239c802af291f08a344c8c9ae7a4dc218",
+  "pdf_page": 9,
+  "quote_sha256": "0a5444b84889ace317c05a4c4d0d91a2dc86252f25738aeb951ad673251368ac",
+  "crop_pt": [
+   150.0,
+   596.5,
+   553.4,
+   739.2
+  ],
+  "words_highlighted": 14,
+  "file": "R-MP17-ST.webp",
+  "bytes": 28350,
+  "sha256": "1e0e00df518deec5fe2ec6c9b5db6d310ce1b527259abb907fe4882edf6aa53e"
+ },
+ "R-OD03-DR": {
+  "recipe": "eef1ca3890a97327aff78ef6bcc8370c5ba1028df8b119909ff0930dc071bb82",
+  "mode": "EXACT_BBOX",
+  "source_id": "OD-2003",
+  "pdf_sha256": "bea0189ef99fed59715e585df67c688200e454569af4fb098e59617ef6f01454",
+  "pdf_page": 34,
+  "quote_sha256": "688004fee90a930052588aa6e146b9fa1ab0970d82c4c5a81259dbb50b56ebd0",
+  "crop_pt": [
+   37.7,
+   113.2,
+   553.7,
+   286.9
+  ],
+  "words_highlighted": 37,
+  "file": "R-OD03-DR.webp",
+  "bytes": 47380,
+  "sha256": "20dc984918995d760ea44b57f78d104e93d847dca76c5c77fcba1ff2053be8fc"
+ },
+ "R-OD17-RT": {
+  "recipe": "0d249a8f164888ceede3c2964ff5c1eb982f9fadffd84441a0f42de2da3f5429",
+  "mode": "EXACT_BBOX",
+  "source_id": "OD-2017",
+  "pdf_sha256": "09ef2307a208eed5f9b6d6a333816c3050bb75ede6fbbeab9f45059ee3cd42ad",
+  "pdf_page": 156,
+  "quote_sha256": "456e6df54034e402e84aa90dcf257ce00b8d67172ee78c946708481d52bcc256",
+  "crop_pt": [
+   150.0,
+   449.8,
+   553.6,
+   585.5
+  ],
+  "words_highlighted": 16,
+  "file": "R-OD17-RT.webp",
+  "bytes": 20816,
+  "sha256": "87c4515634251f4425a8fde7ff87119bd98c40aa0b19223a21bb3778a5c6c144"
+ },
+ "R-OD17-RU": {
+  "recipe": "97d37f58beadb209104a4895379894ed32ab6b3b67d0b6bf6017d576228ace56",
+  "mode": "EXACT_BBOX",
+  "source_id": "OD-2017",
+  "pdf_sha256": "09ef2307a208eed5f9b6d6a333816c3050bb75ede6fbbeab9f45059ee3cd42ad",
+  "pdf_page": 149,
+  "quote_sha256": "1a0b0493cefcc5b9b8b06656e0579834d1a120f206f5853c6ba09d3c25d1ab29",
+  "crop_pt": [
+   150.0,
+   554.4,
+   560.3,
+   690.1
+  ],
+  "words_highlighted": 18,
+  "file": "R-OD17-RU.webp",
+  "bytes": 23502,
+  "sha256": "4818afbfc8db0da7e638642e2681b76e92eaf667864dde73af0781a58b992e12"
+ },
+ "R-OD17-ST": {
+  "recipe": "cb648918127e30470c483ce18201df935563138cf70418482f9de79d756be9a0",
+  "mode": "EXACT_BBOX",
+  "source_id": "OD-2017",
+  "pdf_sha256": "09ef2307a208eed5f9b6d6a333816c3050bb75ede6fbbeab9f45059ee3cd42ad",
+  "pdf_page": 148,
+  "quote_sha256": "3f54efd6b32ea693245b514a9918eb4df132ed2c0b775b026e7af482c2bb8db3",
+  "crop_pt": [
+   150.0,
+   299.2,
+   560.3,
+   453.1
+  ],
+  "words_highlighted": 25,
+  "file": "R-OD17-ST.webp",
+  "bytes": 33438,
+  "sha256": "c1f1039d4f36e0ade33fe2672be72a564189789f5c8fcf926dc3752b15ac392e"
+ },
+ "R-PY03-NM": {
+  "recipe": "0990fbecd7fb5825a0e6c5d54ef4dd813457bc6aa77de1e413fd5b07f9586483",
+  "mode": "EXACT_BBOX",
+  "source_id": "PY-2003",
+  "pdf_sha256": "233e2cdb3f96a04f8962d44d22d5cc79839de830fb47c5125a03df577cea0e76",
+  "pdf_page": 39,
+  "quote_sha256": "14bf1965b994157de82f9a374534480bc9cc217a92bf91548f3720868e16c3fd",
+  "crop_pt": [
+   37.7,
+   464.1,
+   548.8,
+   607.7
+  ],
+  "words_highlighted": 9,
+  "file": "R-PY03-NM.webp",
+  "bytes": 34684,
+  "sha256": "f2aaff67452b642c8d8f0b79e009fefad01c44ae874b9491320a6606f3f0793c"
+ },
+ "R-PY03-ST": {
+  "recipe": "ede16976ed0694fd346de7de1b682c6942d8bb593d598586cba32908500e6708",
+  "mode": "EXACT_BBOX",
+  "source_id": "PY-2003",
+  "pdf_sha256": "233e2cdb3f96a04f8962d44d22d5cc79839de830fb47c5125a03df577cea0e76",
+  "pdf_page": 42,
+  "quote_sha256": "ba3684b9ae2987a98299a78c57fe450ac4864e9c5498c234b68efe4ef03e05ee",
+  "crop_pt": [
+   37.7,
+   593.1,
+   548.5,
+   693.5
+  ],
+  "words_highlighted": 17,
+  "file": "R-PY03-ST.webp",
+  "bytes": 17462,
+  "sha256": "e6f18700a47e8fe7bd79094c10ff418eb008b1cb75ec0ef97b437b967681c8fb"
+ },
+ "R-PY03-WA": {
+  "recipe": "4cc16249e3cd25d669fac6f5c562cd007fef05bb03d43a47816548e1c6e9c853",
+  "mode": "EXACT_BBOX",
+  "source_id": "PY-2003",
+  "pdf_sha256": "233e2cdb3f96a04f8962d44d22d5cc79839de830fb47c5125a03df577cea0e76",
+  "pdf_page": 40,
+  "quote_sha256": "a963ea1140ad412a162448b86fda46a084626225ad5a99f9f98e9b96422ef26d",
+  "crop_pt": [
+   37.7,
+   318.2,
+   548.6,
+   457.7
+  ],
+  "words_highlighted": 20,
+  "file": "R-PY03-WA.webp",
+  "bytes": 32596,
+  "sha256": "ba79d499fdcf796a4d3fe7a16e6decc7404a4a00f6483f71f3c4245822b6711c"
+ },
+ "R-PY18-ACT": {
+  "recipe": "02206cbcbfc719ea1ef623fff547d7c3912e3be8db0c65411db8d00f812fa782",
+  "mode": "EXACT_BBOX",
+  "source_id": "PY-2018",
+  "pdf_sha256": "6d266f3ac4943e05e46aa14e286e3b557138bb127748aa2cef80429ade516939",
+  "pdf_page": 7,
+  "quote_sha256": "d9870170e9158066f1f7695b507ecabb2138df13cbafbe1d20be709c0cd15226",
+  "crop_pt": [
+   139.2,
+   94.5,
+   542.7,
+   245.9
+  ],
+  "words_highlighted": 19,
+  "file": "R-PY18-ACT.webp",
+  "bytes": 26428,
+  "sha256": "46e299e9cb03298288f2d902eb343b0e56173f29739fd4e81204c6b5d08aa515"
+ },
+ "R-PY18-CO": {
+  "recipe": "dfc532183dd604d8ed86f93e6e36ff64b425c12987dfb66dd5485407aedb5bd5",
+  "mode": "EXACT_BBOX",
+  "source_id": "PY-2018",
+  "pdf_sha256": "6d266f3ac4943e05e46aa14e286e3b557138bb127748aa2cef80429ade516939",
+  "pdf_page": 13,
+  "quote_sha256": "e0261a854e3559dd3be353f012846fc95183b0744f74b4e94383e17545940a89",
+  "crop_pt": [
+   139.2,
+   50.4,
+   542.7,
+   179.9
+  ],
+  "words_highlighted": 15,
+  "file": "R-PY18-CO.webp",
+  "bytes": 18714,
+  "sha256": "ae64eca07f3c21f74dce5728f949bc4cbf456dea974cab6c161eff33cfd103c0"
+ },
+ "R-PY18-HR": {
+  "recipe": "8db88f937c0781da2fa3fea9d1bf7b919bc0d5788bce7656b96de95b5c7d5bf3",
+  "mode": "EXACT_BBOX",
+  "source_id": "PY-2018",
+  "pdf_sha256": "6d266f3ac4943e05e46aa14e286e3b557138bb127748aa2cef80429ade516939",
+  "pdf_page": 7,
+  "quote_sha256": "77a0ee1fd33db3fe5c6c61b77dbbc422d5788216fbdf1e6d5d281b1beaab0858",
+  "crop_pt": [
+   139.2,
+   507.8,
+   542.7,
+   643.4
+  ],
+  "words_highlighted": 15,
+  "file": "R-PY18-HR.webp",
+  "bytes": 20068,
+  "sha256": "cd8937575c2fb18f7f12a377f57f2d37dda1e2268bd78146854ba786ab831279"
+ },
+ "R-PY18-RT": {
+  "recipe": "5f1b4bb39f74851dc3fafb42de12f5db6cb62bcf1392ff5db2bfbc35827d82b4",
+  "mode": "EXACT_BBOX",
+  "source_id": "PY-2018",
+  "pdf_sha256": "6d266f3ac4943e05e46aa14e286e3b557138bb127748aa2cef80429ade516939",
+  "pdf_page": 9,
+  "quote_sha256": "a1fc19a8da82cbec5db00d6f556c3894b027792a645430767a78fe654adaaa85",
+  "crop_pt": [
+   134.6,
+   237.6,
+   542.7,
+   371.4
+  ],
+  "words_highlighted": 18,
+  "file": "R-PY18-RT.webp",
+  "bytes": 23500,
+  "sha256": "9113e81c73c7de33dcb9461b89084bf6cd8b8ca7472e617e24b268b981b2aa67"
+ },
+ "R-PY18-ST": {
+  "recipe": "48d282fabc4450dce17fbf555bc055282a8d025b0d61c5c91371bbf4c33714fb",
+  "mode": "EXACT_BBOX",
+  "source_id": "PY-2018",
+  "pdf_sha256": "6d266f3ac4943e05e46aa14e286e3b557138bb127748aa2cef80429ade516939",
+  "pdf_page": 10,
+  "quote_sha256": "9edf3dc2c291ae3f4740da190ef0f6f5eec1a04124858245e99fe4569ba487e5",
+  "crop_pt": [
+   139.2,
+   95.4,
+   542.7,
+   238.0
+  ],
+  "words_highlighted": 12,
+  "file": "R-PY18-ST.webp",
+  "bytes": 27922,
+  "sha256": "e702e0c4af629645086066808b3b3f92e40c5f486a3a3d77e763c5285d99decd"
+ },
+ "R-TS18-FM": {
+  "recipe": "ae903f39420d0d6d9bca4d035e835cd061c1d85b75999b8e1a41f3408d3da71f",
+  "mode": "EXACT_BBOX",
+  "source_id": "TS-2018",
+  "pdf_sha256": "4c2561c4f9082be3b6e9fc64344cbac5d15688ca78904dc3bb206e0bd3220680",
+  "pdf_page": 123,
+  "quote_sha256": "0773acd3c4f31af2bcd2dcfb09991c4ebbee6b36aca1d702cba07d9b6fdd2f7d",
+  "crop_pt": [
+   78.0,
+   287.3,
+   535.4,
+   434.1
+  ],
+  "words_highlighted": 18,
+  "file": "R-TS18-FM.webp",
+  "bytes": 24452,
+  "sha256": "ec6a4fc904f50323d8e2bc759690d5ce0263e7da6431ff1cc96047b04a20148e"
+ },
+ "R-TS18-PL": {
+  "recipe": "929912db39e77e2e7099015dcf03fe5e21b874e25dd23cc5ddcc911e80773651",
+  "mode": "EXACT_BBOX",
+  "source_id": "TS-2018",
+  "pdf_sha256": "4c2561c4f9082be3b6e9fc64344cbac5d15688ca78904dc3bb206e0bd3220680",
+  "pdf_page": 116,
+  "quote_sha256": "0253e084c319d015fd5d09c62646d32c06490171ed21069ab7b374c1a6ebff6b",
+  "crop_pt": [
+   78.0,
+   277.3,
+   535.5,
+   487.8
+  ],
+  "words_highlighted": 27,
+  "file": "R-TS18-PL.webp",
+  "bytes": 39366,
+  "sha256": "91cdf9d597dcbcb2347f1474ed0fa814b804c1260dc5a264b37f30ef57bdbdc0"
+ },
+ "R-TS18-ST": {
+  "recipe": "5aa1383cee3b4209cc1f9015b66f93e86d34bb3c339108eaa97f8f3b121913a2",
+  "mode": "EXACT_BBOX",
+  "source_id": "TS-2018",
+  "pdf_sha256": "4c2561c4f9082be3b6e9fc64344cbac5d15688ca78904dc3bb206e0bd3220680",
+  "pdf_page": 121,
+  "quote_sha256": "a60f54bd2938174e128ad59d972cc6cbb2f65ecc15667a6171e98def25a16b44",
+  "crop_pt": [
+   78.0,
+   631.3,
+   535.4,
+   772.5
+  ],
+  "words_highlighted": 20,
+  "file": "R-TS18-ST.webp",
+  "bytes": 21674,
+  "sha256": "832cca353ed27e82778e4011b72bc1103bb6b647e054264550930e8af9b82123"
+ },
+ "R-WB01-ALL": {
+  "recipe": "5d249ee1faec2083e4fe6008eceb143009ed7cceeb79cff38e92365668793187",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2001",
+  "pdf_sha256": "bc2d765c63232d6abc3652eec9a8b6d892a5e1e475f9a685834b46d960ca10d3",
+  "pdf_page": 136,
+  "quote_sha256": "6eb4dcc3f8f4d6b051b00ead6bf5aad13b5c7380983ea593d660f4b8bd17a4e8",
+  "crop_pt": [
+   37.7,
+   423.4,
+   570.1,
+   537.2
+  ],
+  "words_highlighted": 7,
+  "file": "R-WB01-ALL.webp",
+  "bytes": 15576,
+  "sha256": "ca37a5495d43b8af65b31b673f7125fb223d3b83abf8a9f2923d8bba8660ed08"
+ },
+ "R-WB10-CO": {
+  "recipe": "340cc5242783f63f7aaf269438744f7b00fb5d08ef6d1cdb0567860496635d4e",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2010",
+  "pdf_sha256": "177fb439d25c0dd237949087c91e3948042aa98ed9567d99b873d5c42fca9c84",
+  "pdf_page": 68,
+  "quote_sha256": "0d05bce232c3314f996014581a6a0f6d9bd8511b5d9402557c7503bede4fddd5",
+  "crop_pt": [
+   166.3,
+   361.4,
+   547.4,
+   479.7
+  ],
+  "words_highlighted": 10,
+  "file": "R-WB10-CO.webp",
+  "bytes": 24988,
+  "sha256": "3ea18331315e822d1b8aa88b148be01432d65b621f8de056669a77c052ac50e1"
+ },
+ "R-WB10-DL": {
+  "recipe": "6a376a9419a1f356b8fb0b0bc6a3a546b56aedb20cccb9c4ccdbba574849f25d",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2010",
+  "pdf_sha256": "177fb439d25c0dd237949087c91e3948042aa98ed9567d99b873d5c42fca9c84",
+  "pdf_page": 58,
+  "quote_sha256": "ba585a17ef168435b474d18043565476a52ea310b5cd44c995c41da83036035f",
+  "crop_pt": [
+   166.3,
+   181.2,
+   547.3,
+   325.5
+  ],
+  "words_highlighted": 16,
+  "file": "R-WB10-DL.webp",
+  "bytes": 32666,
+  "sha256": "c819c2bdcb74d47e9f30ab12e9de0c69d79e283742206951b94ec3da37e8756f"
+ },
+ "R-WB10-FT": {
+  "recipe": "ce5d0d0149f0630ad0d9495c39979ed35a381dbcfb16318c41f72ff40d2a2e49",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2010",
+  "pdf_sha256": "177fb439d25c0dd237949087c91e3948042aa98ed9567d99b873d5c42fca9c84",
+  "pdf_page": 60,
+  "quote_sha256": "bbd562ae6649ffc90810215ea995703d6efe777e580609e600571bb9d20e1169",
+  "crop_pt": [
+   151.0,
+   234.7,
+   547.4,
+   381.9
+  ],
+  "words_highlighted": 21,
+  "file": "R-WB10-FT.webp",
+  "bytes": 33820,
+  "sha256": "236bb3e5da295a729a86e2dc28ea15bfc04bab6234c5fab7b5880c67df92f1d6"
+ },
+ "R-WB10-HR": {
+  "recipe": "e383e52a90ed2101f00c224ba86cffc9cdba852723bde6cdf781e47555342cbd",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2010",
+  "pdf_sha256": "177fb439d25c0dd237949087c91e3948042aa98ed9567d99b873d5c42fca9c84",
+  "pdf_page": 71,
+  "quote_sha256": "05a4607450c8c3a4375e414f56d777228362f00bcf326997f4a842b74e7f981b",
+  "crop_pt": [
+   166.3,
+   416.7,
+   547.4,
+   535.0
+  ],
+  "words_highlighted": 15,
+  "file": "R-WB10-HR.webp",
+  "bytes": 23828,
+  "sha256": "21f55a3b0f7c8e547e2b75bad2725f929e5b04d9a9071fb6bd1d39fdf3e280e2"
+ },
+ "R-WB21-DL": {
+  "recipe": "f24f9023f2ea1684e8ac84e5164f68734f08fa97fad730093e343a9701d0f57f",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2021",
+  "pdf_sha256": "4ff7c358cd1ca2e310bd735b8d592f4df363f58fb5dc9646823243fe3f0ca904",
+  "pdf_page": 4,
+  "quote_sha256": "c8a146bd1401d7aaff8c87423c6918aaa80aed1dd8b8bdf93d9a054847acc45a",
+  "crop_pt": [
+   58.9,
+   216.6,
+   553.7,
+   368.4
+  ],
+  "words_highlighted": 27,
+  "file": "R-WB21-DL.webp",
+  "bytes": 29100,
+  "sha256": "47f67d41379a7701f910100df9047fc7b35b1b05855822cf9ec0db06dcd42d1e"
+ },
+ "R-WB21-DL10": {
+  "recipe": "c0385066f378f4346dc8bf3fc5cce608583e068156497de0628049b759fd38a6",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2021",
+  "pdf_sha256": "4ff7c358cd1ca2e310bd735b8d592f4df363f58fb5dc9646823243fe3f0ca904",
+  "pdf_page": 3,
+  "quote_sha256": "65af03ab1799d583e55fd7f893aa7d51f0efab252fd9b5698a87c45537b3d1fa",
+  "crop_pt": [
+   149.8,
+   403.0,
+   553.6,
+   526.8
+  ],
+  "words_highlighted": 21,
+  "file": "R-WB21-DL10.webp",
+  "bytes": 29106,
+  "sha256": "fcae697ecf4d371f3160feb8d2873f006758a2522a322d62cb33c91a36deb2e1"
+ },
+ "R-WB21-ST": {
+  "recipe": "2f5a16332d611a9a33ea0696ee192f75ea9ba1c7875b5facb3cd68f1bebdd0cc",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2021",
+  "pdf_sha256": "4ff7c358cd1ca2e310bd735b8d592f4df363f58fb5dc9646823243fe3f0ca904",
+  "pdf_page": 3,
+  "quote_sha256": "0bc9f53c36972a7706f7411fa6cc1b38c7c26cae68409cfd9d69cebac1ec3957",
+  "crop_pt": [
+   149.8,
+   201.3,
+   553.6,
+   347.0
+  ],
+  "words_highlighted": 36,
+  "file": "R-WB21-ST.webp",
+  "bytes": 30172,
+  "sha256": "6293224ac9726a0025ec7c46da1ca3ede5f57c5e8488dbad8a71d353c4f0bc62"
+ },
+ "TS18-FM": {
+  "recipe": "6a0b97132444e63ef38eaa8cc371bff90c41a99220db3d9a9e7c079322deada9",
+  "mode": "EXACT_BBOX",
+  "source_id": "TS-2018",
+  "pdf_sha256": "4c2561c4f9082be3b6e9fc64344cbac5d15688ca78904dc3bb206e0bd3220680",
+  "pdf_page": 122,
+  "quote_sha256": "de95cf409c3cabafe278a50e5ab8fc29e2699f202ab89aa7df8ca9e71b1d4c25",
+  "crop_pt": [
+   81.6,
+   623.6,
+   529.8,
+   762.6
+  ],
+  "words_highlighted": 10,
+  "file": "TS18-FM.webp",
+  "bytes": 18500,
+  "sha256": "ee8926ca2d7bc0b130ac305d4f51525a6d81cba681d27b694e113c710873c492"
+ },
+ "TS18-FT": {
+  "recipe": "680700124e9e96dce8b759460f3bcd2daa92ac211dbdadbf9218b8b4187ab225",
+  "mode": "EXACT_BBOX",
+  "source_id": "TS-2018",
+  "pdf_sha256": "4c2561c4f9082be3b6e9fc64344cbac5d15688ca78904dc3bb206e0bd3220680",
+  "pdf_page": 120,
+  "quote_sha256": "4580868b2db4ee340b7664d467bf5f26fc6b42294e2a68df175172dec493eaf6",
+  "crop_pt": [
+   78.0,
+   32.3,
+   529.9,
+   173.6
+  ],
+  "words_highlighted": 18,
+  "file": "TS18-FT.webp",
+  "bytes": 18866,
+  "sha256": "5e1005dca08fa49bae20052cf905ddbb2ec80e7b0b13da3bba870543ab6014a9"
+ },
+ "TS18-MSB": {
+  "recipe": "110e904ff20930afda7eed486830f7f67edbd81c4a1337da0f7127d53c82558b",
+  "mode": "EXACT_BBOX",
+  "source_id": "TS-2018",
+  "pdf_sha256": "4c2561c4f9082be3b6e9fc64344cbac5d15688ca78904dc3bb206e0bd3220680",
+  "pdf_page": 127,
+  "quote_sha256": "7d5f150152f5e3185ff5574acb1d67d4d8837484eb300ab7c24ad2da7e29e747",
+  "crop_pt": [
+   78.0,
+   32.3,
+   535.7,
+   196.4
+  ],
+  "words_highlighted": 30,
+  "file": "TS18-MSB.webp",
+  "bytes": 28212,
+  "sha256": "b061702bdbbe846fb5ae785bded65fca16090497b508f349a271335134de51ab"
+ },
+ "TS18-RT": {
+  "recipe": "777ec09acaa0fd56c7baa2cd061ab0be37fbe4b8b5accbbf674fe574bb057d96",
+  "mode": "EXACT_BBOX",
+  "source_id": "TS-2018",
+  "pdf_sha256": "4c2561c4f9082be3b6e9fc64344cbac5d15688ca78904dc3bb206e0bd3220680",
+  "pdf_page": 121,
+  "quote_sha256": "0551f16ae914d1ee232d64898a1ed27b0bfb252a00d61dc3ee5aec199253a1eb",
+  "crop_pt": [
+   78.0,
+   32.3,
+   535.4,
+   176.6
+  ],
+  "words_highlighted": 18,
+  "file": "TS18-RT.webp",
+  "bytes": 21716,
+  "sha256": "05485c5132d2541227d20a1d9a9abc71e6a023d4b655006d09f3677ca07074d3"
+ },
+ "TS18-ST": {
+  "recipe": "246c172de83539fc31227a693166c61dd4fc5762b1307ce9e5634a04ea3121ac",
+  "mode": "EXACT_BBOX",
+  "source_id": "TS-2018",
+  "pdf_sha256": "4c2561c4f9082be3b6e9fc64344cbac5d15688ca78904dc3bb206e0bd3220680",
+  "pdf_page": 117,
+  "quote_sha256": "cff33df3ab265fad6581bcdee8ed9b1538e61b200c2f1e378498bb4b647dac4e",
+  "crop_pt": [
+   78.0,
+   358.5,
+   533.9,
+   530.8
+  ],
+  "words_highlighted": 28,
+  "file": "TS18-ST.webp",
+  "bytes": 29552,
+  "sha256": "a6b8580cfee0dbd59948d627b0e3964ec5b4d092bde7073d64307088c4e87205"
+ },
+ "TS18-WA": {
+  "recipe": "fcc951b8cff458984573364ddcbc2ebc6f19be25a77c34633cf55de7856bff0e",
+  "mode": "EXACT_BBOX",
+  "source_id": "TS-2018",
+  "pdf_sha256": "4c2561c4f9082be3b6e9fc64344cbac5d15688ca78904dc3bb206e0bd3220680",
+  "pdf_page": 119,
+  "quote_sha256": "a8f793796f75b01a1597b533e894f0a36248bbad82cb96296cf3054a6e64f69a",
+  "crop_pt": [
+   78.0,
+   350.9,
+   535.6,
+   503.1
+  ],
+  "words_highlighted": 23,
+  "file": "TS18-WA.webp",
+  "bytes": 25030,
+  "sha256": "0287195c2be5dec7999c572f701f2cb3d717a51ead2bcc761afd6b0e80b889af"
+ },
+ "WB01-OP": {
+  "recipe": "02d633822e2bd7427bb3af013b049b03e53056346134f1ea01e499b35d450d29",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2001",
+  "pdf_sha256": "bc2d765c63232d6abc3652eec9a8b6d892a5e1e475f9a685834b46d960ca10d3",
+  "pdf_page": 134,
+  "quote_sha256": "0358d9d345a43b79a2c9ff3859263909e819a26645bd4e9c5e0f6af21baa54c6",
+  "crop_pt": [
+   37.7,
+   364.8,
+   570.1,
+   522.7
+  ],
+  "words_highlighted": 23,
+  "file": "WB01-OP.webp",
+  "bytes": 35460,
+  "sha256": "44473be0d7b643c411ee7b1dd679741838233d4a0304aae504080bb92d47d7dd"
+ },
+ "WB01-ST": {
+  "recipe": "b22879cef8ff8cb550ef0d01756e3710b152bd08d9fc3bd9d981413225d8b66e",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2001",
+  "pdf_sha256": "bc2d765c63232d6abc3652eec9a8b6d892a5e1e475f9a685834b46d960ca10d3",
+  "pdf_page": 130,
+  "quote_sha256": "962b979a48828f9f873b06622c8d82cc40f73cc66ca63a01475edcdd519f094c",
+  "crop_pt": [
+   150.0,
+   606.7,
+   570.2,
+   718.3
+  ],
+  "words_highlighted": 10,
+  "file": "WB01-ST.webp",
+  "bytes": 24748,
+  "sha256": "65c1a2914ed195287c2dfac508609e0fbc76ed6357511e920e07e03bb61f73dd"
+ },
+ "WB10-CO": {
+  "recipe": "7f5c04523fbb5d97dba37a42b81bc80bbeaab55b441145825ec6c18e6c97454b",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2010",
+  "pdf_sha256": "177fb439d25c0dd237949087c91e3948042aa98ed9567d99b873d5c42fca9c84",
+  "pdf_page": 68,
+  "quote_sha256": "b0f706eddabfc317515708a9177fb8594ba87b275fc47a2f804f52a062342e4b",
+  "crop_pt": [
+   166.3,
+   285.0,
+   547.4,
+   427.8
+  ],
+  "words_highlighted": 29,
+  "file": "WB10-CO.webp",
+  "bytes": 32454,
+  "sha256": "e0e93440cf591e4436c7096d965cff60652e0a92ad3a7f2c7d7d65c2c3a85626"
+ },
+ "WB10-DL": {
+  "recipe": "a8b95a2022b7020c990524d26cad8e78173a5e45e6742c276f050951b38853cb",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2010",
+  "pdf_sha256": "177fb439d25c0dd237949087c91e3948042aa98ed9567d99b873d5c42fca9c84",
+  "pdf_page": 57,
+  "quote_sha256": "165c09ee9a742e7d3ad5cb205a5cf59a257d7a85671dbbff4d1fa22592637c87",
+  "crop_pt": [
+   166.3,
+   392.6,
+   547.4,
+   537.1
+  ],
+  "words_highlighted": 30,
+  "file": "WB10-DL.webp",
+  "bytes": 36440,
+  "sha256": "7fe11320f0ec0c05cacc98667a39c8c927996af85ddfeb1da8d010365081c989"
+ },
+ "WB10-FO": {
+  "recipe": "13bdf3e429bd5ac3cc63a8a58a1d66b906d2d9d1d25c78ee593a6038e3ccfb42",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2010",
+  "pdf_sha256": "177fb439d25c0dd237949087c91e3948042aa98ed9567d99b873d5c42fca9c84",
+  "pdf_page": 64,
+  "quote_sha256": "b90dc3a3bc5bf30d468c61badf90c4b023cc716372242aec4164b459fb9488cf",
+  "crop_pt": [
+   130.4,
+   87.5,
+   547.5,
+   215.6
+  ],
+  "words_highlighted": 7,
+  "file": "WB10-FO.webp",
+  "bytes": 25060,
+  "sha256": "c7beb22f9fdfd23c2f66bc51dc1221d0973fc502f2b2bb32ee66e137ac6decf0"
+ },
+ "WB10-FT": {
+  "recipe": "c5b0cad9804c7ab1ddb6de810337e4dcfa964873fc1f088ced43665077b927c5",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2010",
+  "pdf_sha256": "177fb439d25c0dd237949087c91e3948042aa98ed9567d99b873d5c42fca9c84",
+  "pdf_page": 59,
+  "quote_sha256": "cf43d3bdd436d8d0dd60d7db126ce96385fe207577f5f995c65b045e2e4f57b3",
+  "crop_pt": [
+   166.3,
+   64.9,
+   547.4,
+   191.4
+  ],
+  "words_highlighted": 20,
+  "file": "WB10-FT.webp",
+  "bytes": 20774,
+  "sha256": "7054526e688ffdd85f65593f4810e25e8ce7380ad9eb5c19ee4fbf114eb4050a"
+ },
+ "WB10-LA": {
+  "recipe": "5da0fabd185bc7c522d7e4b2d42d60f0bb64eb94263abf21588f91e9506845fd",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2010",
+  "pdf_sha256": "177fb439d25c0dd237949087c91e3948042aa98ed9567d99b873d5c42fca9c84",
+  "pdf_page": 70,
+  "quote_sha256": "99c13f1e2978526db623dcc1ed2e589e3f05245c231fdf2ae90cb3b501a18f2f",
+  "crop_pt": [
+   166.3,
+   348.8,
+   547.4,
+   454.2
+  ],
+  "words_highlighted": 11,
+  "file": "WB10-LA.webp",
+  "bytes": 23596,
+  "sha256": "8da779089e0d4b3f4019aa30cd1da4dab14941ccde02cf27c07d0a66d434b232"
+ },
+ "WB10-RR": {
+  "recipe": "c934a54733a54bc59b4449529a11d2d8306c90d8da544fbcafa1792ba0f35020",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2010",
+  "pdf_sha256": "177fb439d25c0dd237949087c91e3948042aa98ed9567d99b873d5c42fca9c84",
+  "pdf_page": 67,
+  "quote_sha256": "f62f34813d071d12f912f7a1a49fa601499b893975465332bbe099e5a5ef306a",
+  "crop_pt": [
+   160.3,
+   253.5,
+   547.4,
+   371.7
+  ],
+  "words_highlighted": 14,
+  "file": "WB10-RR.webp",
+  "bytes": 22270,
+  "sha256": "66ec4cf1c9a5bf95d745561c10ec529e8116c977f14564fdde298c1f2c7fcb37"
+ },
+ "WB10-ST": {
+  "recipe": "d1a83fcda2b58a2ddc59d115723eda0cae024921fc7413f74edb1bb406243e2e",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2010",
+  "pdf_sha256": "177fb439d25c0dd237949087c91e3948042aa98ed9567d99b873d5c42fca9c84",
+  "pdf_page": 55,
+  "quote_sha256": "c9b07891e22b7ced50f7d989463050e46980fba8340894b45ced951b14cbdbcd",
+  "crop_pt": [
+   166.3,
+   309.8,
+   547.4,
+   442.8
+  ],
+  "words_highlighted": 12,
+  "file": "WB10-ST.webp",
+  "bytes": 35632,
+  "sha256": "95a1d5855251c3fdd4859010bd34201f7cb16b40b1188afb04224045a0ae97c9"
+ },
+ "WB21-AER": {
+  "recipe": "727eca3a1085c4f610fc1fbdea814c36697b4f9cfd88685733f34b60e79ba05c",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2021",
+  "pdf_sha256": "4ff7c358cd1ca2e310bd735b8d592f4df363f58fb5dc9646823243fe3f0ca904",
+  "pdf_page": 10,
+  "quote_sha256": "5c1df093b3bfb166c189520176a228d0b0f78f2cbc578475690d1ae1e8470608",
+  "crop_pt": [
+   149.8,
+   505.8,
+   553.6,
+   658.7
+  ],
+  "words_highlighted": 19,
+  "file": "WB21-AER.webp",
+  "bytes": 35018,
+  "sha256": "eb3d6e955ab2eb9917d5b5a2ee70a65bdf1bdfb4802c56d40a9632fbf3789c3c"
+ },
+ "WB21-CO": {
+  "recipe": "f573d8e3f6409fe925f7e42c88581f77edaaffe9bebceec7c6424dedbaa14e3a",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2021",
+  "pdf_sha256": "4ff7c358cd1ca2e310bd735b8d592f4df363f58fb5dc9646823243fe3f0ca904",
+  "pdf_page": 6,
+  "quote_sha256": "ad3d9e1dae9677005721a63554bb7d42cca63f93e8521e53ca881281d48ab1f7",
+  "crop_pt": [
+   149.8,
+   429.6,
+   553.6,
+   593.9
+  ],
+  "words_highlighted": 20,
+  "file": "WB21-CO.webp",
+  "bytes": 37316,
+  "sha256": "103c7398e26ea04da5551537cdfff4e11f468d1f703dafe8cf30c06e3d923bdc"
+ },
+ "WB21-DL": {
+  "recipe": "ccd191d2e9cc9b4b9f852431df15489cac06acaded58ddd68a1abd8b858b0751",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2021",
+  "pdf_sha256": "4ff7c358cd1ca2e310bd735b8d592f4df363f58fb5dc9646823243fe3f0ca904",
+  "pdf_page": 3,
+  "quote_sha256": "f741bd8a7a23e37bd5a400c5283852e238ed32e99a6701d9b2f97f612ed26841",
+  "crop_pt": [
+   149.8,
+   416.7,
+   553.6,
+   651.0
+  ],
+  "words_highlighted": 27,
+  "file": "WB21-DL.webp",
+  "bytes": 54958,
+  "sha256": "736867dced0cb64fd9b4aa4bff35d04dc9b05ccd4976a7cb236f722bc2df3cb5"
+ },
+ "WB21-FO": {
+  "recipe": "bbfacd38f515f42e0e6999cd1d3a06a425e9c2a6d5dcce5057640f5ba542b752",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2021",
+  "pdf_sha256": "4ff7c358cd1ca2e310bd735b8d592f4df363f58fb5dc9646823243fe3f0ca904",
+  "pdf_page": 7,
+  "quote_sha256": "1010205a9f9c515e8953c3ded9837f153db32a6b57e0e2b30bd21e8ab6c87b2a",
+  "crop_pt": [
+   87.6,
+   313.9,
+   553.6,
+   439.3
+  ],
+  "words_highlighted": 7,
+  "file": "WB21-FO.webp",
+  "bytes": 19814,
+  "sha256": "a918a5152eab3bd46f33b37ef68bfe4a5b9e8fc583452cbefa97c6fd3b0b3cd7"
+ },
+ "WB21-LA": {
+  "recipe": "f419dd57525c85c0a76340406b05d3b1ed47328045abc19eac8f23aaecc1f2a5",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2021",
+  "pdf_sha256": "4ff7c358cd1ca2e310bd735b8d592f4df363f58fb5dc9646823243fe3f0ca904",
+  "pdf_page": 17,
+  "quote_sha256": "de31d95d9d462220423c9dcdc8aee12f67a1058231c650d796cf7abf71b01b41",
+  "crop_pt": [
+   149.8,
+   445.6,
+   553.6,
+   636.9
+  ],
+  "words_highlighted": 40,
+  "file": "WB21-LA.webp",
+  "bytes": 40792,
+  "sha256": "c97805353736acbfafd98e1ad80fc85d1c089383c167d460b6b99da38287b4a7"
+ },
+ "WB21-RR": {
+  "recipe": "77f036bce88f17b38ca981cd7972cdaaef13af8ee6aa1be7ddeb64250a8e46b8",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2021",
+  "pdf_sha256": "4ff7c358cd1ca2e310bd735b8d592f4df363f58fb5dc9646823243fe3f0ca904",
+  "pdf_page": 11,
+  "quote_sha256": "8ce2142fdd3849196221041d4ec057d8ee243922689a2af4b21f7f2a73b714b6",
+  "crop_pt": [
+   149.9,
+   619.4,
+   553.7,
+   751.8
+  ],
+  "words_highlighted": 18,
+  "file": "WB21-RR.webp",
+  "bytes": 24518,
+  "sha256": "deadc05db6e2c3f01de5a2db46ad9e9ca80072d99b2073b1cd31af8202e3353b"
+ },
+ "WB21-RT": {
+  "recipe": "4b5c3fae150bc5f76c534db2790f831926abe4580120913d9ba8e30ea5f6e14e",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2021",
+  "pdf_sha256": "4ff7c358cd1ca2e310bd735b8d592f4df363f58fb5dc9646823243fe3f0ca904",
+  "pdf_page": 12,
+  "quote_sha256": "e9fd5d125d3751a2d6575df166241c21e781e7b4f7b76af3e43a0089fbe1a783",
+  "crop_pt": [
+   29.9,
+   68.0,
+   553.6,
+   244.1
+  ],
+  "words_highlighted": 48,
+  "file": "WB21-RT.webp",
+  "bytes": 42134,
+  "sha256": "d7dad7623fe763410cda298864bd0c279f0b1135f07ad41aab8d8d77bb118449"
+ },
+ "WB21-ST": {
+  "recipe": "bec3620617d91b3e0d7ee3b4c82740bee27d51f0249e2b1bd7774d1cc873ddec",
+  "mode": "EXACT_BBOX",
+  "source_id": "WB-2021",
+  "pdf_sha256": "4ff7c358cd1ca2e310bd735b8d592f4df363f58fb5dc9646823243fe3f0ca904",
+  "pdf_page": 2,
+  "quote_sha256": "8763137ac9206c8bc51982265365b7a13e4b8b9feb3d0e0a0c9b339f9533fd17",
+  "crop_pt": [
+   67.9,
+   371.2,
+   553.6,
+   529.9
+  ],
+  "words_highlighted": 31,
+  "file": "WB21-ST.webp",
+  "bytes": 30344,
+  "sha256": "bd5205a70225b4125219bccff333dd9a6ca1744dd795961fde14fc174a04c370"
+ }
+}

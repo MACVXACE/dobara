@@ -1,0 +1,683 @@
+{
+ "profile": "tabular-data-package",
+ "name": "dobara",
+ "title": "Dobara: repeat findings in CAG audits of Indian fire services",
+ "version": "2.0.0",
+ "created": "2026-12-26T00:00:00Z",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Comptroller and Auditor General of India, audit reports",
+   "path": "https://cag.gov.in/en/audit-report"
+  }
+ ],
+ "resources": [
+  {
+   "name": "benchmarks",
+   "path": "benchmarks.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 2177,
+   "hash": "sha256:60b4ce7550e2c90eb3ec781439aba4ac4e8a5f031076656a274ff08d7b5a906f",
+   "schema": {
+    "fields": [
+     {
+      "name": "benchmark_id",
+      "type": "string"
+     },
+     {
+      "name": "label",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": "benchmark_id"
+   }
+  },
+  {
+   "name": "comparisons",
+   "path": "comparisons.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 11957,
+   "hash": "sha256:83085ba0b18aa4a439878e7ceab83775d6628a5584bb49dc099365fe36eda46b",
+   "schema": {
+    "fields": [
+     {
+      "name": "comparison_id",
+      "type": "string"
+     },
+     {
+      "name": "from_finding",
+      "type": "string"
+     },
+     {
+      "name": "to_finding",
+      "type": "string"
+     },
+     {
+      "name": "comparability_verdict",
+      "type": "string"
+     },
+     {
+      "name": "same_universe_verified",
+      "type": "number"
+     },
+     {
+      "name": "same_definition_verified",
+      "type": "number"
+     },
+     {
+      "name": "comparability_basis",
+      "type": "string"
+     },
+     {
+      "name": "decline_code",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": "comparison_id",
+    "foreignKeys": [
+     {
+      "fields": "from_finding",
+      "reference": {
+       "resource": "findings",
+       "fields": "finding_id"
+      }
+     },
+     {
+      "fields": "to_finding",
+      "reference": {
+       "resource": "findings",
+       "fields": "finding_id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "findings",
+   "path": "findings.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 59279,
+   "hash": "sha256:8cf0541be0b3654b10fd3237868f0884fb8ee0af65bfcf98d789dd6b88d57160",
+   "schema": {
+    "fields": [
+     {
+      "name": "finding_id",
+      "type": "string"
+     },
+     {
+      "name": "source_id",
+      "type": "string"
+     },
+     {
+      "name": "metric_id",
+      "type": "string"
+     },
+     {
+      "name": "as_of",
+      "type": "string"
+     },
+     {
+      "name": "benchmark_id",
+      "type": "string"
+     },
+     {
+      "name": "available",
+      "type": "number"
+     },
+     {
+      "name": "required",
+      "type": "number"
+     },
+     {
+      "name": "stated_shortfall_pct",
+      "type": "number"
+     },
+     {
+      "name": "value_pct",
+      "type": "number"
+     },
+     {
+      "name": "numerator",
+      "type": "number"
+     },
+     {
+      "name": "denominator",
+      "type": "number"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "para_no",
+      "type": "string"
+     },
+     {
+      "name": "printed_page",
+      "type": "string"
+     },
+     {
+      "name": "pdf_page",
+      "type": "number"
+     },
+     {
+      "name": "quote",
+      "type": "string"
+     },
+     {
+      "name": "universe_scope",
+      "type": "string"
+     },
+     {
+      "name": "metric_definition",
+      "type": "string"
+     },
+     {
+      "name": "denominator_basis",
+      "type": "string"
+     },
+     {
+      "name": "footnote_caveat",
+      "type": "string"
+     },
+     {
+      "name": "restated_from",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": "finding_id",
+    "foreignKeys": [
+     {
+      "fields": "source_id",
+      "reference": {
+       "resource": "sources",
+       "fields": "source_id"
+      }
+     },
+     {
+      "fields": "metric_id",
+      "reference": {
+       "resource": "metrics",
+       "fields": "metric_id"
+      }
+     },
+     {
+      "fields": "benchmark_id",
+      "reference": {
+       "resource": "benchmarks",
+       "fields": "benchmark_id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "fire_deaths_2024",
+   "path": "fire_deaths_2024.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 633,
+   "hash": "sha256:95573fe6a7ee720d6b3158d591ec044b41d65fe61f42d888f992e3fd6a85e641",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "cases",
+      "type": "number"
+     },
+     {
+      "name": "deaths",
+      "type": "number"
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": "state"
+   }
+  },
+  {
+   "name": "improvements",
+   "path": "improvements.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 1619,
+   "hash": "sha256:7498fb21233ca20b74d65b74082c7c3806016d6345367280f169a55cbf468473",
+   "schema": {
+    "fields": [
+     {
+      "name": "improvement_id",
+      "type": "string"
+     },
+     {
+      "name": "source_id",
+      "type": "string"
+     },
+     {
+      "name": "para_no",
+      "type": "string"
+     },
+     {
+      "name": "printed_page",
+      "type": "string"
+     },
+     {
+      "name": "pdf_page",
+      "type": "number"
+     },
+     {
+      "name": "theme",
+      "type": "string"
+     },
+     {
+      "name": "label",
+      "type": "string"
+     },
+     {
+      "name": "quote",
+      "type": "string"
+     },
+     {
+      "name": "note",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": "improvement_id",
+    "foreignKeys": [
+     {
+      "fields": "source_id",
+      "reference": {
+       "resource": "sources",
+       "fields": "source_id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "metrics",
+   "path": "metrics.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 2827,
+   "hash": "sha256:5a186e7cb705f7d0f0780f245a18f8a8eb229823f15db4ec65182af384e8ae5d",
+   "schema": {
+    "fields": [
+     {
+      "name": "metric_id",
+      "type": "string"
+     },
+     {
+      "name": "theme",
+      "type": "string"
+     },
+     {
+      "name": "label",
+      "type": "string"
+     },
+     {
+      "name": "kind",
+      "type": "string"
+     },
+     {
+      "name": "better",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": "metric_id"
+   }
+  },
+  {
+   "name": "oversight",
+   "path": "oversight.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 1476,
+   "hash": "sha256:b4d01754bb4f7ddf4b64f7086889202abad52b4b18a6959ab24fa185c62fc9a2",
+   "schema": {
+    "fields": [
+     {
+      "name": "oversight_id",
+      "type": "string"
+     },
+     {
+      "name": "source_id",
+      "type": "string"
+     },
+     {
+      "name": "para_no",
+      "type": "string"
+     },
+     {
+      "name": "printed_page",
+      "type": "string"
+     },
+     {
+      "name": "pdf_page",
+      "type": "number"
+     },
+     {
+      "name": "quote",
+      "type": "string"
+     },
+     {
+      "name": "audit_period_end",
+      "type": "string"
+     },
+     {
+      "name": "status_as_of",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": "oversight_id",
+    "foreignKeys": [
+     {
+      "fields": "source_id",
+      "reference": {
+       "resource": "sources",
+       "fields": "source_id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "passages",
+   "path": "passages.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 678330,
+   "hash": "sha256:64200a7fd17063fd28e631947459dcc14aa0962d6b3173110b7e37496f094fb8",
+   "schema": {
+    "fields": [
+     {
+      "name": "row_id",
+      "type": "string"
+     },
+     {
+      "name": "source_id",
+      "type": "string"
+     },
+     {
+      "name": "pdf_page",
+      "type": "number"
+     },
+     {
+      "name": "page_text_sha256",
+      "type": "string"
+     },
+     {
+      "name": "passage",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": "row_id",
+    "foreignKeys": [
+     {
+      "fields": "source_id",
+      "reference": {
+       "resource": "sources",
+       "fields": "source_id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "replies",
+   "path": "replies.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 21486,
+   "hash": "sha256:0387c495ce82a0beff1e2651f8bb331097493410102ec5c51b6313597c8557f0",
+   "schema": {
+    "fields": [
+     {
+      "name": "reply_id",
+      "type": "string"
+     },
+     {
+      "name": "source_id",
+      "type": "string"
+     },
+     {
+      "name": "para_no",
+      "type": "string"
+     },
+     {
+      "name": "printed_page",
+      "type": "string"
+     },
+     {
+      "name": "pdf_page",
+      "type": "number"
+     },
+     {
+      "name": "made_on",
+      "type": "string"
+     },
+     {
+      "name": "theme",
+      "type": "string"
+     },
+     {
+      "name": "concerns_finding",
+      "type": "string"
+     },
+     {
+      "name": "speech_act",
+      "type": "string"
+     },
+     {
+      "name": "quote",
+      "type": "string"
+     },
+     {
+      "name": "outcome",
+      "type": "string"
+     },
+     {
+      "name": "later_finding_id",
+      "type": "string"
+     },
+     {
+      "name": "note",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": "reply_id",
+    "foreignKeys": [
+     {
+      "fields": "source_id",
+      "reference": {
+       "resource": "sources",
+       "fields": "source_id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "scheme_releases",
+   "path": "scheme_releases.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 1060,
+   "hash": "sha256:1acade3b70be9a7652911b86280cf85f54ea62fca58023d36045d57ed644fcb9",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "approved_crore",
+      "type": "number"
+     },
+     {
+      "name": "central_share_crore",
+      "type": "number"
+     },
+     {
+      "name": "state_share_crore",
+      "type": "number"
+     },
+     {
+      "name": "released_crore",
+      "type": "number"
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": "state"
+   }
+  },
+  {
+   "name": "sources",
+   "path": "sources.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 13164,
+   "hash": "sha256:eece5a87e60a26e50c0f498cbc6527a1a28f46747d81c6d074b8a8f8df277bae",
+   "schema": {
+    "fields": [
+     {
+      "name": "source_id",
+      "type": "string"
+     },
+     {
+      "name": "kind",
+      "type": "string"
+     },
+     {
+      "name": "chain",
+      "type": "string"
+     },
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "cag_report_no",
+      "type": "string"
+     },
+     {
+      "name": "report_year",
+      "type": "string"
+     },
+     {
+      "name": "audit_period_start",
+      "type": "string"
+     },
+     {
+      "name": "audit_period_end",
+      "type": "string"
+     },
+     {
+      "name": "tabled_date",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "landing_url",
+      "type": "string"
+     },
+     {
+      "name": "retrieved_on",
+      "type": "string"
+     },
+     {
+      "name": "format",
+      "type": "string"
+     },
+     {
+      "name": "sha256",
+      "type": "string"
+     },
+     {
+      "name": "bytes",
+      "type": "number"
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": "source_id"
+   }
+  }
+ ]
+}
