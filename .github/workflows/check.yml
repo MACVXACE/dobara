@@ -1,0 +1,26 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # The oldest version the README supports. Nothing is installed: the project uses the standard library only.
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      # Quotes are not checked against the PDFs here, because raw/ is not in the repository: that is ./run_all.sh --full.
+      - name: Verify, build, lint and test
+        run: ./run_all.sh
+      - name: The committed site, charts and toolkits are what the data builds
+        run: |
+          git status --short
+          test -z "$(git status --porcelain)"
